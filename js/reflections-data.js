@@ -5,6 +5,14 @@
    ================================================================ */
 const ARTICLES = [
   {
+    title:    "A Ribbon on the Tree",
+    date:     "2026-12-01",
+    url:      "/reflections/a-ribbon-on-the-tree.html",
+    summary:  "The plain version of Charge It to My Account, written for younger readers. Paul's letter to Philemon about Onesimus, whose name means useful. Paul says: if he owes you anything, put it on my bill, and signs it like an IOU. Then he asks Philemon to be useful too, by welcoming Onesimus home. Barnabas once vouched for Paul. Jesus says, put it on my account. The foundation is more like Paul than Onesimus: the friend who says he's with us. Coming home only works if home is ready. A survey of what Tasmanians know about prisons, Singapore's Yellow Ribbon Project, and the question: will there be a ribbon on the tree?",
+    scripture: ["Philemon 17-20", "Philemon 11", "Acts 9:26-27"],
+    themes:   ["Onesimus", "Philemon", "second chances", "welcome home", "debt", "vouching", "prison", "Yellow Ribbon Project", "younger readers", "the Onesimus Foundation", "Tasmania"]
+  },
+  {
     title:    "Chasing Me",
     date:     "2026-11-28",
     url:      "/reflections/chasing-me.html",

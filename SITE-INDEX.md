@@ -9,11 +9,16 @@ before writing: *does something on this already exist?* and *what did it say?*
 The theme index at the foot is the fastest way in — a new piece whose theme
 already appears there probably has a companion waiting.
 
-**189 pieces** — 108 reflections, 58 articles, 16 books, 7 word studies.
+**191 pieces** — 109 reflections, 59 articles, 16 books, 7 word studies.
 
 ---
 
-## Reflections (108)
+## Reflections (109)
+
+**2026-12-01 · A Ribbon on the Tree**
+Philemon 17-20; Philemon 11; Acts 9:26-27 · `/reflections/a-ribbon-on-the-tree.html`
+*Themes:* Onesimus, Philemon, second chances, welcome home, debt, vouching, prison, Yellow Ribbon Project, younger readers, the Onesimus Foundation, Tasmania
+The plain version of Charge It to My Account, written for younger readers. Paul's letter to Philemon about Onesimus, whose name means useful. Paul says: if he owes you anything, put it on my bill, and signs it like an IOU. Then he asks Philemon to be useful too, by welcoming Onesimus home. Barnabas once vouched for Paul. Jesus says, put it on my account. The foundation is more like Paul than Onesimus: the friend who says he's with us. Coming home only works if home is ready. A survey of what Tasmanians know about prisons, Singapore's Yellow Ribbon Project, and the question: will there be a ribbon on the tree?
 
 **2026-11-28 · Chasing Me**
 Psalm 23:6; Psalm 23:4; Psalm 23; 1 Samuel 26:18; Exodus 14:9 · `/reflections/chasing-me.html`
@@ -557,7 +562,12 @@ Forty years of ministry with the word righteousness — preaching it, building t
 
 ---
 
-## Articles (58)
+## Articles (59)
+
+**2026-12-01 · Charge It to My Account**
+Philemon 17-20; Philemon 11; Philemon 8-9; Philemon 2; Luke 5:10; Acts 9:26-27; Colossians 4:9; Colossians 2:14; 1 John 4:19 · `/articles/charge-it-to-my-account.html`
+*Themes:* Onesimus, Philemon, surety, debt, partnership, koinonos, welcome home, reintegration, prison, the Onesimus Foundation, the survey, Yellow Ribbon Project, Jason Wong, Tasmania, Barnabas
+The Onesimus Foundation is named after a runaway slave whose name means useful (Philemon 11). On 1 December, the day the foundation opened a public survey on Tasmania's prisons, Norm read on to verses 17-20, written in the language of business: partner (koinonos, as of James and John in Luke 5:10), charge that to my account, a signed promise to pay. The debt is real; the bill is sent elsewhere. In verse 20 Paul plays on the name itself (onaimen) and turns it on Philemon. Barnabas once stood for Paul (Acts 9). Colossians 2:14, the record of debt, a bond in the debtor's hand: to Colossae Paul describes what God has done, to Philemon he does it. The foundation's work is nearer Paul's than Onesimus's: a partner who stands surety. But the letter is to Philemon and the church in his house: will home change? More than half released in Tasmania return within two years; Singapore's Yellow Ribbon Project and Jason Wong; the neighbour question.
 
 **2026-11-28 · A Good Measure**
 Titus 1:16; Titus 2:7; Titus 2:14; Titus 3:1; Titus 3:8; Titus 3:14; Titus 1:5-12; Titus 2:11-12; Titus 3:5; Matthew 5:16; Matthew 6:1-3; Acts 14:27; Matthew 25:31-46 · `/articles/a-good-measure.html`
@@ -974,7 +984,7 @@ Before it ever means to intercede, it means to fall upon — to strike, to meet 
 
 ---
 
-## Theme index (763 themes)
+## Theme index (776 themes)
 
 Every theme in use, and what carries it. A theme with more than one piece
 against it is a companion candidate.
@@ -1029,7 +1039,7 @@ against it is a companion candidate.
 - **balthasar** — [Jars of Clay](/articles/jars-of-clay.html) (article)
 - **baptism** — [Being Right With Someone](/reflections/being-right-with-someone.html) (reflection) · [Fitting](/articles/fitting.html) (article) · [I Cannot Pray This](/reflections/i-cannot-pray-this.html) (reflection)
 - **barak** — [The Last Word of the Road](/reflections/the-last-word-of-the-road.html) (reflection)
-- **barnabas** — [Men of Cyprus and Cyrene](/articles/men-of-cyprus-and-cyrene.html) (article)
+- **barnabas** — [Charge It to My Account](/articles/charge-it-to-my-account.html) (article) · [Men of Cyprus and Cyrene](/articles/men-of-cyprus-and-cyrene.html) (article)
 - **bartimaeus** — [What Do You Want Me to Do for You](/reflections/what-do-you-want-me-to-do-for-you.html) (reflection)
 - **batach** — [God Alone](/reflections/god-alone.html) (reflection) · [This I Know](/reflections/this-i-know.html) (reflection) · [I Am Like an Olive Tree](/reflections/i-am-like-an-olive-tree.html) (reflection) · [The Quiet Soul](/reflections/the-quiet-soul.html) (reflection) · [The Mountain That Cannot Be Moved](/reflections/the-mountain-that-cannot-be-moved.html) (reflection)
 - **beatitudes** — [You](/reflections/blessed-are-you.html) (reflection)
@@ -1143,7 +1153,7 @@ against it is a companion candidate.
 - **david and saul** — [Chasing Me](/reflections/chasing-me.html) (reflection)
 - **dead sea scrolls** — [Who Are the Enemies of God? — Reading Psalm 68](/articles/who-are-the-enemies-of-god.html) (article)
 - **death of the saints** — [Yaqar](/word-studies/yaqar.html) (word study)
-- **debt** — [You Have Judged Rightly](/reflections/you-have-judged-rightly.html) (reflection) · [Nobody Wants Nathan](/articles/nobody-wants-nathan.html) (article)
+- **debt** — [A Ribbon on the Tree](/reflections/a-ribbon-on-the-tree.html) (reflection) · [Charge It to My Account](/articles/charge-it-to-my-account.html) (article) · [You Have Judged Rightly](/reflections/you-have-judged-rightly.html) (reflection) · [Nobody Wants Nathan](/articles/nobody-wants-nathan.html) (article)
 - **decision-making** — [God Is Searching](/books/god-is-searching.html) (book)
 - **delegation** — [The Asking](/reflections/the-asking.html) (reflection) · [The One Thing He Wouldn't Delegate](/reflections/the-one-thing-he-wouldnt-delegate.html) (reflection) · [Measured, and Immeasurable](/articles/measured-and-immeasurable.html) (article)
 - **delight** — [I Cannot Pray This](/reflections/i-cannot-pray-this.html) (reflection)
@@ -1290,6 +1300,7 @@ against it is a companion candidate.
 - **jabez** — [Kept Anyway](/reflections/kept-anyway.html) (reflection)
 - **james and john** — [What Do You Want Me to Do for You](/reflections/what-do-you-want-me-to-do-for-you.html) (reflection)
 - **jars of clay** — [Jars of Clay](/articles/jars-of-clay.html) (article) · [Death in Us, Life in You](/articles/death-in-us-life-in-you.html) (article)
+- **jason wong** — [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
 - **jehoshaphat** — [What They Sang](/reflections/what-they-sang.html) (reflection)
 - **jesus** — [Not the Lesson I First Thought](/reflections/not-the-lesson-i-first-thought.html) (reflection) · [Our God-Sponsored Projects](/reflections/our-god-sponsored-projects.html) (reflection) · [I Cannot Pray This](/reflections/i-cannot-pray-this.html) (reflection) · [Into Your Hand](/reflections/into-your-hand.html) (reflection) · [Delivered to What?](/reflections/delivered-to-what.html) (reflection)
 - **jew and gentile** — [Hidden](/articles/hidden.html) (article) · [Peace](/articles/peace.html) (article)
@@ -1320,6 +1331,7 @@ against it is a companion candidate.
 - **knowing god** — [The Fellowship of Suffering](/articles/the-fellowship-of-suffering.html) (article) · [Those Who Know Their God](/reflections/those-who-know-their-god.html) (reflection) · [This I Know](/reflections/this-i-know.html) (reflection) · [Understanding?](/reflections/understanding.html) (reflection) · [Taste and See](/reflections/taste-and-see.html) (reflection) · [Let Him Kiss Me](/reflections/let-him-kiss-me.html) (reflection)
 - **knowledge** — [Have They No Knowledge?](/reflections/have-they-no-knowledge.html) (reflection)
 - **koinonia** — [The Fellowship of Suffering](/articles/the-fellowship-of-suffering.html) (article)
+- **koinonos** — [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
 - **labels** — [Sitting with a Sinner](/articles/sitting-with-a-sinner.html) (article)
 - **lament** — [Say It Three Times](/books/say-it-three-times.html) (book) · [New Every Morning](/reflections/new-every-morning.html) (reflection) · [My Stomach Churns](/reflections/my-stomach-churns.html) (reflection) · [Unless I Had Believed](/reflections/unless-i-had-believed.html) (reflection)
 - **last words** — [Into Your Hand](/reflections/into-your-hand.html) (reflection)
@@ -1401,7 +1413,7 @@ against it is a companion candidate.
 - **old hundredth** — [The Same Psalm](/articles/the-same-psalm.html) (article)
 - **one** — [One](/articles/one.html) (article)
 - **one thing** — [Let Him Kiss Me](/reflections/let-him-kiss-me.html) (reflection)
-- **onesimus** — [Knowing Where He Came From](/articles/knowing-where-he-came-from.html) (article)
+- **onesimus** — [A Ribbon on the Tree](/reflections/a-ribbon-on-the-tree.html) (reflection) · [Charge It to My Account](/articles/charge-it-to-my-account.html) (article) · [Knowing Where He Came From](/articles/knowing-where-he-came-from.html) (article)
 - **onesimus foundation** — [Church](/articles/church.html) (article)
 - **open door** — [Titus](/articles/titus.html) (article)
 - **organisation and life** — [Body](/articles/body.html) (article)
@@ -1412,6 +1424,7 @@ against it is a companion candidate.
 - **parable** — [The Turning Left Open](/articles/the-turning-left-open.html) (article)
 - **parliament** — [We](/articles/we.html) (article)
 - **partiality** — [I Arrived Late](/reflections/i-arrived-late.html) (reflection)
+- **partnership** — [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
 - **pastoral formation** — [Jesus as Leader](/articles/jesus-as-leader.html) (article)
 - **pastoral ministry** — [I Know You're Busy, But…](/reflections/i-know-youre-busy.html) (reflection)
 - **pastoring** — [Struck by Kindness](/articles/struck-by-kindness.html) (article) · [An Invitation to Strike](/reflections/an-invitation-to-strike.html) (reflection)
@@ -1430,6 +1443,7 @@ against it is a companion candidate.
 - **peter** — [I Arrived Late](/reflections/i-arrived-late.html) (reflection) · [Asking for Bread](/reflections/asking-for-bread.html) (reflection) · [A Man Who Runs](/books/a-man-who-runs.html) (book) · [A Shepherd Is What a Shepherd Does](/reflections/a-shepherd-is-what-a-shepherd-does.html) (reflection)
 - **peter gill** — [Yaqar](/word-studies/yaqar.html) (word study)
 - **peter's denial** — [What God Cannot Do](/articles/what-god-cannot-do.html) (article)
+- **philemon** — [A Ribbon on the Tree](/reflections/a-ribbon-on-the-tree.html) (reflection) · [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
 - **pilgrimage** — [Songs for the Road](/books/songs-for-the-road.html) (book)
 - **plain language** — [Did the Word Become a List?](/reflections/did-the-word-become-a-list.html) (reflection)
 - **poetry** — [The Song Begins in Longing](/articles/the-song-begins-in-longing.html) (article)
@@ -1449,7 +1463,7 @@ against it is a companion candidate.
 - **presumption** — [Nobody Wants Nathan](/articles/nobody-wants-nathan.html) (article)
 - **pride** — [Maturity?](/reflections/maturity.html) (reflection) · [I Know What You Are Thinking](/reflections/i-know-what-you-are-thinking.html) (reflection) · [Blue Blazers](/reflections/blue-blazers.html) (reflection) · [Psalm 75 — How Do I Pray This?](/articles/how-do-i-pray-this.html) (article) · [Pride](/reflections/pride.html) (reflection) · [Nobody Left to Say No](/articles/nobody-left-to-say-no.html) (article)
 - **principalities and powers** — [Hidden](/articles/hidden.html) (article)
-- **prison** — [Rich](/articles/rich.html) (article) · [Church](/articles/church.html) (article)
+- **prison** — [A Ribbon on the Tree](/reflections/a-ribbon-on-the-tree.html) (reflection) · [Charge It to My Account](/articles/charge-it-to-my-account.html) (article) · [Rich](/articles/rich.html) (article) · [Church](/articles/church.html) (article)
 - **prison ministry** — [Body](/articles/body.html) (article) · [The Turning Left Open](/articles/the-turning-left-open.html) (article) · [I Arrived Late](/reflections/i-arrived-late.html) (reflection) · [The Man Who Fears the Lord](/reflections/the-man-who-fears-the-lord.html) (reflection) · [Knowing Where He Came From](/articles/knowing-where-he-came-from.html) (article) · [What Do You Want Me to Do for You](/reflections/what-do-you-want-me-to-do-for-you.html) (reflection) · [Still Talking](/reflections/still-talking.html) (reflection) · [What We Did Without Knowing](/books/what-we-did-without-knowing.html) (book) · [Have You Not Read](/reflections/have-you-not-read.html) (reflection) · [Why Do You Think Evil](/reflections/why-do-you-think-evil.html) (reflection) · [I Know What You Are Thinking](/reflections/i-know-what-you-are-thinking.html) (reflection) · [So I Ask](/reflections/so-i-ask.html) (reflection) · [Seeking](/articles/seeking.html) (article) · [Love Your Enemies — What Psalm 68 Will Not Let You Do](/reflections/love-your-enemies.html) (reflection) · [Sitting with a Sinner](/articles/sitting-with-a-sinner.html) (article) · [Measured, and Immeasurable](/articles/measured-and-immeasurable.html) (article) · [The Vow?](/reflections/the-vow.html) (reflection) · [What Is Wicked in This Story?](/reflections/what-is-wicked-in-this-story.html) (reflection) · [In the Midst of the Temple](/reflections/in-the-midst-of-the-temple.html) (reflection) · [Our God-Sponsored Projects](/reflections/our-god-sponsored-projects.html) (reflection) · [Church Leadership — Marching Orders](/reflections/church-leadership-marching-orders.html) (reflection) · [A Shepherd Is What a Shepherd Does](/reflections/a-shepherd-is-what-a-shepherd-does.html) (reflection) · [The Oldest Loneliness](/books/the-oldest-loneliness.html) (book) · [The Watchman at the Railing](/reflections/the-watchman-at-the-railing.html) (reflection) · [My Stomach Churns](/reflections/my-stomach-churns.html) (reflection)
 - **professionalism** — [I Know You're Busy, But…](/reflections/i-know-youre-busy.html) (reflection)
 - **programmes and presence** — [Jars of Clay](/articles/jars-of-clay.html) (article) · [Death in Us, Life in You](/articles/death-in-us-life-in-you.html) (article)
@@ -1486,6 +1500,7 @@ against it is a companion candidate.
 - **record-keeping** — [Our God-Sponsored Projects](/articles/our-god-sponsored-projects.html) (article)
 - **refuge** — [How Precious](/reflections/how-precious.html) (reflection) · [Spot the Difference](/articles/spot-the-difference.html) (article) · [Taste and See](/reflections/taste-and-see.html) (reflection) · [Kiss the Son](/reflections/kiss-the-son.html) (reflection)
 - **rehabilitation** — [Death in Us, Life in You](/articles/death-in-us-life-in-you.html) (article)
+- **reintegration** — [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
 - **remembering** — [The Asking](/reflections/the-asking.html) (reflection) · [What God Remembers](/articles/what-god-remembers.html) (article) · [Zakar](/word-studies/zakar.html) (word study) · [The Third That Survived](/reflections/the-third-that-survived.html) (reflection)
 - **remembrance** — [Kept Anyway](/reflections/kept-anyway.html) (reflection) · [See Me Trying](/reflections/see-me-trying.html) (reflection) · [Our God-Sponsored Projects](/reflections/our-god-sponsored-projects.html) (reflection)
 - **renewal** — [A Place for Salt](/reflections/a-place-for-salt.html) (reflection)
@@ -1522,6 +1537,7 @@ against it is a companion candidate.
 - **satisfaction** — [I Shall Be Satisfied](/reflections/i-shall-be-satisfied.html) (reflection)
 - **sava** — [I Shall Be Satisfied](/reflections/i-shall-be-satisfied.html) (reflection)
 - **scribes** — [I Know What You Are Thinking](/reflections/i-know-what-you-are-thinking.html) (reflection)
+- **second chances** — [A Ribbon on the Tree](/reflections/a-ribbon-on-the-tree.html) (reflection)
 - **second mile** — [Love Your Enemies — What Psalm 68 Will Not Let You Do](/reflections/love-your-enemies.html) (reflection)
 - **secret knowledge** — [Maturity?](/reflections/maturity.html) (reflection)
 - **security** — [There It Is Again](/reflections/there-it-is-again.html) (reflection) · [The Mountain That Cannot Be Moved](/reflections/the-mountain-that-cannot-be-moved.html) (reflection)
@@ -1583,11 +1599,13 @@ against it is a companion candidate.
 - **suffering in ministry** — [Death in Us, Life in You](/articles/death-in-us-life-in-you.html) (article)
 - **super-apostles** — [I Know You're Busy, But…](/reflections/i-know-youre-busy.html) (reflection)
 - **superscriptions** — [The Thursday Psalm](/articles/the-thursday-psalm.html) (article) · [Notes for the Band](/reflections/notes-for-the-band.html) (reflection) · [Reading the Label](/articles/reading-the-label.html) (article)
+- **surety** — [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
 - **survival** — [The Third That Survived](/reflections/the-third-that-survived.html) (reflection)
 - **symphony** — [We](/articles/we.html) (article)
 - **ta'am** — [Taste and See](/reflections/taste-and-see.html) (reflection)
 - **talents** — [What We Did Without Knowing](/books/what-we-did-without-knowing.html) (book)
 - **tamid** — [The Songs for Every Day](/books/the-songs-for-every-day.html) (book) · [The Tamid Psalms](/books/the-tamid-psalms.html) (book)
+- **tasmania** — [A Ribbon on the Tree](/reflections/a-ribbon-on-the-tree.html) (reflection) · [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
 - **taste** — [Taste and See](/reflections/taste-and-see.html) (reflection)
 - **tears** — [For Your Hesed’s Sake](/articles/for-your-hesed-sake.html) (article) · [This I Know](/reflections/this-i-know.html) (reflection) · [Like Those Who Dream](/reflections/like-those-who-dream.html) (reflection)
 - **teenagers** — [Father Abraham Had One Son](/reflections/father-abraham-had-one-son.html) (reflection) · [Say It Three Times](/books/say-it-three-times.html) (book) · [Therefore](/books/therefore.html) (book)
@@ -1630,6 +1648,7 @@ against it is a companion candidate.
 - **the name of jesus** — [The Fellowship of Suffering](/articles/the-fellowship-of-suffering.html) (article)
 - **the older brother** — [Father Abraham Had One Son](/reflections/father-abraham-had-one-son.html) (reflection)
 - **the olive tree** — [I Am Like an Olive Tree](/reflections/i-am-like-an-olive-tree.html) (reflection)
+- **the onesimus foundation** — [A Ribbon on the Tree](/reflections/a-ribbon-on-the-tree.html) (reflection) · [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
 - **the optative** — [Feeling Their Way](/articles/feeling-their-way.html) (article)
 - **the outer man** — [Death in Us, Life in You](/articles/death-in-us-life-in-you.html) (article)
 - **the overlooked** — [Seeking](/articles/seeking.html) (article)
@@ -1651,6 +1670,7 @@ against it is a companion candidate.
 - **the sign of jonah** — [Who Knows](/reflections/who-knows.html) (reflection)
 - **the sinful woman** — [You Have Judged Rightly](/reflections/you-have-judged-rightly.html) (reflection)
 - **the spirit** — [I Arrived Late](/reflections/i-arrived-late.html) (reflection) · [The Love That Kindles](/reflections/the-love-that-kindles.html) (reflection) · [Justice Is Not What You Think](/reflections/justice-is-not-what-you-think.html) (reflection)
+- **the survey** — [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
 - **the teacher** — [What Cannot Be Counted](/reflections/what-cannot-be-counted.html) (reflection)
 - **the temple** — [The Songs for Every Day](/books/the-songs-for-every-day.html) (book)
 - **the temple barrier** — [Peace](/articles/peace.html) (article)
@@ -1698,6 +1718,7 @@ against it is a companion candidate.
 - **vineyard labourers** — [Still Counting](/articles/still-counting.html) (article)
 - **vision statements** — [One](/articles/one.html) (article) · [Called](/articles/called.html) (article)
 - **vocation** — [Called](/articles/called.html) (article)
+- **vouching** — [A Ribbon on the Tree](/reflections/a-ribbon-on-the-tree.html) (reflection)
 - **vows** — [The Vow?](/reflections/the-vow.html) (reflection) · [The Vow That Is Not a Payment](/articles/vows.html) (article)
 - **vulnerability** — [Blessed Is the Man](/reflections/blessed-is-the-man.html) (reflection)
 - **wages** — [A Christian's Wage](/articles/a-christians-wage.html) (article)
@@ -1715,6 +1736,7 @@ against it is a companion candidate.
 - **wedding anniversary** — [Gates](/reflections/gates.html) (reflection)
 - **weight of glory** — [Parables — You'll See](/reflections/parables-youll-see.html) (reflection)
 - **welcome** — [One](/articles/one.html) (article)
+- **welcome home** — [A Ribbon on the Tree](/reflections/a-ribbon-on-the-tree.html) (reflection) · [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
 - **whirlwind** — [Listening for the Score in Job](/reflections/listening-for-the-score.html) (reflection)
 - **who appraises** — [Yaqar](/word-studies/yaqar.html) (word study)
 - **wholeheartedness** — [Succession Planning — Everything Set in Place](/reflections/succession-planning.html) (reflection)
@@ -1734,12 +1756,13 @@ against it is a companion candidate.
 - **yachad** — [How Good and Pleasant](/reflections/how-good-and-pleasant.html) (reflection)
 - **yada** — [The Same Psalm](/articles/the-same-psalm.html) (article) · [Deceived](/reflections/deceived.html) (reflection) · [Have They No Knowledge?](/reflections/have-they-no-knowledge.html) (reflection)
 - **yaqar** — [How Precious](/reflections/how-precious.html) (reflection) · [Yaqar](/word-studies/yaqar.html) (word study)
+- **yellow ribbon project** — [A Ribbon on the Tree](/reflections/a-ribbon-on-the-tree.html) (reflection) · [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
 - **yeshu'ah** — [Gates](/reflections/gates.html) (reflection)
 - **yirat adonai** — [The Ordinary Blessing](/reflections/the-ordinary-blessing.html) (reflection)
 - **yoke** — [Different Work](/articles/different-work.html) (article)
 - **you are with me** — [Chasing Me](/reflections/chasing-me.html) (reflection)
-- **younger readers** — [Therefore](/books/therefore.html) (book) · [The Songs for Every Day](/books/the-songs-for-every-day.html) (book) · [Who Would Have Thought — Illustrated](/books/who-would-have-thought-illustrated.html) (book) · [Who Would Have Thought](/books/who-would-have-thought.html) (book)
+- **younger readers** — [A Ribbon on the Tree](/reflections/a-ribbon-on-the-tree.html) (reflection) · [Therefore](/books/therefore.html) (book) · [The Songs for Every Day](/books/the-songs-for-every-day.html) (book) · [Who Would Have Thought — Illustrated](/books/who-would-have-thought-illustrated.html) (book) · [Who Would Have Thought](/books/who-would-have-thought.html) (book)
 - **zakar** — [The Asking](/reflections/the-asking.html) (reflection) · [What God Remembers](/articles/what-god-remembers.html) (article) · [Zakar](/word-studies/zakar.html) (word study) · [Kept Anyway](/reflections/kept-anyway.html) (reflection)
 - **zechariah** — [The Piece I Keep Picking Up](/reflections/the-piece-i-keep-picking-up.html) (reflection)
 - **zion** — [Spot the Difference](/articles/spot-the-difference.html) (article) · [In the Midst of the Temple](/reflections/in-the-midst-of-the-temple.html) (reflection)
-<!-- READ-TOKEN e947f1e9 · 1744 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN f74a6ce9 · 1767 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

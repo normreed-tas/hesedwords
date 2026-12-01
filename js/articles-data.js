@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "Charge It to My Account",
+    url:      "/articles/charge-it-to-my-account.html",
+    date:     "2026-12-01",
+    scripture: ["Philemon 17-20", "Philemon 11", "Philemon 8-9", "Philemon 2", "Luke 5:10", "Acts 9:26-27", "Colossians 4:9", "Colossians 2:14", "1 John 4:19"],
+    themes:   ["Onesimus", "Philemon", "surety", "debt", "partnership", "koinonos", "welcome home", "reintegration", "prison", "the Onesimus Foundation", "the survey", "Yellow Ribbon Project", "Jason Wong", "Tasmania", "Barnabas"],
+    summary:  "The Onesimus Foundation is named after a runaway slave whose name means useful (Philemon 11). On 1 December, the day the foundation opened a public survey on Tasmania's prisons, Norm read on to verses 17-20, written in the language of business: partner (koinonos, as of James and John in Luke 5:10), charge that to my account, a signed promise to pay. The debt is real; the bill is sent elsewhere. In verse 20 Paul plays on the name itself (onaimen) and turns it on Philemon. Barnabas once stood for Paul (Acts 9). Colossians 2:14, the record of debt, a bond in the debtor's hand: to Colossae Paul describes what God has done, to Philemon he does it. The foundation's work is nearer Paul's than Onesimus's: a partner who stands surety. But the letter is to Philemon and the church in his house: will home change? More than half released in Tasmania return within two years; Singapore's Yellow Ribbon Project and Jason Wong; the neighbour question."
+  },
+  {
     title:    "A Good Measure",
     url:      "/articles/a-good-measure.html",
     date:     "2026-11-28",

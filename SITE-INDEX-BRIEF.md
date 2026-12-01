@@ -1,13 +1,14 @@
 # Hesed Words — brief index
 
-**189 pieces** — 108 reflections, 58 articles, 16 books, 7 word studies.
+**191 pieces** — 109 reflections, 59 articles, 16 books, 7 word studies.
 
 One line per piece: date · title · scripture · url. Deliberately short enough
 to read in full. Use it to answer "does this already exist?" — then read
 SITE-INDEX.md for summaries, themes and companion candidates.
 
-## Reflections (108)
+## Reflections (109)
 
+- 2026-12-01 · **A Ribbon on the Tree** · Philemon 17-20; Philemon 11; Acts 9:26-27 · `/reflections/a-ribbon-on-the-tree.html`
 - 2026-11-28 · **Chasing Me** · Psalm 23:6; Psalm 23:4; Psalm 23; 1 Samuel 26:18; Exodus 14:9 · `/reflections/chasing-me.html`
 - 2026-11-25 · **There It Is Again** · Psalm 21:7; Psalm 21:1-6; Psalm 21 · `/reflections/there-it-is-again.html`
 - 2026-11-21 · **Gates** · Psalm 9:13-14; Job 38:17; Isaiah 38:10; Ruth 4:1 · `/reflections/gates.html`
@@ -117,8 +118,9 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-05-16 · **The Far Country** · Psalm 120 · `/reflections/the-far-country.html`
 - 2026-05-01 · **Called in Righteousness** · Isaiah 42:6 · `/reflections/called-in-righteousness.html`
 
-## Articles (58)
+## Articles (59)
 
+- 2026-12-01 · **Charge It to My Account** · Philemon 17-20; Philemon 11; Philemon 8-9; Philemon 2; Luke 5:10; Acts 9:26-27; Colossians 4:9; Colossians 2:14; 1 John 4:19 · `/articles/charge-it-to-my-account.html`
 - 2026-11-28 · **A Good Measure** · Titus 1:16; Titus 2:7; Titus 2:14; Titus 3:1; Titus 3:8; Titus 3:14; Titus 1:5-12; Titus 2:11-12; Titus 3:5; Matthew 5:16; Matthew 6:1-3; Acts 14:27; Matthew 25:31-46 · `/articles/a-good-measure.html`
 - 2026-11-26 · **After the Drawing** · Song of Songs 1:4; Song of Songs 7:11-12; Psalm 119:32; Isaiah 40:31; Matthew 25:31-46; Matthew 7:22-23; Revelation 2:2-4; Jeremiah 2:2; Jeremiah 2:5; Mark 1:17; 2 Samuel 18:19-23 · `/articles/after-the-drawing.html`
 - 2026-11-26 · **What God Cannot Do** · 2 Timothy 2:11-13; Matthew 10:33; Luke 22:31-32; Luke 22:54-62; John 21:15-19; Exodus 34:6; Deuteronomy 7:9; 2 Timothy 4:16-18; 2 Timothy 4:6; 2 Timothy 1:12 · `/articles/what-god-cannot-do.html`
@@ -206,4 +208,4 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-08-03 · **Is "Wicked" a Verdict or a Character?** · Deuteronomy 25:1; 1 Kings 8:32; Exodus 23:7; Psalm 58:1 · `/word-studies/is-wicked-a-verdict-or-a-character.html`
 - 2026-07-11 · **What Is an Idle Word?** · Matthew 12:36; Matthew 20:3; 1 Timothy 5:13; 2 Peter 1:8 · `/word-studies/idle.html`
 - 2026-07-10 · **Is Jesus an Intercessor?** · Isaiah 59:16; Isaiah 53:12; 1 Samuel 22:18; Romans 8:34 · `/word-studies/jesus-intercessor.html`
-<!-- READ-TOKEN 4b15cf2a · 208 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 1039ea39 · 210 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
