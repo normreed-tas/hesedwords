@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "The Invitation",
+    url:      "/articles/the-invitation.html",
+    date:     "2026-12-03",
+    scripture: ["Hebrews 13:13", "Hebrews 1:1-2", "Hebrews 4:16", "Hebrews 5:7-9", "Hebrews 5:14", "Hebrews 6:1-3", "Hebrews 10:19-22", "Hebrews 12:18-24", "Hebrews 13:11-16", "Hebrews 3:7-15", "Hebrews 6:19-20", "Leviticus 16:27", "Exodus 33:7", "Philippians 2:8"],
+    themes:   ["Hebrews", "invitation", "let us", "RSVP", "better", "drawing near", "outside the camp", "maturity", "obedience", "the curtain", "Day of Atonement", "reproach", "today", "the authorship of Hebrews"],
+    summary:  "An introduction to Hebrews, and perhaps the first chapter of a book, RSVP. A letter with no name on it: who wrote it, God knows (Origen); but its first sentence names the one speaking. Why better: the Son beside angels, Moses, the priests and the sacrifices, without calling the old things bad; you have come to Mount Zion. Thirteen times, let us (the Greek count; fourteen in English), listed in order, tracing a journey in, on, and out. Learning: Jesus learned obedience (emathen, epathen), was made perfect, and the reader is carried on to maturity (6:1, a passive). Drawing near: the curtain is now a way in, through his flesh; hope as an anchor behind the curtain. Going out: the Day of Atonement, blood within and the body outside the camp; let us go out to him, bearing his reproach; the tent of meeting in Exodus 33:7. RSVP: today, if you hear his voice; neglect; a reply given every day until the end."
+  },
+  {
     title:    "Charge It to My Account",
     url:      "/articles/charge-it-to-my-account.html",
     date:     "2026-12-01",
