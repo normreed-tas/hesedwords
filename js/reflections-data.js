@@ -5,6 +5,14 @@
    ================================================================ */
 const ARTICLES = [
   {
+    title:    "Drawing Back the Curtains",
+    date:     "2026-12-05",
+    url:      "/reflections/drawing-back-the-curtains.html",
+    summary:  "One morning the day began at the window, not the reading. A garden with birds, rabbits and wallabies; a log cabin church and a hillside with a band of gold across it, green in a thousand shades. Asked how many greens were in the view, AI admitted thousands and settled on eight, counting the ceramic frog on the wheelbarrow. A view seen every day and easily missed. Psalm 19:1-3: the heavens declare the glory of God; there is no speech, nor are there words, whose voice is not heard. David watching the sun come out like a bridegroom. The word for knowledge is da'at: the sky has no words, yet tells us something of the One who made it. Just over nine months after a cardiac arrest, a day drawn back like curtains: how blessed am I?",
+    scripture: ["Psalm 19:1-3", "Psalm 19:5", "Psalm 19"],
+    themes:   ["creation", "the heavens declare", "noticing", "gratitude", "green", "morning", "da'at", "knowing God", "a view from the window", "cardiac arrest", "an extra day"]
+  },
+  {
     title:    "A Ribbon on the Tree",
     date:     "2026-12-01",
     url:      "/reflections/a-ribbon-on-the-tree.html",

@@ -9,11 +9,16 @@ before writing: *does something on this already exist?* and *what did it say?*
 The theme index at the foot is the fastest way in — a new piece whose theme
 already appears there probably has a companion waiting.
 
-**192 pieces** — 109 reflections, 60 articles, 16 books, 7 word studies.
+**193 pieces** — 110 reflections, 60 articles, 16 books, 7 word studies.
 
 ---
 
-## Reflections (109)
+## Reflections (110)
+
+**2026-12-05 · Drawing Back the Curtains**
+Psalm 19:1-3; Psalm 19:5; Psalm 19 · `/reflections/drawing-back-the-curtains.html`
+*Themes:* creation, the heavens declare, noticing, gratitude, green, morning, da'at, knowing God, a view from the window, cardiac arrest, an extra day
+One morning the day began at the window, not the reading. A garden with birds, rabbits and wallabies; a log cabin church and a hillside with a band of gold across it, green in a thousand shades. Asked how many greens were in the view, AI admitted thousands and settled on eight, counting the ceramic frog on the wheelbarrow. A view seen every day and easily missed. Psalm 19:1-3: the heavens declare the glory of God; there is no speech, nor are there words, whose voice is not heard. David watching the sun come out like a bridegroom. The word for knowledge is da'at: the sky has no words, yet tells us something of the One who made it. Just over nine months after a cardiac arrest, a day drawn back like curtains: how blessed am I?
 
 **2026-12-01 · A Ribbon on the Tree**
 Philemon 17-20; Philemon 11; Acts 9:26-27 · `/reflections/a-ribbon-on-the-tree.html`
@@ -989,13 +994,14 @@ Before it ever means to intercede, it means to fall upon — to strike, to meet 
 
 ---
 
-## Theme index (788 themes)
+## Theme index (793 themes)
 
 Every theme in use, and what carries it. A theme with more than one piece
 against it is a companion candidate.
 
 - **1 corinthians read-through** — [Maturity?](/reflections/maturity.html) (reflection)
 - **a city on a hill** — [Body](/articles/body.html) (article)
+- **a view from the window** — [Drawing Back the Curtains](/reflections/drawing-back-the-curtains.html) (reflection)
 - **abraham** — [What Cannot Be Counted](/reflections/what-cannot-be-counted.html) (reflection)
 - **achievement** — [Our God-Sponsored Projects](/reflections/our-god-sponsored-projects.html) (reflection)
 - **acrostic** — [Say It Three Times](/books/say-it-three-times.html) (book) · [According to Your Steadfast Love](/reflections/according-to-your-steadfast-love.html) (reflection) · [The Man Who Fears the Lord](/reflections/the-man-who-fears-the-lord.html) (reflection) · [New Every Morning](/reflections/new-every-morning.html) (reflection) · [My Stomach Churns](/reflections/my-stomach-churns.html) (reflection)
@@ -1016,6 +1022,7 @@ against it is a companion candidate.
 - **all the days of my life** — [Chasing Me](/reflections/chasing-me.html) (reflection)
 - **alphabet psalms** — [Say It Three Times](/books/say-it-three-times.html) (book)
 - **amateur** — [I Know You're Busy, But…](/reflections/i-know-youre-busy.html) (reflection)
+- **an extra day** — [Drawing Back the Curtains](/reflections/drawing-back-the-curtains.html) (reflection)
 - **anavah** — [Meekness](/articles/psalm-45-meekness.html) (article)
 - **anavim** — [Singing on Their Beds](/reflections/singing-on-their-beds.html) (reflection)
 - **ancient paths** — [Stand by the Roads](/reflections/stand-by-the-roads.html) (reflection) · [He Does Not Afflict From His Heart](/articles/he-does-not-afflict-from-his-heart.html) (article)
@@ -1086,7 +1093,7 @@ against it is a companion candidate.
 - **calvin** — [We](/articles/we.html) (article) · [Through the Spirit](/articles/through-the-spirit.html) (article)
 - **canberra** — [We](/articles/we.html) (article)
 - **canon** — [He Has Told You…](/books/he-has-told-you.html) (book)
-- **cardiac arrest** — [Chasing Me](/reflections/chasing-me.html) (reflection) · [There It Is Again](/reflections/there-it-is-again.html) (reflection) · [Gates](/reflections/gates.html) (reflection) · [How Precious](/reflections/how-precious.html) (reflection) · [The Second Morning](/reflections/the-second-morning.html) (reflection) · [What They Sang](/reflections/what-they-sang.html) (reflection) · [Parables — You'll See](/reflections/parables-youll-see.html) (reflection) · [God Alone](/reflections/god-alone.html) (reflection) · [Coincidence](/reflections/coincidence.html) (reflection)
+- **cardiac arrest** — [Drawing Back the Curtains](/reflections/drawing-back-the-curtains.html) (reflection) · [Chasing Me](/reflections/chasing-me.html) (reflection) · [There It Is Again](/reflections/there-it-is-again.html) (reflection) · [Gates](/reflections/gates.html) (reflection) · [How Precious](/reflections/how-precious.html) (reflection) · [The Second Morning](/reflections/the-second-morning.html) (reflection) · [What They Sang](/reflections/what-they-sang.html) (reflection) · [Parables — You'll See](/reflections/parables-youll-see.html) (reflection) · [God Alone](/reflections/god-alone.html) (reflection) · [Coincidence](/reflections/coincidence.html) (reflection)
 - **care** — [The Watchman at the Railing](/reflections/the-watchman-at-the-railing.html) (reflection)
 - **cause** — [The Cause I Applied For](/reflections/the-cause-i-applied-for.html) (reflection) · [Telling It Wrong](/articles/telling-it-wrong.html) (article) · [Is There Not a Cause](/reflections/is-there-not-a-cause.html) (reflection)
 - **census** — [Telling David's Census to an Eight-Year-Old](/reflections/telling-davids-census.html) (reflection)
@@ -1141,14 +1148,14 @@ against it is a companion candidate.
 - **covering** — [Blessed Is the Man](/reflections/blessed-is-the-man.html) (reflection)
 - **craig groeschel** — [Called](/articles/called.html) (article)
 - **crc** — [Profitable](/articles/profitable.html) (article)
-- **creation** — [Star Wars](/reflections/star-wars.html) (reflection)
+- **creation** — [Drawing Back the Curtains](/reflections/drawing-back-the-curtains.html) (reflection) · [Star Wars](/reflections/star-wars.html) (reflection)
 - **crete** — [Titus](/articles/titus.html) (article)
 - **cross** — [Into Your Hand](/reflections/into-your-hand.html) (reflection)
 - **crossroads** — [Stand by the Roads](/reflections/stand-by-the-roads.html) (reflection)
 - **crucifixion** — [Into Your Hand](/reflections/into-your-hand.html) (reflection) · [The Dogs at the Perimeter](/reflections/the-dogs-at-the-perimeter.html) (reflection)
 - **custom and law** — [I Arrived Late](/reflections/i-arrived-late.html) (reflection)
 - **cyrus** — [Almost the Same in the End](/reflections/almost-the-same-in-the-end.html) (reflection)
-- **da'at** — [The Fellowship of Suffering](/articles/the-fellowship-of-suffering.html) (article) · [Different Work](/articles/different-work.html) (article) · [Understanding?](/reflections/understanding.html) (reflection) · [Let Him Kiss Me](/reflections/let-him-kiss-me.html) (reflection) · [Justice Is Not What You Think](/reflections/justice-is-not-what-you-think.html) (reflection)
+- **da'at** — [Drawing Back the Curtains](/reflections/drawing-back-the-curtains.html) (reflection) · [The Fellowship of Suffering](/articles/the-fellowship-of-suffering.html) (article) · [Different Work](/articles/different-work.html) (article) · [Understanding?](/reflections/understanding.html) (reflection) · [Let Him Kiss Me](/reflections/let-him-kiss-me.html) (reflection) · [Justice Is Not What You Think](/reflections/justice-is-not-what-you-think.html) (reflection)
 - **daily psalms** — [The Thursday Psalm](/articles/the-thursday-psalm.html) (article)
 - **daily reading** — [Therefore](/books/therefore.html) (book) · [The Songs for Every Day](/books/the-songs-for-every-day.html) (book) · [The Tamid Psalms](/books/the-tamid-psalms.html) (book)
 - **damaris** — [Feeling Their Way](/articles/feeling-their-way.html) (article)
@@ -1252,9 +1259,10 @@ against it is a companion candidate.
 - **grace and works** — [A Good Measure](/articles/a-good-measure.html) (article)
 - **grammar** — [The Song Begins in Longing](/articles/the-song-begins-in-longing.html) (article)
 - **grant** — [The Cause I Applied For](/reflections/the-cause-i-applied-for.html) (reflection)
-- **gratitude** — [There It Is Again](/reflections/there-it-is-again.html) (reflection) · [Profitable](/articles/profitable.html) (article) · [The Sacrifice of Thanksgiving](/reflections/the-sacrifice-of-thanksgiving.html) (reflection)
+- **gratitude** — [Drawing Back the Curtains](/reflections/drawing-back-the-curtains.html) (reflection) · [There It Is Again](/reflections/there-it-is-again.html) (reflection) · [Profitable](/articles/profitable.html) (article) · [The Sacrifice of Thanksgiving](/reflections/the-sacrifice-of-thanksgiving.html) (reflection)
 - **graveside** — [Not Finished Waking](/articles/not-finished-waking.html) (article)
 - **great commission** — [Almost the Same in the End](/reflections/almost-the-same-in-the-end.html) (reflection)
+- **green** — [Drawing Back the Curtains](/reflections/drawing-back-the-curtains.html) (reflection)
 - **grief** — [My Stomach Churns](/reflections/my-stomach-churns.html) (reflection) · [Not Finished Waking](/articles/not-finished-waking.html) (article) · [He Does Not Afflict From His Heart](/articles/he-does-not-afflict-from-his-heart.html) (article)
 - **grievance** — [The Turning Left Open](/articles/the-turning-left-open.html) (article) · [The Sacrifice of Thanksgiving](/reflections/the-sacrifice-of-thanksgiving.html) (reflection)
 - **groping** — [Feeling Their Way](/articles/feeling-their-way.html) (article)
@@ -1338,7 +1346,7 @@ against it is a companion candidate.
 - **kindness** — [Rich](/articles/rich.html) (article) · [The Turning Left Open](/articles/the-turning-left-open.html) (article)
 - **kingship** — [Is There Not a Cause](/reflections/is-there-not-a-cause.html) (reflection) · [Meekness](/articles/psalm-45-meekness.html) (article)
 - **kiss** — [The Song Begins in Longing](/articles/the-song-begins-in-longing.html) (article)
-- **knowing god** — [The Fellowship of Suffering](/articles/the-fellowship-of-suffering.html) (article) · [Those Who Know Their God](/reflections/those-who-know-their-god.html) (reflection) · [This I Know](/reflections/this-i-know.html) (reflection) · [Understanding?](/reflections/understanding.html) (reflection) · [Taste and See](/reflections/taste-and-see.html) (reflection) · [Let Him Kiss Me](/reflections/let-him-kiss-me.html) (reflection)
+- **knowing god** — [Drawing Back the Curtains](/reflections/drawing-back-the-curtains.html) (reflection) · [The Fellowship of Suffering](/articles/the-fellowship-of-suffering.html) (article) · [Those Who Know Their God](/reflections/those-who-know-their-god.html) (reflection) · [This I Know](/reflections/this-i-know.html) (reflection) · [Understanding?](/reflections/understanding.html) (reflection) · [Taste and See](/reflections/taste-and-see.html) (reflection) · [Let Him Kiss Me](/reflections/let-him-kiss-me.html) (reflection)
 - **knowledge** — [Have They No Knowledge?](/reflections/have-they-no-knowledge.html) (reflection)
 - **koinonia** — [The Fellowship of Suffering](/articles/the-fellowship-of-suffering.html) (article)
 - **koinonos** — [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
@@ -1391,7 +1399,7 @@ against it is a companion candidate.
 - **money** — [There It Is Again](/reflections/there-it-is-again.html) (reflection)
 - **moravians** — [Seeking](/articles/seeking.html) (article)
 - **moriah** — [Telling David's Census to an Eight-Year-Old](/reflections/telling-davids-census.html) (reflection)
-- **morning** — [New Every Morning](/reflections/new-every-morning.html) (reflection)
+- **morning** — [Drawing Back the Curtains](/reflections/drawing-back-the-curtains.html) (reflection) · [New Every Morning](/reflections/new-every-morning.html) (reflection)
 - **mortality** — [The Second Morning](/reflections/the-second-morning.html) (reflection) · [Understanding?](/reflections/understanding.html) (reflection) · [Selah](/reflections/selah.html) (reflection) · [God Seeks What Has Been Driven Away](/reflections/god-seeks-what-has-been-driven-away.html) (reflection)
 - **moses** — [The Second Morning](/reflections/the-second-morning.html) (reflection) · [Have You Not Read](/reflections/have-you-not-read.html) (reflection) · [I Shall Be Satisfied](/reflections/i-shall-be-satisfied.html) (reflection)
 - **motive** — [A Good Measure](/articles/a-good-measure.html) (article)
@@ -1414,6 +1422,7 @@ against it is a companion candidate.
 - **nineveh** — [Who Knows](/reflections/who-knows.html) (reflection)
 - **not moved** — [There It Is Again](/reflections/there-it-is-again.html) (reflection)
 - **not naming** — [You Should!](/reflections/you-should.html) (reflection)
+- **noticing** — [Drawing Back the Curtains](/reflections/drawing-back-the-curtains.html) (reflection)
 - **numbering our days** — [The Second Morning](/reflections/the-second-morning.html) (reflection)
 - **oath** — [My Oath — and What It Really Means](/reflections/my-oath.html) (reflection)
 - **oaths** — [The Vow That Is Not a Payment](/articles/vows.html) (article)
@@ -1656,6 +1665,7 @@ against it is a companion candidate.
 - **the gates of zion** — [Gates](/reflections/gates.html) (reflection)
 - **the gospel of mark** — [A Man Who Runs](/books/a-man-who-runs.html) (book)
 - **the heavenly places** — [Hidden](/articles/hidden.html) (article)
+- **the heavens declare** — [Drawing Back the Curtains](/reflections/drawing-back-the-curtains.html) (reflection)
 - **the lamb** — [Nikaō](/word-studies/nikao.html) (word study)
 - **the levites** — [The Tamid Psalms](/books/the-tamid-psalms.html) (book)
 - **the list** — [After the Drawing](/articles/after-the-drawing.html) (article)
@@ -1782,4 +1792,4 @@ against it is a companion candidate.
 - **zakar** — [The Asking](/reflections/the-asking.html) (reflection) · [What God Remembers](/articles/what-god-remembers.html) (article) · [Zakar](/word-studies/zakar.html) (word study) · [Kept Anyway](/reflections/kept-anyway.html) (reflection)
 - **zechariah** — [The Piece I Keep Picking Up](/reflections/the-piece-i-keep-picking-up.html) (reflection)
 - **zion** — [Spot the Difference](/articles/spot-the-difference.html) (article) · [In the Midst of the Temple](/reflections/in-the-midst-of-the-temple.html) (reflection)
-<!-- READ-TOKEN c710d061 · 1784 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 441f8454 · 1794 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
