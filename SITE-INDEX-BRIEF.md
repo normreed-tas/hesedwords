@@ -1,6 +1,6 @@
 # Hesed Words — brief index
 
-**193 pieces** — 110 reflections, 60 articles, 16 books, 7 word studies.
+**194 pieces** — 110 reflections, 61 articles, 16 books, 7 word studies.
 
 One line per piece: date · title · scripture · url. Deliberately short enough
 to read in full. Use it to answer "does this already exist?" — then read
@@ -119,8 +119,9 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-05-16 · **The Far Country** · Psalm 120 · `/reflections/the-far-country.html`
 - 2026-05-01 · **Called in Righteousness** · Isaiah 42:6 · `/reflections/called-in-righteousness.html`
 
-## Articles (60)
+## Articles (61)
 
+- 2026-12-06 · **Rest** · Hebrews 4:1-13; Hebrews 4:1; Hebrews 4:11; Hebrews 3:16-19; Hebrews 4:2; Hebrews 4:9-10; Hebrews 4:12-13; Numbers 13; Numbers 14; Psalm 95; Joshua 21:44; 2 Timothy 4:9 · `/articles/rest.html`
 - 2026-12-03 · **The Invitation** · Hebrews 13:13; Hebrews 1:1-2; Hebrews 4:16; Hebrews 5:7-9; Hebrews 5:14; Hebrews 6:1-3; Hebrews 10:19-22; Hebrews 12:18-24; Hebrews 13:11-16; Hebrews 3:7-15; Hebrews 6:19-20; Leviticus 16:27; Exodus 33:7; Philippians 2:8 · `/articles/the-invitation.html`
 - 2026-12-01 · **Charge It to My Account** · Philemon 17-20; Philemon 11; Philemon 8-9; Philemon 2; Luke 5:10; Acts 9:26-27; Colossians 4:9; Colossians 2:14; 1 John 4:19 · `/articles/charge-it-to-my-account.html`
 - 2026-11-28 · **A Good Measure** · Titus 1:16; Titus 2:7; Titus 2:14; Titus 3:1; Titus 3:8; Titus 3:14; Titus 1:5-12; Titus 2:11-12; Titus 3:5; Matthew 5:16; Matthew 6:1-3; Acts 14:27; Matthew 25:31-46 · `/articles/a-good-measure.html`
@@ -210,4 +211,4 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-08-03 · **Is "Wicked" a Verdict or a Character?** · Deuteronomy 25:1; 1 Kings 8:32; Exodus 23:7; Psalm 58:1 · `/word-studies/is-wicked-a-verdict-or-a-character.html`
 - 2026-07-11 · **What Is an Idle Word?** · Matthew 12:36; Matthew 20:3; 1 Timothy 5:13; 2 Peter 1:8 · `/word-studies/idle.html`
 - 2026-07-10 · **Is Jesus an Intercessor?** · Isaiah 59:16; Isaiah 53:12; 1 Samuel 22:18; Romans 8:34 · `/word-studies/jesus-intercessor.html`
-<!-- READ-TOKEN 2ebc3f71 · 212 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 8f9e51d0 · 213 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

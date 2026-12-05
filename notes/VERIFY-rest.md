@@ -56,4 +56,18 @@ Both are readings, as the brief says. On 4:10 the older commentators opened take
 - `/articles/the-invitation.html` exists for the chapter 1 link. The slug `rest` is free.
 - `/reflections/different-work.html` exists.
 - The earlier piece about trying to get away to rest as a missionary was **not found** by search. Norm to name it.
-<!-- READ-TOKEN 10708c21 · 58 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+---
+
+## At publication, 6 December 2026
+
+The finished page (`articles/rest.html`) was read against this note and published unchanged. Every point above is dealt with in it:
+
+- The KJV quotation of 4:2 now begins at "mixed with faith in them that heard it", and footnote 1 says it and the reading of 4:8 are from the KJV.
+- "Hebrews uses it again near the end" replaces "once more" (C2).
+- "ends, in Greek, with the same word that opened it: *logos*" (C13).
+- "They wept that night" (B1).
+- C9 stands as Norm wrote it: "the verb is present, and those who believe are entering now".
+
+The page arrived with its ESV credit line, the pull-quote, the book note linking to *The Invitation*, and a reply at the end of each chapter. No companion line to an earlier piece on rest was included.
+<!-- READ-TOKEN a28c759d · 72 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

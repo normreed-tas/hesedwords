@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "Rest",
+    url:      "/articles/rest.html",
+    date:     "2026-12-06",
+    scripture: ["Hebrews 4:1-13", "Hebrews 4:1", "Hebrews 4:11", "Hebrews 3:16-19", "Hebrews 4:2", "Hebrews 4:9-10", "Hebrews 4:12-13", "Numbers 13", "Numbers 14", "Psalm 95", "Joshua 21:44", "2 Timothy 4:9"],
+    themes:   ["Hebrews", "rest", "let us fear", "let us strive", "RSVP", "Kadesh", "Caleb and Joshua", "unbelief", "fear", "Sabbath rest", "the word of God", "logos", "trust", "effort and rest"],
+    summary:  "Chapters 2 and 3 of RSVP, a book in progress on the invitations of Hebrews. Let us fear (4:1): the promise of entering his rest still stands, left behind where the wilderness generation dropped it. Kadesh (Numbers 13-14): twelve scouts, ten against, Caleb and Joshua for; let us choose a leader and go back to Egypt; the oath and the forty years. Hebrews takes fear away, yet asks for it here: the people feared the giants, not the loss of what God promised. The message did not benefit them, not united by faith with those who listened (4:2, in two forms). Watch for the one falling behind. Let us strive (4:11): three rests, the land under Joshua, God's own seventh-day rest, and a Sabbath rest that remains; we who have believed enter. Hurry to rest: to enter his rest is to stop trying to do what he has already done; the wrong effort of Numbers 14:40-45. The word of God, living and active, logos at start and end (4:12-13). Each chapter closes with a reply."
+  },
+  {
     title:    "The Invitation",
     url:      "/articles/the-invitation.html",
     date:     "2026-12-03",
