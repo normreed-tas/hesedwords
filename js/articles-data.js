@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "Confidence",
+    url:      "/articles/confidence.html",
+    date:     "2026-12-07",
+    scripture: ["Hebrews 4:14-16", "Hebrews 4:14", "Hebrews 4:15", "Hebrews 4:16", "Hebrews 2:17-18", "Hebrews 3:1", "Hebrews 6:18", "Hebrews 10:32-35", "Hebrews 2:11", "Matthew 10:32", "Romans 10:9", "Exodus 20:18-21", "Exodus 25:22", "Acts 4:13"],
+    themes:   ["Hebrews", "confidence", "let us hold fast", "let us draw near", "RSVP", "confession", "the great high priest", "sympathy", "temptation", "the throne of grace", "the mercy seat", "boldness", "mercy", "grace", "drift", "the navy", "Canberra"],
+    summary:  "Chapters 4 and 5 of RSVP, a book in progress on the invitations of Hebrews. Let us hold fast (4:14): straight after the word that leaves every creature naked and exposed, we have a great high priest who has passed through the heavens, Jesus, the Son of God. Hold fast is a grip (the word for taking by the hand, for seizing); confession is what is said aloud. The first readers had lost property; now the danger was drift. Norm's own story: a new Christian naval officer, a house given to the church as an office, grace in the officers' mess in Canberra, and profanities on the mirror. He is not ashamed to call them brothers. Let us draw near (4:16): a priest not unable to sympathise, tempted in every respect; the throne of grace and the mercy seat; confidence as freedom to speak; help timed for the need; Sinai, where the people stood far off. I arrive naked, and I leave clothed. Each chapter closes with a reply."
+  },
+  {
     title:    "Rest",
     url:      "/articles/rest.html",
     date:     "2026-12-06",

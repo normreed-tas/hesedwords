@@ -47,4 +47,12 @@ Both are the drafter's readings and are presented as such. The second rests on C
 - "That was some years earlier" (10:32, "recall the former days") is fair.
 - `/articles/the-invitation.html` and `/articles/rest.html` both exist for the book note. The slug `confidence` is free.
 - No glossary words.
-<!-- READ-TOKEN aa011540 · 49 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+---
+
+## At publication, 7 December 2026
+
+The finished page (`articles/confidence.html`) was compared paragraph by paragraph with the locked draft and published unchanged. The only difference from the draft is the fidelity fix above (B3): "When the people saw the lightning and the smoking mountain, and heard the thunder and the trumpet, they were afraid."
+
+The page arrived with the book note (linking *The Invitation* and *Rest*), the pull-quote ("I arrive naked, and I leave clothed in the best outfit imaginable."), a reply at the end of each chapter, and the ESV credit line. The Lewis paraphrase (C8) is still unconfirmed against the book.
+<!-- READ-TOKEN 7e6009fb · 57 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
