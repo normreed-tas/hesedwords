@@ -5,6 +5,14 @@
    ================================================================ */
 const ARTICLES = [
   {
+    title:    "More Grace",
+    date:     "2026-12-08",
+    url:      "/reflections/more-grace.html",
+    summary:  "Fifty years after graduating from the naval college, having come through the gates of HMAS Leeuwin in 1972, Norm missed the reunion at Jervis Bay but wrote his life lessons for the class book: people matter more than things, no argument is worth losing a friend over, admit mistakes freely, and under them all, discover and value the grace of God. James 4:6: but he gives more grace, greater grace, written straight after the pull of the world; God opposes the proud but gives grace to the humble. Grace runs downhill like water and collects in the low places. Classmates' paths turned out very different: you do not know what tomorrow will bring; if the Lord wills. A cardiac event on 13 February as a reminder. Not finished learning his own lesson: to value grace more. Draw near to God, and he will draw near to you. Ends with a prayer.",
+    scripture: ["James 4:6", "James 4:4-8", "James 4:13-15", "Proverbs 3:34"],
+    themes:   ["grace", "more grace", "humility", "the navy", "fifty years", "life lessons", "tomorrow", "if the Lord wills", "draw near", "cardiac arrest", "gratitude", "prayer"]
+  },
+  {
     title:    "Drawing Back the Curtains",
     date:     "2026-12-05",
     url:      "/reflections/drawing-back-the-curtains.html",

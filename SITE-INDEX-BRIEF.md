@@ -1,13 +1,14 @@
 # Hesed Words — brief index
 
-**195 pieces** — 110 reflections, 62 articles, 16 books, 7 word studies.
+**196 pieces** — 111 reflections, 62 articles, 16 books, 7 word studies.
 
 One line per piece: date · title · scripture · url. Deliberately short enough
 to read in full. Use it to answer "does this already exist?" — then read
 SITE-INDEX.md for summaries, themes and companion candidates.
 
-## Reflections (110)
+## Reflections (111)
 
+- 2026-12-08 · **More Grace** · James 4:6; James 4:4-8; James 4:13-15; Proverbs 3:34 · `/reflections/more-grace.html`
 - 2026-12-05 · **Drawing Back the Curtains** · Psalm 19:1-3; Psalm 19:5; Psalm 19 · `/reflections/drawing-back-the-curtains.html`
 - 2026-12-01 · **A Ribbon on the Tree** · Philemon 17-20; Philemon 11; Acts 9:26-27 · `/reflections/a-ribbon-on-the-tree.html`
 - 2026-11-28 · **Chasing Me** · Psalm 23:6; Psalm 23:4; Psalm 23; 1 Samuel 26:18; Exodus 14:9 · `/reflections/chasing-me.html`
@@ -212,4 +213,4 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-08-03 · **Is "Wicked" a Verdict or a Character?** · Deuteronomy 25:1; 1 Kings 8:32; Exodus 23:7; Psalm 58:1 · `/word-studies/is-wicked-a-verdict-or-a-character.html`
 - 2026-07-11 · **What Is an Idle Word?** · Matthew 12:36; Matthew 20:3; 1 Timothy 5:13; 2 Peter 1:8 · `/word-studies/idle.html`
 - 2026-07-10 · **Is Jesus an Intercessor?** · Isaiah 59:16; Isaiah 53:12; 1 Samuel 22:18; Romans 8:34 · `/word-studies/jesus-intercessor.html`
-<!-- READ-TOKEN 57e13aaa · 214 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 6e763666 · 215 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
