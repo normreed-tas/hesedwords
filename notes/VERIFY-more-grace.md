@@ -19,4 +19,8 @@ Responds to `more-grace.verify.md`. Checked by Claude Code, 8 December 2026, aga
 Norm's own (Leeuwin in 1972, the fifty years, Jervis Bay, the class book and its list, 13 February): not checked, not changed.
 
 No PDF.
-<!-- READ-TOKEN c8d9b8b2 · 21 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Added later on 8 December 2026
+
+A companion line to *Confidence* (Hebrews 4:16), at Norm's suggestion. The line says "the same invitation", not "the same word": James 4:8 has ἐγγίσατε (from ἐγγίζω) and Hebrews 4:16 has προσερχώμεθα (from προσέρχομαι). Both mean to come near.
+<!-- READ-TOKEN 2c487646 · 25 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
