@@ -66,4 +66,16 @@ She is a living person. The draft's "I don't know about her faith; we never talk
 
 - `/articles/the-invitation.html`, `/articles/rest.html` and `/articles/confidence.html` exist for the book note. The slug `faith-hope-and-love` is free.
 - Glossary links for this article: `/glossary.html#prosphatos` and `/glossary.html#aklines`.
-<!-- READ-TOKEN 20240d64 · 68 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+---
+
+## At publication, 12 December 2026
+
+The finished page (`articles/faith-hope-and-love.html`) was compared paragraph by paragraph with the locked draft and published unchanged. It differs from the draft only by the three fidelity fixes above:
+
+- Hebrews 9:18: "not even the first covenant was inaugurated without blood".
+- Hebrews 6:10: God "is not unjust so as to overlook your work and the love that you have shown…".
+- "Comic Relief and Red Nose Day", in place of "the Red Nose Appeal and Comic Relief".
+
+The page arrived with the book note (linking *The Invitation*, *Rest* and *Confidence*), the glossary links for *prosphatos* and *aklinēs*, the link to `https://www.ignitingchange.org.au/`, the pull-quote ("Faith here is walking through a door that is already open."), a reply at the end of each chapter, and the ESV credit line.
+<!-- READ-TOKEN 17ab1585 · 80 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

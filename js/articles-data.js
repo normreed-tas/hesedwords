@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "Faith, Hope and Love",
+    url:      "/articles/faith-hope-and-love.html",
+    date:     "2026-12-12",
+    scripture: ["Hebrews 10:19-25", "Hebrews 10:22", "Hebrews 10:23", "Hebrews 10:24", "Hebrews 10:25", "Hebrews 9:14", "Hebrews 6:13-18", "Hebrews 11:11", "Hebrews 11:13", "Exodus 29:4", "Exodus 29:21", "Luke 12:24-27", "Acts 15:39", "2 Thessalonians 2:1"],
+    themes:   ["Hebrews", "faith hope and love", "let us draw near", "let us hold fast", "let us consider one another", "RSVP", "a new and living way", "prosphatos", "aklines", "the curtain", "conscience", "hope", "faithfulness of God", "stir up", "meeting together", "encouragement", "the Day", "Jane Tewson", "Igniting Change", "Risdon Prison"],
+    summary:  "Chapters 6, 7 and 8 of RSVP, a book in progress on the invitations of Hebrews. Hebrews 10:19-25 is one sentence in Greek with three invitations: faith, hope and love. Let us draw near (10:22): since we have confidence and a great priest; a new (prosphatos) and living way, opened through the curtain, his flesh; hearts sprinkled and bodies washed like priests at their ordination; a true heart and full assurance. Let us hold fast (10:23): a different verb from 4:14, for the long haul; without wavering (aklines), because he who promised is faithful; Sarah; hope tested by time; these all died in faith. Let us consider one another (10:24): look closely, as at the ravens and lilies; stir up, a sharp word (paroxysm) turned to love and good works. Norm's story of Jane Tewson of Igniting Change: just because you're homeless doesn't mean you're nameless. Not neglecting to meet together, all the more as the Day draws near. Each chapter closes with a reply."
+  },
+  {
     title:    "Confidence",
     url:      "/articles/confidence.html",
     date:     "2026-12-07",
