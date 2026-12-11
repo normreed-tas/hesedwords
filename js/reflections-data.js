@@ -5,6 +5,14 @@
    ================================================================ */
 const ARTICLES = [
   {
+    title:    "It's a Matter of Taste",
+    date:     "2026-12-11",
+    url:      "/reflections/its-a-matter-of-taste.html",
+    summary:  "Psalm 34 begins with a frightened man: David at Gath, much afraid, changing his behaviour (ta'am, his taste, his good sense) and pretending to be mad. Out of that day: taste and see that the LORD is good (34:8), and come, O children, I will teach you the fear of the LORD (34:11). Goodness has to be tasted; fear has to be taught; between them is a table, where those who fear him have no lack. Most of us would not call it fear: quieter, grateful, a little smaller. It shows up later, in what you cannot forget. Mr Beaver on Aslan: not safe, but good, and the King. Selah. A conference in Kurereda, Oro Province, Papua New Guinea; a bush-materials table under a village house; Barry taking the speaker's hand, I agree with you about that; and a plane, and a pilot.",
+    scripture: ["Psalm 34", "Psalm 34:8", "Psalm 34:11", "Psalm 34:9-10", "1 Samuel 21:10-15"],
+    themes:   ["taste and see", "the fear of the LORD", "goodness", "ta'am", "David at Gath", "the table", "Aslan", "C. S. Lewis", "Papua New Guinea", "Kurereda", "provision", "prayer of agreement"]
+  },
+  {
     title:    "More Grace",
     date:     "2026-12-08",
     url:      "/reflections/more-grace.html",

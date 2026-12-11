@@ -9,11 +9,16 @@ before writing: *does something on this already exist?* and *what did it say?*
 The theme index at the foot is the fastest way in — a new piece whose theme
 already appears there probably has a companion waiting.
 
-**196 pieces** — 111 reflections, 62 articles, 16 books, 7 word studies.
+**198 pieces** — 112 reflections, 62 articles, 16 books, 8 word studies.
 
 ---
 
-## Reflections (111)
+## Reflections (112)
+
+**2026-12-11 · It's a Matter of Taste**
+Psalm 34; Psalm 34:8; Psalm 34:11; Psalm 34:9-10; 1 Samuel 21:10-15 · `/reflections/its-a-matter-of-taste.html`
+*Themes:* taste and see, the fear of the LORD, goodness, ta'am, David at Gath, the table, Aslan, C. S. Lewis, Papua New Guinea, Kurereda, provision, prayer of agreement
+Psalm 34 begins with a frightened man: David at Gath, much afraid, changing his behaviour (ta'am, his taste, his good sense) and pretending to be mad. Out of that day: taste and see that the LORD is good (34:8), and come, O children, I will teach you the fear of the LORD (34:11). Goodness has to be tasted; fear has to be taught; between them is a table, where those who fear him have no lack. Most of us would not call it fear: quieter, grateful, a little smaller. It shows up later, in what you cannot forget. Mr Beaver on Aslan: not safe, but good, and the King. Selah. A conference in Kurereda, Oro Province, Papua New Guinea; a bush-materials table under a village house; Barry taking the speaker's hand, I agree with you about that; and a plane, and a pilot.
 
 **2026-12-08 · More Grace**
 James 4:6; James 4:4-8; James 4:13-15; Proverbs 3:34 · `/reflections/more-grace.html`
@@ -970,7 +975,12 @@ A narrative meditation that enters the story of Simon of Cyrene — the man comp
 
 ---
 
-## Word Studies (7)
+## Word Studies (8)
+
+**2026-12-11 · Ta'am** [ta'am]
+Psalm 34:8; Psalm 119:66; 1 Samuel 21:13; 1 Samuel 25:33; Jonah 3:7; Ezra 6:14; Proverbs 31:18; 1 Peter 2:3; Hebrews 6:4-5 · `/word-studies/taam.html`
+*Themes:* ta'am, taste, discernment, good sense, decree, taste and see, David at Gath, Abigail, Barzillai, teth, geuomai, goodness
+Ta'am is a kitchen word: the taste of manna, of honey on Jonathan's staff, of food old Barzillai can no longer taste. It is also good sense: the ear tests words as the palate tastes food; Abigail's discretion; a gold ring in a pig's snout; the capable woman who tastes that her trading is good (ta'amah ki tov), the same pair as Psalm 34:8. At Gath David changed his ta'am and pretended to be mad, and out of that day came taste and see. It is a king's judgement given as an order: Nineveh's decree that none should taste, the decrees of God and of Persia in Ezra, Belshazzar commanding when he tasted the wine. Psalm 119:66 asks, teach me good taste (tuv ta'am), in the teth stanza; Psalm 34's teth line is taste and see. In Greek, geuomai: you have tasted that the Lord is good; he tasted death for everyone.
 
 **2026-11-02 · Yaqar** [yaqar]
 Psalm 36:7; Psalm 116:15; Isaiah 43:4; 1 Samuel 3:1; Proverbs 3:15 · `/word-studies/yaqar.html`
@@ -1009,7 +1019,7 @@ Before it ever means to intercede, it means to fall upon — to strike, to meet 
 
 ---
 
-## Theme index (817 themes)
+## Theme index (831 themes)
 
 Every theme in use, and what carries it. A theme with more than one piece
 against it is a companion candidate.
@@ -1017,6 +1027,7 @@ against it is a companion candidate.
 - **1 corinthians read-through** — [Maturity?](/reflections/maturity.html) (reflection)
 - **a city on a hill** — [Body](/articles/body.html) (article)
 - **a view from the window** — [Drawing Back the Curtains](/reflections/drawing-back-the-curtains.html) (reflection)
+- **abigail** — [Ta'am](/word-studies/taam.html) (word study)
 - **abraham** — [What Cannot Be Counted](/reflections/what-cannot-be-counted.html) (reflection)
 - **achievement** — [Our God-Sponsored Projects](/reflections/our-god-sponsored-projects.html) (reflection)
 - **acrostic** — [Say It Three Times](/books/say-it-three-times.html) (book) · [According to Your Steadfast Love](/reflections/according-to-your-steadfast-love.html) (reflection) · [The Man Who Fears the Lord](/reflections/the-man-who-fears-the-lord.html) (reflection) · [New Every Morning](/reflections/new-every-morning.html) (reflection) · [My Stomach Churns](/reflections/my-stomach-churns.html) (reflection)
@@ -1057,6 +1068,7 @@ against it is a companion candidate.
 - **ashrei** — [Say It Three Times](/books/say-it-three-times.html) (book)
 - **asking** — [The Asking](/reflections/the-asking.html) (reflection) · [Trampled](/articles/trampled.html) (article) · [So I Ask](/reflections/so-i-ask.html) (reflection) · [Draw Me](/reflections/draw-me.html) (reflection) · [Draw Me! The Voice Matters](/articles/draw-me-the-voice-matters.html) (article)
 - **asking amiss** — [An Invitation to Strike](/reflections/an-invitation-to-strike.html) (reflection)
+- **aslan** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection)
 - **assembly** — [Church](/articles/church.html) (article) · [Ezra Had the Scroll](/articles/ezra-had-the-scroll.html) (article)
 - **assessing people** — [Why Do You Think Evil](/reflections/why-do-you-think-evil.html) (reflection)
 - **assurance** — [What God Cannot Do](/articles/what-god-cannot-do.html) (article)
@@ -1068,6 +1080,7 @@ against it is a companion candidate.
 - **barak** — [The Last Word of the Road](/reflections/the-last-word-of-the-road.html) (reflection)
 - **barnabas** — [Charge It to My Account](/articles/charge-it-to-my-account.html) (article) · [Men of Cyprus and Cyrene](/articles/men-of-cyprus-and-cyrene.html) (article)
 - **bartimaeus** — [What Do You Want Me to Do for You](/reflections/what-do-you-want-me-to-do-for-you.html) (reflection)
+- **barzillai** — [Ta'am](/word-studies/taam.html) (word study)
 - **batach** — [God Alone](/reflections/god-alone.html) (reflection) · [This I Know](/reflections/this-i-know.html) (reflection) · [I Am Like an Olive Tree](/reflections/i-am-like-an-olive-tree.html) (reflection) · [The Quiet Soul](/reflections/the-quiet-soul.html) (reflection) · [The Mountain That Cannot Be Moved](/reflections/the-mountain-that-cannot-be-moved.html) (reflection)
 - **beatitudes** — [You](/reflections/blessed-are-you.html) (reflection)
 - **beauty** — [Jars of Clay](/articles/jars-of-clay.html) (article)
@@ -1103,7 +1116,7 @@ against it is a companion candidate.
 - **burnout** — [I Know You're Busy, But…](/reflections/i-know-youre-busy.html) (reflection) · [Succession Planning — Everything Set in Place](/reflections/succession-planning.html) (reflection)
 - **busyness** — [After the Drawing](/articles/after-the-drawing.html) (article) · [I Know You're Busy, But…](/reflections/i-know-youre-busy.html) (reflection)
 - **bystander** — [That Day](/books/that-day.html) (book)
-- **c. s. lewis** — [After the Drawing](/articles/after-the-drawing.html) (article)
+- **c. s. lewis** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection) · [After the Drawing](/articles/after-the-drawing.html) (article)
 - **c.s. lewis** — [The Treasure](/articles/the-treasure.html) (article) · [Parables — You'll See](/reflections/parables-youll-see.html) (reflection)
 - **caleb and joshua** — [Rest](/articles/rest.html) (article)
 - **calling** — [After the Drawing](/articles/after-the-drawing.html) (article) · [Called](/articles/called.html) (article) · [Church](/articles/church.html) (article) · [Then We Stopped](/reflections/then-we-stopped.html) (reflection)
@@ -1182,11 +1195,13 @@ against it is a companion candidate.
 - **davar** — [Telling It Wrong](/articles/telling-it-wrong.html) (article)
 - **david** — [Nobody Wants Nathan](/articles/nobody-wants-nathan.html) (article) · [Is There Not a Cause](/reflections/is-there-not-a-cause.html) (reflection) · [I Cannot Pray This](/reflections/i-cannot-pray-this.html) (reflection) · [Into Your Hand](/reflections/into-your-hand.html) (reflection) · [Let Him Kiss Me](/reflections/let-him-kiss-me.html) (reflection) · [I Shall Be Satisfied](/reflections/i-shall-be-satisfied.html) (reflection)
 - **david and saul** — [Chasing Me](/reflections/chasing-me.html) (reflection)
+- **david at gath** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection) · [Ta'am](/word-studies/taam.html) (word study)
 - **day of atonement** — [The Invitation](/articles/the-invitation.html) (article)
 - **dead sea scrolls** — [Who Are the Enemies of God? — Reading Psalm 68](/articles/who-are-the-enemies-of-god.html) (article)
 - **death of the saints** — [Yaqar](/word-studies/yaqar.html) (word study)
 - **debt** — [A Ribbon on the Tree](/reflections/a-ribbon-on-the-tree.html) (reflection) · [Charge It to My Account](/articles/charge-it-to-my-account.html) (article) · [You Have Judged Rightly](/reflections/you-have-judged-rightly.html) (reflection) · [Nobody Wants Nathan](/articles/nobody-wants-nathan.html) (article)
 - **decision-making** — [God Is Searching](/books/god-is-searching.html) (book)
+- **decree** — [Ta'am](/word-studies/taam.html) (word study)
 - **delegation** — [The Asking](/reflections/the-asking.html) (reflection) · [The One Thing He Wouldn't Delegate](/reflections/the-one-thing-he-wouldnt-delegate.html) (reflection) · [Measured, and Immeasurable](/articles/measured-and-immeasurable.html) (article)
 - **delight** — [I Cannot Pray This](/reflections/i-cannot-pray-this.html) (reflection)
 - **deliverance** — [Let Israel Say](/reflections/let-israel-say.html) (reflection)
@@ -1198,7 +1213,7 @@ against it is a companion candidate.
 - **dikaiosyne** — [Fitting](/articles/fitting.html) (article)
 - **dionysius** — [Feeling Their Way](/articles/feeling-their-way.html) (article)
 - **disagreement** — [Then We Stopped](/reflections/then-we-stopped.html) (reflection) · [Through the Spirit](/articles/through-the-spirit.html) (article)
-- **discernment** — [Then We Stopped](/reflections/then-we-stopped.html) (reflection) · [Through the Spirit](/articles/through-the-spirit.html) (article) · [Trampled](/articles/trampled.html) (article) · [So I Ask](/reflections/so-i-ask.html) (reflection)
+- **discernment** — [Ta'am](/word-studies/taam.html) (word study) · [Then We Stopped](/reflections/then-we-stopped.html) (reflection) · [Through the Spirit](/articles/through-the-spirit.html) (article) · [Trampled](/articles/trampled.html) (article) · [So I Ask](/reflections/so-i-ask.html) (reflection)
 - **discipleship** — [What Do You Want Me to Do for You](/reflections/what-do-you-want-me-to-do-for-you.html) (reflection) · [Is There Not a Cause](/reflections/is-there-not-a-cause.html) (reflection)
 - **discipline** — [Selah](/reflections/selah.html) (reflection)
 - **divine attributes** — [When Mercy and Truth Met](/books/when-mercy-and-truth-met.html) (book)
@@ -1261,6 +1276,7 @@ against it is a companion candidate.
 - **gatekeeping** — [Not the Lesson I First Thought](/reflections/not-the-lesson-i-first-thought.html) (reflection)
 - **genealogy** — [Almost the Same in the End](/reflections/almost-the-same-in-the-end.html) (reflection) · [He Named the Gatekeepers](/articles/he-named-the-gatekeepers.html) (article) · [Kept Anyway](/reflections/kept-anyway.html) (reflection)
 - **gentiles** — [Men of Cyprus and Cyrene](/articles/men-of-cyprus-and-cyrene.html) (article) · [I Arrived Late](/reflections/i-arrived-late.html) (reflection)
+- **geuomai** — [Ta'am](/word-studies/taam.html) (word study)
 - **gibbor** — [Meekness](/articles/psalm-45-meekness.html) (article)
 - **gifts** — [Body](/articles/body.html) (article) · [Therefore](/books/therefore.html) (book)
 - **gittith** — [The Thursday Psalm](/articles/the-thursday-psalm.html) (article)
@@ -1271,8 +1287,9 @@ against it is a companion candidate.
 - **god's reluctance** — [He Does Not Afflict From His Heart](/articles/he-does-not-afflict-from-his-heart.html) (article)
 - **gold** — [There It Is Again](/reflections/there-it-is-again.html) (reflection)
 - **gollum** — [How Precious](/reflections/how-precious.html) (reflection)
+- **good sense** — [Ta'am](/word-studies/taam.html) (word study)
 - **good works** — [A Good Measure](/articles/a-good-measure.html) (article)
-- **goodness** — [Taste and See](/reflections/taste-and-see.html) (reflection)
+- **goodness** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection) · [Ta'am](/word-studies/taam.html) (word study) · [Taste and See](/reflections/taste-and-see.html) (reflection)
 - **goodness and mercy** — [Chasing Me](/reflections/chasing-me.html) (reflection)
 - **goodness of god** — [Unless I Had Believed](/reflections/unless-i-had-believed.html) (reflection)
 - **governance** — [Church Leadership — Marching Orders](/reflections/church-leadership-marching-orders.html) (reflection)
@@ -1373,6 +1390,7 @@ against it is a companion candidate.
 - **knowledge** — [Have They No Knowledge?](/reflections/have-they-no-knowledge.html) (reflection)
 - **koinonia** — [The Fellowship of Suffering](/articles/the-fellowship-of-suffering.html) (article)
 - **koinonos** — [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
+- **kurereda** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection)
 - **labels** — [Sitting with a Sinner](/articles/sitting-with-a-sinner.html) (article)
 - **lament** — [Say It Three Times](/books/say-it-three-times.html) (book) · [New Every Morning](/reflections/new-every-morning.html) (reflection) · [My Stomach Churns](/reflections/my-stomach-churns.html) (reflection) · [Unless I Had Believed](/reflections/unless-i-had-believed.html) (reflection)
 - **last words** — [Into Your Hand](/reflections/into-your-hand.html) (reflection)
@@ -1471,7 +1489,7 @@ against it is a companion candidate.
 - **overcoming** — [Nikaō](/word-studies/nikao.html) (word study)
 - **overcoming evil** — [Therefore](/books/therefore.html) (book)
 - **paired psalms** — [Spot the Difference](/articles/spot-the-difference.html) (article)
-- **papua new guinea** — [Singing on Their Beds](/reflections/singing-on-their-beds.html) (reflection) · [Through the Spirit](/articles/through-the-spirit.html) (article) · [Profitable](/articles/profitable.html) (article) · [The One Thing He Wouldn't Delegate](/reflections/the-one-thing-he-wouldnt-delegate.html) (reflection)
+- **papua new guinea** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection) · [Singing on Their Beds](/reflections/singing-on-their-beds.html) (reflection) · [Through the Spirit](/articles/through-the-spirit.html) (article) · [Profitable](/articles/profitable.html) (article) · [The One Thing He Wouldn't Delegate](/reflections/the-one-thing-he-wouldnt-delegate.html) (reflection)
 - **parable** — [The Turning Left Open](/articles/the-turning-left-open.html) (article)
 - **parliament** — [We](/articles/we.html) (article)
 - **partiality** — [I Arrived Late](/reflections/i-arrived-late.html) (reflection)
@@ -1506,6 +1524,7 @@ against it is a companion candidate.
 - **prayer in church** — [How Precious](/reflections/how-precious.html) (reflection)
 - **prayer meeting** — [Coincidence](/reflections/coincidence.html) (reflection)
 - **prayer meetings** — [Singing on Their Beds](/reflections/singing-on-their-beds.html) (reflection)
+- **prayer of agreement** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection)
 - **praying scripture** — [Learning to Pray by Praying the Psalms — Until We Reach Psalm 83](/articles/until-we-reach-psalm-83.html) (article)
 - **praying together** — [We](/articles/we.html) (article)
 - **preaching** — [Who Knows](/reflections/who-knows.html) (reflection) · [Telling It Wrong](/articles/telling-it-wrong.html) (article)
@@ -1524,6 +1543,7 @@ against it is a companion candidate.
 - **prophets** — [God Is Searching](/books/god-is-searching.html) (book)
 - **prosperity** — [The Fellowship of Suffering](/articles/the-fellowship-of-suffering.html) (article)
 - **providence** — [Chasing Me](/reflections/chasing-me.html) (reflection) · [Coincidence](/reflections/coincidence.html) (reflection) · [Selah](/reflections/selah.html) (reflection) · [God Seeks What Has Been Driven Away](/reflections/god-seeks-what-has-been-driven-away.html) (reflection) · [What Cannot Be Counted](/reflections/what-cannot-be-counted.html) (reflection)
+- **provision** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection)
 - **psalm 119** — [According to Your Steadfast Love](/reflections/according-to-your-steadfast-love.html) (reflection)
 - **psalm 136** — [What They Sang](/reflections/what-they-sang.html) (reflection)
 - **psalm 23** — [Chasing Me](/reflections/chasing-me.html) (reflection)
@@ -1657,11 +1677,12 @@ against it is a companion candidate.
 - **survival** — [The Third That Survived](/reflections/the-third-that-survived.html) (reflection)
 - **sympathy** — [Confidence](/articles/confidence.html) (article)
 - **symphony** — [We](/articles/we.html) (article)
-- **ta'am** — [Taste and See](/reflections/taste-and-see.html) (reflection)
+- **ta'am** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection) · [Ta'am](/word-studies/taam.html) (word study) · [Taste and See](/reflections/taste-and-see.html) (reflection)
 - **talents** — [What We Did Without Knowing](/books/what-we-did-without-knowing.html) (book)
 - **tamid** — [The Songs for Every Day](/books/the-songs-for-every-day.html) (book) · [The Tamid Psalms](/books/the-tamid-psalms.html) (book)
 - **tasmania** — [A Ribbon on the Tree](/reflections/a-ribbon-on-the-tree.html) (reflection) · [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
-- **taste** — [Taste and See](/reflections/taste-and-see.html) (reflection)
+- **taste** — [Ta'am](/word-studies/taam.html) (word study) · [Taste and See](/reflections/taste-and-see.html) (reflection)
+- **taste and see** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection) · [Ta'am](/word-studies/taam.html) (word study)
 - **tears** — [For Your Hesed’s Sake](/articles/for-your-hesed-sake.html) (article) · [This I Know](/reflections/this-i-know.html) (reflection) · [Like Those Who Dream](/reflections/like-those-who-dream.html) (reflection)
 - **teenagers** — [Father Abraham Had One Son](/reflections/father-abraham-had-one-son.html) (reflection) · [Say It Three Times](/books/say-it-three-times.html) (book) · [Therefore](/books/therefore.html) (book)
 - **tehillah** — [Notes for the Band](/reflections/notes-for-the-band.html) (reflection) · [Reading the Label](/articles/reading-the-label.html) (article)
@@ -1672,6 +1693,7 @@ against it is a companion candidate.
 - **ten virgins** — [What We Did Without Knowing](/books/what-we-did-without-knowing.html) (book)
 - **tephillah** — [The Second Morning](/reflections/the-second-morning.html) (reflection)
 - **testimony** — [Gates](/reflections/gates.html) (reflection) · [An Interview with a Saint](/articles/an-interview-with-a-saint.html) (article) · [Taste and See](/reflections/taste-and-see.html) (reflection) · [They Have Not Prevailed](/reflections/they-have-not-prevailed.html) (reflection) · [Let Israel Say](/reflections/let-israel-say.html) (reflection)
+- **teth** — [Ta'am](/word-studies/taam.html) (word study)
 - **thankfulness** — [Have You Not Read](/reflections/have-you-not-read.html) (reflection)
 - **thanksgiving** — [Gates](/reflections/gates.html) (reflection) · [The Same Psalm](/articles/the-same-psalm.html) (article) · [Psalm 75 — How Do I Pray This?](/articles/how-do-i-pray-this.html) (article) · [The Vow That Is Not a Payment](/articles/vows.html) (article) · [The Sacrifice of Thanksgiving](/reflections/the-sacrifice-of-thanksgiving.html) (reflection)
 - **the authorship of hebrews** — [The Invitation](/articles/the-invitation.html) (article)
@@ -1692,6 +1714,7 @@ against it is a companion candidate.
 - **the face of christ** — [Jars of Clay](/articles/jars-of-clay.html) (article)
 - **the faithfulness of god** — [What God Cannot Do](/articles/what-god-cannot-do.html) (article)
 - **the father of all** — [One](/articles/one.html) (article)
+- **the fear of the lord** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection)
 - **the fool** — [Spot the Difference](/articles/spot-the-difference.html) (article)
 - **the gates of death** — [Gates](/reflections/gates.html) (reflection)
 - **the gates of zion** — [Gates](/reflections/gates.html) (reflection)
@@ -1732,6 +1755,7 @@ against it is a companion candidate.
 - **the sinful woman** — [You Have Judged Rightly](/reflections/you-have-judged-rightly.html) (reflection)
 - **the spirit** — [I Arrived Late](/reflections/i-arrived-late.html) (reflection) · [The Love That Kindles](/reflections/the-love-that-kindles.html) (reflection) · [Justice Is Not What You Think](/reflections/justice-is-not-what-you-think.html) (reflection)
 - **the survey** — [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
+- **the table** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection)
 - **the teacher** — [What Cannot Be Counted](/reflections/what-cannot-be-counted.html) (reflection)
 - **the temple** — [The Songs for Every Day](/books/the-songs-for-every-day.html) (book)
 - **the temple barrier** — [Peace](/articles/peace.html) (article)
@@ -1831,4 +1855,4 @@ against it is a companion candidate.
 - **zakar** — [The Asking](/reflections/the-asking.html) (reflection) · [What God Remembers](/articles/what-god-remembers.html) (article) · [Zakar](/word-studies/zakar.html) (word study) · [Kept Anyway](/reflections/kept-anyway.html) (reflection)
 - **zechariah** — [The Piece I Keep Picking Up](/reflections/the-piece-i-keep-picking-up.html) (reflection)
 - **zion** — [Spot the Difference](/articles/spot-the-difference.html) (article) · [In the Midst of the Temple](/reflections/in-the-midst-of-the-temple.html) (reflection)
-<!-- READ-TOKEN ae6f138b · 1833 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 2c91a115 · 1857 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

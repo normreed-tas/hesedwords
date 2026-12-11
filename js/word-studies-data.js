@@ -7,6 +7,18 @@
    ================================================================ */
 const STUDIES = [
   {
+    id:       "ws-taam",
+    word:     "טַעַם",
+    lang:     "hebrew",
+    translit: "ta'am",
+    title:    "Ta'am",
+    url:      "/word-studies/taam.html",
+    date:     "2026-12-11",
+    scripture: ["Psalm 34:8", "Psalm 119:66", "1 Samuel 21:13", "1 Samuel 25:33", "Jonah 3:7", "Ezra 6:14", "Proverbs 31:18", "1 Peter 2:3", "Hebrews 6:4-5"],
+    themes:   ["ta'am", "taste", "discernment", "good sense", "decree", "taste and see", "David at Gath", "Abigail", "Barzillai", "teth", "geuomai", "goodness"],
+    summary:  "Ta'am is a kitchen word: the taste of manna, of honey on Jonathan's staff, of food old Barzillai can no longer taste. It is also good sense: the ear tests words as the palate tastes food; Abigail's discretion; a gold ring in a pig's snout; the capable woman who tastes that her trading is good (ta'amah ki tov), the same pair as Psalm 34:8. At Gath David changed his ta'am and pretended to be mad, and out of that day came taste and see. It is a king's judgement given as an order: Nineveh's decree that none should taste, the decrees of God and of Persia in Ezra, Belshazzar commanding when he tasted the wine. Psalm 119:66 asks, teach me good taste (tuv ta'am), in the teth stanza; Psalm 34's teth line is taste and see. In Greek, geuomai: you have tasted that the Lord is good; he tasted death for everyone."
+  },
+  {
     id:       "ws-yaqar",
     word:     "יָקָר",
     lang:     "hebrew",

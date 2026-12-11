@@ -1,13 +1,14 @@
 # Hesed Words — brief index
 
-**196 pieces** — 111 reflections, 62 articles, 16 books, 7 word studies.
+**198 pieces** — 112 reflections, 62 articles, 16 books, 8 word studies.
 
 One line per piece: date · title · scripture · url. Deliberately short enough
 to read in full. Use it to answer "does this already exist?" — then read
 SITE-INDEX.md for summaries, themes and companion candidates.
 
-## Reflections (111)
+## Reflections (112)
 
+- 2026-12-11 · **It's a Matter of Taste** · Psalm 34; Psalm 34:8; Psalm 34:11; Psalm 34:9-10; 1 Samuel 21:10-15 · `/reflections/its-a-matter-of-taste.html`
 - 2026-12-08 · **More Grace** · James 4:6; James 4:4-8; James 4:13-15; Proverbs 3:34 · `/reflections/more-grace.html`
 - 2026-12-05 · **Drawing Back the Curtains** · Psalm 19:1-3; Psalm 19:5; Psalm 19 · `/reflections/drawing-back-the-curtains.html`
 - 2026-12-01 · **A Ribbon on the Tree** · Philemon 17-20; Philemon 11; Acts 9:26-27 · `/reflections/a-ribbon-on-the-tree.html`
@@ -204,8 +205,9 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2025-05-31 · **He Has Told You…** · Micah 6:8 · `/books/he-has-told-you.html`
 - 2019-04-12 · **That Day** · Mark 15:21 · `/books/that-day.html`
 
-## Word Studies (7)
+## Word Studies (8)
 
+- 2026-12-11 · **Ta'am** · Psalm 34:8; Psalm 119:66; 1 Samuel 21:13; 1 Samuel 25:33; Jonah 3:7; Ezra 6:14; Proverbs 31:18; 1 Peter 2:3; Hebrews 6:4-5 · `/word-studies/taam.html`
 - 2026-11-02 · **Yaqar** · Psalm 36:7; Psalm 116:15; Isaiah 43:4; 1 Samuel 3:1; Proverbs 3:15 · `/word-studies/yaqar.html`
 - 2026-10-04 · **Nikaō** · Revelation 12:11; John 16:33; 1 John 5:4; Revelation 5:5-6; Romans 8:37; 1 Corinthians 15:54-57 · `/word-studies/nikao.html`
 - 2026-09-10 · **Zakar** · Psalm 98:3; Genesis 8:1; Exodus 2:24; Psalm 25:6-7; Jeremiah 31:34 · `/word-studies/zakar.html`
@@ -213,4 +215,4 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-08-03 · **Is "Wicked" a Verdict or a Character?** · Deuteronomy 25:1; 1 Kings 8:32; Exodus 23:7; Psalm 58:1 · `/word-studies/is-wicked-a-verdict-or-a-character.html`
 - 2026-07-11 · **What Is an Idle Word?** · Matthew 12:36; Matthew 20:3; 1 Timothy 5:13; 2 Peter 1:8 · `/word-studies/idle.html`
 - 2026-07-10 · **Is Jesus an Intercessor?** · Isaiah 59:16; Isaiah 53:12; 1 Samuel 22:18; Romans 8:34 · `/word-studies/jesus-intercessor.html`
-<!-- READ-TOKEN 6e763666 · 215 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN e0c3972a · 217 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
