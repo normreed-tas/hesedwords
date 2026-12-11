@@ -1,4 +1,4 @@
-# VERIFY — *Faith, Hope and Love* (*RSVP* chapters 6, 7 and 8; Hebrews 10:19–25)
+# VERIFY — *Faith, Hope and Love* (*RSVP* chapters 7, 8 and 9; Hebrews 10:19–25)
 
 Responds to `faith-hope-and-love.verify.md` (prose locked 12 December 2026). Checked by Claude Code, 12 December 2026, against the draft `rsvp-ch6-8.md` as uploaded. Not yet built; the HTML is to follow.
 
@@ -78,4 +78,8 @@ The finished page (`articles/faith-hope-and-love.html`) was compared paragraph b
 - "Comic Relief and Red Nose Day", in place of "the Red Nose Appeal and Comic Relief".
 
 The page arrived with the book note (linking *The Invitation*, *Rest* and *Confidence*), the glossary links for *prosphatos* and *aklinēs*, the link to `https://www.ignitingchange.org.au/`, the pull-quote ("Faith here is walking through a door that is already open."), a reply at the end of each chapter, and the ESV credit line.
-<!-- READ-TOKEN 17ab1585 · 80 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Renumbered, 12 December 2026
+
+The brief and the first published page called these chapters 6, 7 and 8. That skipped the invitation at Hebrews 6:1 ("let us… go on to maturity"), which is chapter 6 and is still to be written. The page, its card and its manifest entry now say **chapters 7, 8 and 9**, and the book note adds: "Chapter 6, on Hebrews 6:1, is still to come." Where this note says "chapters 6, 7 and 8" or "rsvp-ch6-8", read 7, 8 and 9. *Rest* (chapters 2–3) and *Confidence* (chapters 4–5) were numbered correctly and are unchanged.
+<!-- READ-TOKEN 35491a74 · 84 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
