@@ -5,6 +5,14 @@
    ================================================================ */
 const ARTICLES = [
   {
+    title:    "Am I Really Living?",
+    date:     "2026-12-13",
+    url:      "/reflections/am-i-really-living.html",
+    summary:  "Reading 1 John 3:15, it was the word abiding that stopped Norm: no murderer has eternal life abiding in him. Eternal life is not only life that goes on for ever; it lives in a person, or does not. On the thirteenth of February his heart stopped and CPR brought him back: he is breathing, but being alive is not the same as Life living in him. This life is in his Son; whoever has the Son has life (5:11-12). A house can stand with the roof on and the power connected and still be empty. How would I know? We know that we have passed out of death into life, because we love the brothers (3:14). John writes so that we may know (5:13). Am I really living? The way I live out today, and how I love, will provide the answer.",
+    scripture: ["1 John 3:14-15", "1 John 5:11-13", "1 John 3:15", "1 John 3:14"],
+    themes:   ["eternal life", "abiding", "being alive", "life in the Son", "love for the brothers", "assurance", "1 John", "cardiac arrest", "an empty house", "today"]
+  },
+  {
     title:    "It's a Matter of Taste",
     date:     "2026-12-11",
     url:      "/reflections/its-a-matter-of-taste.html",
