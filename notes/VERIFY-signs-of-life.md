@@ -75,4 +75,36 @@ All references are right.
 ## Not for Code
 
 "Determine" against "show", and whether there is a practitioner section, are Norm's.
-<!-- READ-TOKEN 6b309322 · 77 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+---
+
+# The locked prose, and publication (13 December 2026)
+
+Responds to `signs-of-life-prose.verify.md`. Checked against the locked draft `signs-of-life.md` and published the same day as `articles/signs-of-life.html`. Nothing in the prose needed changing.
+
+## New quotations (ESV)
+
+| # | Reference | Result |
+|---|---|---|
+| 1 | 1 John 3:17 | **CONFIRMED**, word for word. |
+| 2 | 1 John 3:18 | **CONFIRMED.** The block 3:18–20 matches the ESV throughout. |
+| 3 | 1 John 1:8 | **CONFIRMED.** |
+| 4 | 1 John 1:1, "seen, heard and touched" | **CONFIRMED.** "which we have heard, which we have seen with our eyes, which we looked upon and have touched with our hands". All three are there; the ESV's order is heard, seen, touched. |
+
+Short quotations inside the prose: 4:7 "whoever loves has been born of God and knows God" and 3:15 "no murderer has eternal life abiding in him" are both exact.
+
+The block quotations already confirmed above were compared again with the draft and match. Three are shortened without changing a word: 2:3 and 3:24 drop the opening "And"; 2:9–10 stops at "abides in the light".
+
+## Claims resting on earlier answers
+
+All match what the notes found: μένω twenty-four times; three times in the four verses 3:14–17; the verbs of 3:9 in the present tense; "most likely points back" for 3:19; no number given for "little children" or for "by this we know".
+
+## The build
+
+- Built from the locked markdown. Section headings, the five bold lead-ins and the block quotations are as drafted.
+- Companion line at the top, to *Am I Really Living?*; the first mention of the reflection in the prose is also linked.
+- *da'at* is linked to the glossary at its first mention. *menō* is left plain; it has no entry.
+- Two pull-quotes, both Norm's sentences: "A doctor who takes your pulse does not make your heart beat. He finds out whether it is beating." and "I am not looking for my own goodness. I am looking for him, living here."
+- ESV credit line, the article disclaimer and the PDF.
+- **Return link:** *Am I Really Living?* now carries a companion line to this article, as its own handover asked once the article existed.
+<!-- READ-TOKEN a68914a9 · 109 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

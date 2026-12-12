@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "Signs of Life: A Diagnostic",
+    url:      "/articles/signs-of-life.html",
+    date:     "2026-12-13",
+    scripture: ["1 John", "1 John 2:3-6", "1 John 2:9-10", "1 John 2:19", "1 John 2:23", "1 John 3:9", "1 John 3:14-20", "1 John 4:12-13", "1 John 2:1", "1 John 1:1-2", "1 John 5:20"],
+    themes:   ["eternal life", "assurance", "by this we know", "abide", "meno", "signs of life", "obedience", "love for the brothers", "confessing the Son", "the Holy Spirit", "sin", "a tender conscience", "da'at", "1 John"],
+    summary:  "A companion to the reflection Am I Really Living? The way I live does not earn or produce eternal life; it shows whether it is there, as a doctor taking a pulse finds out whether the heart is beating. 1 John is a diagnostic: by this we know. Knowing him as you know a person (da'at, Norm's reading). Five signs: walking as he walked (2:6); loving the brother (2:9-10; 4:7); confessing the Son (2:23; 4:2-3); the Spirit he has given (4:13); not going on in sin (3:9, present tense; 1:8). The verb underneath: meno, abide, twenty-four times, three times in 3:14-17; something always abides; they went out from us (2:19). When the diagnosis frightens you: little children, an advocate (2:1); God is greater than our heart (3:18-20). The life made visible: no one has seen God, but if we love one another (4:12); the life was made manifest (1:2); he is the true God and eternal life (5:20)."
+  },
+  {
     title:    "The Race",
     url:      "/articles/the-race.html",
     date:     "2026-12-12",
