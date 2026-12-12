@@ -9,7 +9,7 @@ before writing: *does something on this already exist?* and *what did it say?*
 The theme index at the foot is the fastest way in — a new piece whose theme
 already appears there probably has a companion waiting.
 
-**199 pieces** — 112 reflections, 63 articles, 16 books, 8 word studies.
+**200 pieces** — 112 reflections, 64 articles, 16 books, 8 word studies.
 
 ---
 
@@ -577,7 +577,12 @@ Forty years of ministry with the word righteousness — preaching it, building t
 
 ---
 
-## Articles (63)
+## Articles (64)
+
+**2026-12-12 · Towards Maturity**
+Hebrews 5:11-6:12; Hebrews 6:1; Hebrews 5:11-14; Hebrews 6:1-3; Hebrews 6:4-8; Hebrews 6:9-12; Hebrews 1:3; Hebrews 9:14; 2 Peter 1:21; Mark 10:16; Acts 13:3 · `/articles/towards-maturity.html`
+*Themes:* Hebrews, maturity, let us go on to maturity, RSVP, dull of hearing, nothros, milk and solid food, the foundation, the six foundations, carried on, imitation, teachers, the warning passages, Derek Prince, discipleship
+Chapter 6 of RSVP, a book in progress on the invitations of Hebrews. Let us go on to maturity (6:1). Dull of hearing: you have become slow (nothros); by this time you ought to be teachers; milk, not solid food; unskilled means untried. The foundation: the word of the beginning of Christ, six things in three pairs (repentance and faith; washings and laying on of hands; resurrection and judgment), almost all familiar from the Old Testament; Derek Prince's Foundation Series; a foundation is there to carry what goes on top. Who carries: go on can mean be carried on; the Son upholds all things (1:3); the prophets carried along by the Spirit (2 Peter 1:21); not drifting. Better things: the hard warning of 6:4-6, repentance not laid again; the rained-on field; we feel sure of better things; not sluggish but imitators of those who through faith and patience inherit the promises; Abraham. A mature believer is one whom others can imitate. Closes with a reply.
 
 **2026-12-12 · Faith, Hope and Love**
 Hebrews 10:19-25; Hebrews 10:22; Hebrews 10:23; Hebrews 10:24; Hebrews 10:25; Hebrews 9:14; Hebrews 6:13-18; Hebrews 11:11; Hebrews 11:13; Exodus 29:4; Exodus 29:21; Luke 12:24-27; Acts 15:39; 2 Thessalonians 2:1 · `/articles/faith-hope-and-love.html`
@@ -1024,7 +1029,7 @@ Before it ever means to intercede, it means to fall upon — to strike, to meet 
 
 ---
 
-## Theme index (845 themes)
+## Theme index (856 themes)
 
 Every theme in use, and what carries it. A theme with more than one piece
 against it is a companion candidate.
@@ -1132,6 +1137,7 @@ against it is a companion candidate.
 - **canon** — [He Has Told You…](/books/he-has-told-you.html) (book)
 - **cardiac arrest** — [More Grace](/reflections/more-grace.html) (reflection) · [Drawing Back the Curtains](/reflections/drawing-back-the-curtains.html) (reflection) · [Chasing Me](/reflections/chasing-me.html) (reflection) · [There It Is Again](/reflections/there-it-is-again.html) (reflection) · [Gates](/reflections/gates.html) (reflection) · [How Precious](/reflections/how-precious.html) (reflection) · [The Second Morning](/reflections/the-second-morning.html) (reflection) · [What They Sang](/reflections/what-they-sang.html) (reflection) · [Parables — You'll See](/reflections/parables-youll-see.html) (reflection) · [God Alone](/reflections/god-alone.html) (reflection) · [Coincidence](/reflections/coincidence.html) (reflection)
 - **care** — [The Watchman at the Railing](/reflections/the-watchman-at-the-railing.html) (reflection)
+- **carried on** — [Towards Maturity](/articles/towards-maturity.html) (article)
 - **cause** — [The Cause I Applied For](/reflections/the-cause-i-applied-for.html) (reflection) · [Telling It Wrong](/articles/telling-it-wrong.html) (article) · [Is There Not a Cause](/reflections/is-there-not-a-cause.html) (reflection)
 - **census** — [Telling David's Census to an Eight-Year-Old](/reflections/telling-davids-census.html) (reflection)
 - **certainty** — [Those Who Know Their God](/reflections/those-who-know-their-god.html) (reflection) · [Reading Daniel Without Arithmetic](/articles/reading-daniel-without-arithmetic.html) (article) · [Deceived](/reflections/deceived.html) (reflection)
@@ -1215,6 +1221,7 @@ against it is a companion candidate.
 - **deliverance** — [Let Israel Say](/reflections/let-israel-say.html) (reflection)
 - **denial** — [What God Cannot Do](/articles/what-god-cannot-do.html) (article)
 - **dependence** — [Make Me](/reflections/make-me.html) (reflection)
+- **derek prince** — [Towards Maturity](/articles/towards-maturity.html) (article)
 - **desertion** — [The Oldest Loneliness](/books/the-oldest-loneliness.html) (book)
 - **desire** — [Draw Me](/reflections/draw-me.html) (reflection) · [Draw Me! The Voice Matters](/articles/draw-me-the-voice-matters.html) (article) · [His Name Is Oil Poured Out](/reflections/let-his-name-be-poured-out.html) (reflection) · [Let Him Kiss Me](/reflections/let-him-kiss-me.html) (reflection) · [The Love That Kindles](/reflections/the-love-that-kindles.html) (reflection) · [The Song Begins in Longing](/articles/the-song-begins-in-longing.html) (article) · [When the Heart Was Awake](/articles/when-the-heart-was-awake.html) (article)
 - **difficult prayer** — [Learning to Pray by Praying the Psalms — Until We Reach Psalm 83](/articles/until-we-reach-psalm-83.html) (article)
@@ -1222,7 +1229,7 @@ against it is a companion candidate.
 - **dionysius** — [Feeling Their Way](/articles/feeling-their-way.html) (article)
 - **disagreement** — [Then We Stopped](/reflections/then-we-stopped.html) (reflection) · [Through the Spirit](/articles/through-the-spirit.html) (article)
 - **discernment** — [Ta'am](/word-studies/taam.html) (word study) · [Then We Stopped](/reflections/then-we-stopped.html) (reflection) · [Through the Spirit](/articles/through-the-spirit.html) (article) · [Trampled](/articles/trampled.html) (article) · [So I Ask](/reflections/so-i-ask.html) (reflection)
-- **discipleship** — [What Do You Want Me to Do for You](/reflections/what-do-you-want-me-to-do-for-you.html) (reflection) · [Is There Not a Cause](/reflections/is-there-not-a-cause.html) (reflection)
+- **discipleship** — [Towards Maturity](/articles/towards-maturity.html) (article) · [What Do You Want Me to Do for You](/reflections/what-do-you-want-me-to-do-for-you.html) (reflection) · [Is There Not a Cause](/reflections/is-there-not-a-cause.html) (reflection)
 - **discipline** — [Selah](/reflections/selah.html) (reflection)
 - **divine attributes** — [When Mercy and Truth Met](/books/when-mercy-and-truth-met.html) (book)
 - **divine council** — [Job 43](/books/job-43.html) (book)
@@ -1234,6 +1241,7 @@ against it is a companion candidate.
 - **draw near** — [More Grace](/reflections/more-grace.html) (reflection)
 - **drawing near** — [The Invitation](/articles/the-invitation.html) (article)
 - **drift** — [Confidence](/articles/confidence.html) (article) · [We All Need Our Rechabites](/reflections/we-all-need-our-rechabites.html) (reflection)
+- **dull of hearing** — [Towards Maturity](/articles/towards-maturity.html) (article)
 - **dwelling** — [Who Are the Enemies of God? — Reading Psalm 68](/articles/who-are-the-enemies-of-god.html) (article) · [The Place Where God Rests](/reflections/the-place-where-god-rests.html) (reflection)
 - **each one** — [One](/articles/one.html) (article)
 - **ecclesiology** — [He Has Told You…](/books/he-has-told-you.html) (book)
@@ -1330,7 +1338,7 @@ against it is a companion candidate.
 - **heart** — [Into Your Hand](/reflections/into-your-hand.html) (reflection)
 - **hebrew** — [Unless I Had Believed](/reflections/unless-i-had-believed.html) (reflection) · [Make Me](/reflections/make-me.html) (reflection)
 - **hebrew bible order** — [Almost the Same in the End](/reflections/almost-the-same-in-the-end.html) (reflection)
-- **hebrews** — [Faith, Hope and Love](/articles/faith-hope-and-love.html) (article) · [Confidence](/articles/confidence.html) (article) · [Rest](/articles/rest.html) (article) · [The Invitation](/articles/the-invitation.html) (article)
+- **hebrews** — [Towards Maturity](/articles/towards-maturity.html) (article) · [Faith, Hope and Love](/articles/faith-hope-and-love.html) (article) · [Confidence](/articles/confidence.html) (article) · [Rest](/articles/rest.html) (article) · [The Invitation](/articles/the-invitation.html) (article)
 - **hesed** — [Chasing Me](/reflections/chasing-me.html) (reflection) · [After the Drawing](/articles/after-the-drawing.html) (article) · [What God Cannot Do](/articles/what-god-cannot-do.html) (article) · [There It Is Again](/reflections/there-it-is-again.html) (reflection) · [Rich](/articles/rich.html) (article) · [For Your Hesed’s Sake](/articles/for-your-hesed-sake.html) (article) · [Father Abraham Had One Son](/reflections/father-abraham-had-one-son.html) (reflection) · [How Precious](/reflections/how-precious.html) (reflection) · [Yaqar](/word-studies/yaqar.html) (word study) · [Say It Three Times](/books/say-it-three-times.html) (book) · [Struck by Kindness](/articles/struck-by-kindness.html) (article) · [An Invitation to Strike](/reflections/an-invitation-to-strike.html) (reflection) · [According to Your Steadfast Love](/reflections/according-to-your-steadfast-love.html) (reflection) · [A Christian's Wage](/articles/a-christians-wage.html) (article) · [The Man Who Fears the Lord](/reflections/the-man-who-fears-the-lord.html) (reflection) · [The Same Psalm](/articles/the-same-psalm.html) (article) · [The Asking](/reflections/the-asking.html) (reflection) · [What God Remembers](/articles/what-god-remembers.html) (article) · [Zakar](/word-studies/zakar.html) (word study) · [Still Talking](/reflections/still-talking.html) (reflection) · [The Second Morning](/reflections/the-second-morning.html) (reflection) · [Different Work](/articles/different-work.html) (article) · [Trampled](/articles/trampled.html) (article) · [So I Ask](/reflections/so-i-ask.html) (reflection) · [Tzedaqah / Dikaiosynē](/word-studies/tzedaqah.html) (word study) · [What They Sang](/reflections/what-they-sang.html) (reflection) · [God Alone](/reflections/god-alone.html) (reflection) · [Sitting with a Sinner](/articles/sitting-with-a-sinner.html) (article) · [Is There No Hesed in John?](/articles/is-there-no-hesed-in-john.html) (article) · [I Am Like an Olive Tree](/reflections/i-am-like-an-olive-tree.html) (reflection) · [In the Midst of the Temple](/reflections/in-the-midst-of-the-temple.html) (reflection) · [Understanding?](/reflections/understanding.html) (reflection) · [Our God-Sponsored Projects](/reflections/our-god-sponsored-projects.html) (reflection) · [Star Wars](/reflections/star-wars.html) (reflection) · [The Third That Survived](/reflections/the-third-that-survived.html) (reflection) · [New Every Morning](/reflections/new-every-morning.html) (reflection) · [Draw Me! The Voice Matters](/articles/draw-me-the-voice-matters.html) (article) · [The Love That Kindles](/reflections/the-love-that-kindles.html) (reflection) · [Kiss the Son](/reflections/kiss-the-son.html) (reflection) · [When the Heart Was Awake](/articles/when-the-heart-was-awake.html) (article) · [What Is Already Yours](/reflections/what-is-already-yours.html) (reflection) · [He Has Told You…](/books/he-has-told-you.html) (book)
 - **hesed withheld** — [What Is Wicked in This Story?](/reflections/what-is-wicked-in-this-story.html) (reflection)
 - **hevel** — [After the Drawing](/articles/after-the-drawing.html) (article) · [Called](/articles/called.html) (article) · [The Tamid Psalms](/books/the-tamid-psalms.html) (book) · [The Treasure](/articles/the-treasure.html) (article) · [God Alone](/reflections/god-alone.html) (reflection) · [Selah](/reflections/selah.html) (reflection)
@@ -1357,6 +1365,7 @@ against it is a companion candidate.
 - **igniting change** — [Faith, Hope and Love](/articles/faith-hope-and-love.html) (article)
 - **illness** — [Then We Stopped](/reflections/then-we-stopped.html) (reflection) · [Who Would Have Thought — Illustrated](/books/who-would-have-thought-illustrated.html) (book) · [Who Would Have Thought](/books/who-would-have-thought.html) (book)
 - **illustrated edition** — [Who Would Have Thought — Illustrated](/books/who-would-have-thought-illustrated.html) (book)
+- **imitation** — [Towards Maturity](/articles/towards-maturity.html) (article)
 - **imprecatory psalms** — [What Did Jesus Call Wicked?](/articles/what-did-jesus-call-wicked.html) (article) · [Learning to Pray by Praying the Psalms — Until We Reach Psalm 83](/articles/until-we-reach-psalm-83.html) (article)
 - **in christ** — [Father Abraham Had One Son](/reflections/father-abraham-had-one-son.html) (reflection)
 - **incarnation** — [Taste and See](/reflections/taste-and-see.html) (reflection) · [The Watchman at the Railing](/reflections/the-watchman-at-the-railing.html) (reflection)
@@ -1415,6 +1424,7 @@ against it is a companion candidate.
 - **let us consider one another** — [Faith, Hope and Love](/articles/faith-hope-and-love.html) (article)
 - **let us draw near** — [Faith, Hope and Love](/articles/faith-hope-and-love.html) (article) · [Confidence](/articles/confidence.html) (article)
 - **let us fear** — [Rest](/articles/rest.html) (article)
+- **let us go on to maturity** — [Towards Maturity](/articles/towards-maturity.html) (article)
 - **let us hold fast** — [Faith, Hope and Love](/articles/faith-hope-and-love.html) (article) · [Confidence](/articles/confidence.html) (article)
 - **let us strive** — [Rest](/articles/rest.html) (article)
 - **letting go** — [The Cause I Applied For](/reflections/the-cause-i-applied-for.html) (reflection)
@@ -1441,7 +1451,7 @@ against it is a companion candidate.
 - **mashak** — [Draw Me](/reflections/draw-me.html) (reflection) · [Draw Me! The Voice Matters](/articles/draw-me-the-voice-matters.html) (article)
 - **maskil** — [Notes for the Band](/reflections/notes-for-the-band.html) (reflection) · [Reading the Label](/articles/reading-the-label.html) (article)
 - **matthew** — [If You Are](/reflections/if-you-are.html) (reflection) · [Trampled](/articles/trampled.html) (article)
-- **maturity** — [The Invitation](/articles/the-invitation.html) (article) · [Body](/articles/body.html) (article) · [Maturity?](/reflections/maturity.html) (reflection)
+- **maturity** — [Towards Maturity](/articles/towards-maturity.html) (article) · [The Invitation](/articles/the-invitation.html) (article) · [Body](/articles/body.html) (article) · [Maturity?](/reflections/maturity.html) (reflection)
 - **measure** — [Body](/articles/body.html) (article) · [Measured, and Immeasurable](/articles/measured-and-immeasurable.html) (article)
 - **meditation** — [Selah](/reflections/selah.html) (reflection) · [New Every Morning](/reflections/new-every-morning.html) (reflection)
 - **meekness** — [Is There Not a Cause](/reflections/is-there-not-a-cause.html) (reflection) · [Meekness](/articles/psalm-45-meekness.html) (article)
@@ -1450,6 +1460,7 @@ against it is a companion candidate.
 - **mentors** — [Profitable](/articles/profitable.html) (article)
 - **menuha** — [The Place Where God Rests](/reflections/the-place-where-god-rests.html) (reflection) · [The Quiet Soul](/reflections/the-quiet-soul.html) (reflection) · [The House the LORD Builds](/reflections/the-house-the-lord-builds.html) (reflection)
 - **mercy** — [Confidence](/articles/confidence.html) (article) · [Rich](/articles/rich.html) (article) · [Therefore](/books/therefore.html) (book) · [A Christian's Wage](/articles/a-christians-wage.html) (article) · [Who Knows](/reflections/who-knows.html) (reflection) · [The Asking](/reflections/the-asking.html) (reflection) · [Different Work](/articles/different-work.html) (article) · [Why Do You Think Evil](/reflections/why-do-you-think-evil.html) (reflection) · [The One Thing He Wouldn't Delegate](/reflections/the-one-thing-he-wouldnt-delegate.html) (reflection) · [Measured, and Immeasurable](/articles/measured-and-immeasurable.html) (article) · [What Did Jesus Call Wicked?](/articles/what-did-jesus-call-wicked.html) (article) · [When Mercy and Truth Met](/books/when-mercy-and-truth-met.html) (book) · [The Third That Survived](/reflections/the-third-that-survived.html) (reflection)
+- **milk and solid food** — [Towards Maturity](/articles/towards-maturity.html) (article)
 - **ministry** — [Our God-Sponsored Projects](/articles/our-god-sponsored-projects.html) (article) · [Jesus as Leader](/articles/jesus-as-leader.html) (article)
 - **mishnah** — [The Tamid Psalms](/books/the-tamid-psalms.html) (book)
 - **mishpat** — [Tzedaqah / Dikaiosynē](/word-studies/tzedaqah.html) (word study) · [Church Leadership — Marching Orders](/reflections/church-leadership-marching-orders.html) (reflection) · [Star Wars](/reflections/star-wars.html) (reflection) · [My Oath — and What It Really Means](/reflections/my-oath.html) (reflection) · [Justice Is Not What You Think](/reflections/justice-is-not-what-you-think.html) (reflection) · [Our Feet Are Standing](/reflections/our-feet-are-standing.html) (reflection) · [He Has Told You…](/books/he-has-told-you.html) (book)
@@ -1485,6 +1496,7 @@ against it is a companion candidate.
 - **nineveh** — [Who Knows](/reflections/who-knows.html) (reflection)
 - **not moved** — [There It Is Again](/reflections/there-it-is-again.html) (reflection)
 - **not naming** — [You Should!](/reflections/you-should.html) (reflection)
+- **nothros** — [Towards Maturity](/articles/towards-maturity.html) (article)
 - **noticing** — [Drawing Back the Curtains](/reflections/drawing-back-the-curtains.html) (reflection)
 - **numbering our days** — [The Second Morning](/reflections/the-second-morning.html) (reflection)
 - **oath** — [My Oath — and What It Really Means](/reflections/my-oath.html) (reflection)
@@ -1612,7 +1624,7 @@ against it is a companion candidate.
 - **riv** — [Telling It Wrong](/articles/telling-it-wrong.html) (article)
 - **romans** — [The Turning Left Open](/articles/the-turning-left-open.html) (article)
 - **romans 12** — [Therefore](/books/therefore.html) (book)
-- **rsvp** — [Faith, Hope and Love](/articles/faith-hope-and-love.html) (article) · [Confidence](/articles/confidence.html) (article) · [Rest](/articles/rest.html) (article) · [The Invitation](/articles/the-invitation.html) (article)
+- **rsvp** — [Towards Maturity](/articles/towards-maturity.html) (article) · [Faith, Hope and Love](/articles/faith-hope-and-love.html) (article) · [Confidence](/articles/confidence.html) (article) · [Rest](/articles/rest.html) (article) · [The Invitation](/articles/the-invitation.html) (article)
 - **rules and signs** — [Peace](/articles/peace.html) (article)
 - **running** — [After the Drawing](/articles/after-the-drawing.html) (article)
 - **running away** — [A Man Who Runs](/books/a-man-who-runs.html) (book)
@@ -1701,6 +1713,7 @@ against it is a companion candidate.
 - **tasmania** — [A Ribbon on the Tree](/reflections/a-ribbon-on-the-tree.html) (reflection) · [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
 - **taste** — [Ta'am](/word-studies/taam.html) (word study) · [Taste and See](/reflections/taste-and-see.html) (reflection)
 - **taste and see** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection) · [Ta'am](/word-studies/taam.html) (word study)
+- **teachers** — [Towards Maturity](/articles/towards-maturity.html) (article)
 - **tears** — [For Your Hesed’s Sake](/articles/for-your-hesed-sake.html) (article) · [This I Know](/reflections/this-i-know.html) (reflection) · [Like Those Who Dream](/reflections/like-those-who-dream.html) (reflection)
 - **teenagers** — [Father Abraham Had One Son](/reflections/father-abraham-had-one-son.html) (reflection) · [Say It Three Times](/books/say-it-three-times.html) (book) · [Therefore](/books/therefore.html) (book)
 - **tehillah** — [Notes for the Band](/reflections/notes-for-the-band.html) (reflection) · [Reading the Label](/articles/reading-the-label.html) (article)
@@ -1735,6 +1748,7 @@ against it is a companion candidate.
 - **the father of all** — [One](/articles/one.html) (article)
 - **the fear of the lord** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection)
 - **the fool** — [Spot the Difference](/articles/spot-the-difference.html) (article)
+- **the foundation** — [Towards Maturity](/articles/towards-maturity.html) (article)
 - **the gates of death** — [Gates](/reflections/gates.html) (reflection)
 - **the gates of zion** — [Gates](/reflections/gates.html) (reflection)
 - **the gospel of mark** — [A Man Who Runs](/books/a-man-who-runs.html) (book)
@@ -1772,6 +1786,7 @@ against it is a companion candidate.
 - **the shema** — [One](/articles/one.html) (article)
 - **the sign of jonah** — [Who Knows](/reflections/who-knows.html) (reflection)
 - **the sinful woman** — [You Have Judged Rightly](/reflections/you-have-judged-rightly.html) (reflection)
+- **the six foundations** — [Towards Maturity](/articles/towards-maturity.html) (article)
 - **the spirit** — [I Arrived Late](/reflections/i-arrived-late.html) (reflection) · [The Love That Kindles](/reflections/the-love-that-kindles.html) (reflection) · [Justice Is Not What You Think](/reflections/justice-is-not-what-you-think.html) (reflection)
 - **the survey** — [Charge It to My Account](/articles/charge-it-to-my-account.html) (article)
 - **the table** — [It's a Matter of Taste](/reflections/its-a-matter-of-taste.html) (reflection)
@@ -1782,6 +1797,7 @@ against it is a companion candidate.
 - **the two-edged sword** — [Singing on Their Beds](/reflections/singing-on-their-beds.html) (reflection)
 - **the unjust steward** — [Rich](/articles/rich.html) (article)
 - **the vulnerable** — [Church Leadership — Marching Orders](/reflections/church-leadership-marching-orders.html) (reflection)
+- **the warning passages** — [Towards Maturity](/articles/towards-maturity.html) (article)
 - **the weak** — [A Shepherd Is What a Shepherd Does](/reflections/a-shepherd-is-what-a-shepherd-does.html) (reflection)
 - **the wicked** — [Still Talking](/reflections/still-talking.html) (reflection)
 - **the will of the lord** — [Then We Stopped](/reflections/then-we-stopped.html) (reflection)
@@ -1874,4 +1890,4 @@ against it is a companion candidate.
 - **zakar** — [The Asking](/reflections/the-asking.html) (reflection) · [What God Remembers](/articles/what-god-remembers.html) (article) · [Zakar](/word-studies/zakar.html) (word study) · [Kept Anyway](/reflections/kept-anyway.html) (reflection)
 - **zechariah** — [The Piece I Keep Picking Up](/reflections/the-piece-i-keep-picking-up.html) (reflection)
 - **zion** — [Spot the Difference](/articles/spot-the-difference.html) (article) · [In the Midst of the Temple](/reflections/in-the-midst-of-the-temple.html) (reflection)
-<!-- READ-TOKEN 7b65458f · 1876 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 8bf90d45 · 1892 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

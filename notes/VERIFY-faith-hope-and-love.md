@@ -82,4 +82,8 @@ The page arrived with the book note (linking *The Invitation*, *Rest* and *Confi
 ## Renumbered, 12 December 2026
 
 The brief and the first published page called these chapters 6, 7 and 8. That skipped the invitation at Hebrews 6:1 ("let us… go on to maturity"), which is chapter 6 and is still to be written. The page, its card and its manifest entry now say **chapters 7, 8 and 9**, and the book note adds: "Chapter 6, on Hebrews 6:1, is still to come." Where this note says "chapters 6, 7 and 8" or "rsvp-ch6-8", read 7, 8 and 9. *Rest* (chapters 2–3) and *Confidence* (chapters 4–5) were numbered correctly and are unchanged.
-<!-- READ-TOKEN 35491a74 · 84 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Later on 12 December 2026
+
+Chapter 6 was published as *Towards Maturity* (`/articles/towards-maturity.html`). The book note on this page now names and links it.
+<!-- READ-TOKEN cfd5641d · 88 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

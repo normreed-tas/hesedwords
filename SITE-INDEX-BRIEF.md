@@ -1,6 +1,6 @@
 # Hesed Words — brief index
 
-**199 pieces** — 112 reflections, 63 articles, 16 books, 8 word studies.
+**200 pieces** — 112 reflections, 64 articles, 16 books, 8 word studies.
 
 One line per piece: date · title · scripture · url. Deliberately short enough
 to read in full. Use it to answer "does this already exist?" — then read
@@ -121,8 +121,9 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-05-16 · **The Far Country** · Psalm 120 · `/reflections/the-far-country.html`
 - 2026-05-01 · **Called in Righteousness** · Isaiah 42:6 · `/reflections/called-in-righteousness.html`
 
-## Articles (63)
+## Articles (64)
 
+- 2026-12-12 · **Towards Maturity** · Hebrews 5:11-6:12; Hebrews 6:1; Hebrews 5:11-14; Hebrews 6:1-3; Hebrews 6:4-8; Hebrews 6:9-12; Hebrews 1:3; Hebrews 9:14; 2 Peter 1:21; Mark 10:16; Acts 13:3 · `/articles/towards-maturity.html`
 - 2026-12-12 · **Faith, Hope and Love** · Hebrews 10:19-25; Hebrews 10:22; Hebrews 10:23; Hebrews 10:24; Hebrews 10:25; Hebrews 9:14; Hebrews 6:13-18; Hebrews 11:11; Hebrews 11:13; Exodus 29:4; Exodus 29:21; Luke 12:24-27; Acts 15:39; 2 Thessalonians 2:1 · `/articles/faith-hope-and-love.html`
 - 2026-12-07 · **Confidence** · Hebrews 4:14-16; Hebrews 4:14; Hebrews 4:15; Hebrews 4:16; Hebrews 2:17-18; Hebrews 3:1; Hebrews 6:18; Hebrews 10:32-35; Hebrews 2:11; Matthew 10:32; Romans 10:9; Exodus 20:18-21; Exodus 25:22; Acts 4:13 · `/articles/confidence.html`
 - 2026-12-06 · **Rest** · Hebrews 4:1-13; Hebrews 4:1; Hebrews 4:11; Hebrews 3:16-19; Hebrews 4:2; Hebrews 4:9-10; Hebrews 4:12-13; Numbers 13; Numbers 14; Psalm 95; Joshua 21:44; 2 Timothy 4:9 · `/articles/rest.html`
@@ -216,4 +217,4 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-08-03 · **Is "Wicked" a Verdict or a Character?** · Deuteronomy 25:1; 1 Kings 8:32; Exodus 23:7; Psalm 58:1 · `/word-studies/is-wicked-a-verdict-or-a-character.html`
 - 2026-07-11 · **What Is an Idle Word?** · Matthew 12:36; Matthew 20:3; 1 Timothy 5:13; 2 Peter 1:8 · `/word-studies/idle.html`
 - 2026-07-10 · **Is Jesus an Intercessor?** · Isaiah 59:16; Isaiah 53:12; 1 Samuel 22:18; Romans 8:34 · `/word-studies/jesus-intercessor.html`
-<!-- READ-TOKEN 3d9817c1 · 218 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 9ec1768a · 219 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

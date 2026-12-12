@@ -48,4 +48,21 @@ Heb 5:14, for the paraphrase: "for those who have their powers of discernment tr
 - Companion pages exist: `/reflections/maturity.html` and `/word-studies/taam.html`. The slug `towards-maturity` is free.
 - There is no glossary entry for *nōthros*. Norm to say if he wants one.
 - *Faith, Hope and Love* already says "Chapter 6, on Hebrews 6:1, is still to come." When this article is published, that sentence should be changed to name and link it.
-<!-- READ-TOKEN 3b4fb475 · 50 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+---
+
+## At publication, 12 December 2026
+
+The finished page (`articles/towards-maturity.html`) was read against this note and published unchanged. It applies the three points above:
+
+- The laying on of hands now cites "(Acts 8:15–17; Mark 10:16; Acts 13:3)".
+- The Derek Prince sentence reads "The books work through these foundations one at a time."
+- The Melchizedek reading is kept, by Norm's decision.
+
+Done alongside it:
+
+- A glossary entry for *nōthros* (`#nothros`, category wisdom), from the seed in the handover. One wording fix inside it: the entry had "not to be sluggish, but imitators…" in quotation marks, which is not the ESV's wording; the quotation now begins at "sluggish". The slug is added to CONVENTIONS.md.
+- *Faith, Hope and Love*: the book note now says "Chapter 6 is *Towards Maturity*", linked, in place of "still to come". Its PDF was re-rendered.
+
+The page arrived with its companion line (*Maturity?* and *Ta'am*), the book note linking chapters 1–5 and 7–9, the pull-quote, the reply and the ESV credit line.
+<!-- READ-TOKEN 2bd2a475 · 67 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

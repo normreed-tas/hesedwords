@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "Towards Maturity",
+    url:      "/articles/towards-maturity.html",
+    date:     "2026-12-12",
+    scripture: ["Hebrews 5:11-6:12", "Hebrews 6:1", "Hebrews 5:11-14", "Hebrews 6:1-3", "Hebrews 6:4-8", "Hebrews 6:9-12", "Hebrews 1:3", "Hebrews 9:14", "2 Peter 1:21", "Mark 10:16", "Acts 13:3"],
+    themes:   ["Hebrews", "maturity", "let us go on to maturity", "RSVP", "dull of hearing", "nothros", "milk and solid food", "the foundation", "the six foundations", "carried on", "imitation", "teachers", "the warning passages", "Derek Prince", "discipleship"],
+    summary:  "Chapter 6 of RSVP, a book in progress on the invitations of Hebrews. Let us go on to maturity (6:1). Dull of hearing: you have become slow (nothros); by this time you ought to be teachers; milk, not solid food; unskilled means untried. The foundation: the word of the beginning of Christ, six things in three pairs (repentance and faith; washings and laying on of hands; resurrection and judgment), almost all familiar from the Old Testament; Derek Prince's Foundation Series; a foundation is there to carry what goes on top. Who carries: go on can mean be carried on; the Son upholds all things (1:3); the prophets carried along by the Spirit (2 Peter 1:21); not drifting. Better things: the hard warning of 6:4-6, repentance not laid again; the rained-on field; we feel sure of better things; not sluggish but imitators of those who through faith and patience inherit the promises; Abraham. A mature believer is one whom others can imitate. Closes with a reply."
+  },
+  {
     title:    "Faith, Hope and Love",
     url:      "/articles/faith-hope-and-love.html",
     date:     "2026-12-12",
