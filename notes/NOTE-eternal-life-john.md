@@ -229,4 +229,19 @@ construction land in the same clause.
   only a footnote.
 - Whether ζωή and αἰώνιος take one glossary entry or two. *(The sequence half of this
   is settled — the study falls out of the article. See "Glossary and word study" above.)*
-<!-- READ-TOKEN 11fc8e09 · 231 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+---
+
+## Update, 13 December 2026: the word study came first
+
+Norm decided on 13 December 2026 to publish the word study ahead of the article. It is live as *Eternal Life* (`/word-studies/eternal-life.html`), the third of three companions with the reflection *Am I Really Living?* and the article *Signs of Life: A Diagnostic* (both on 1 John).
+
+What this changes in the note above:
+
+- **The sequence in "Glossary and word study" is superseded.** The study did not fall out of the article; it was written before it.
+- **The glossary question is settled: two entries.** `#zoe` and `#aionios` are both in the glossary, separate, on the *da'at* / *yada* precedent.
+- **The study now carries this note's lexical material:** Daniel 12:2 and *hayyei olam*; *olam*; the Greek Old Testament's single use of the phrase; the change of tense at John 5:24; and βίος at 1 John 2:16 and 3:17 only.
+- **The John article, when it is written, should link to the study and not repeat that material.** John 17:3 was deliberately left out of the study and belongs to the article. So does John 5:26 and the question of scope (the whole gospel, or John 6).
+
+Checks for the study are in `notes/VERIFY-eternal-life.md`; the 1 John groundwork is in `notes/VERIFY-eternal-life-1-john.md` and `notes/VERIFY-signs-of-life.md`.
+<!-- READ-TOKEN 503a6986 · 246 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

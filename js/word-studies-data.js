@@ -7,6 +7,18 @@
    ================================================================ */
 const STUDIES = [
   {
+    id:       "ws-eternal-life",
+    word:     "ζωὴ αἰώνιος",
+    lang:     "greek",
+    translit: "zōē aiōnios",
+    title:    "Eternal Life",
+    url:      "/word-studies/eternal-life.html",
+    date:     "2026-12-13",
+    scripture: ["1 John 3:14-17", "Daniel 12:2", "John 5:24", "John 10:11", "1 John 2:25", "1 John 2:16", "1 John 5:12-13"],
+    themes:   ["eternal life", "zoe", "aionios", "psyche", "bios", "olam", "the age to come", "resurrection", "has not will have", "John", "1 John", "Daniel"],
+    summary:  "John's gospel and letters say that life can be had now, by those who believe in the Son. It does last for ever, but that is because of whose life it is. Greek has three words for life, and John uses all three in four verses of his first letter: zoe, life itself; psyche, the life a person can lay down; bios, livelihood. Aionios is built on aion, an age, and behind it stands the Hebrew olam. The Hebrew phrase for eternal life appears once, at Daniel 12:2, of the resurrection at the end of the age, and the Greek Old Testament has zoe aionios only there. John changes the tense: whoever believes has eternal life and has passed from death to life (John 5:24). In 1 John every use of eternal is of life; it is promised (2:25) and already had (5:12-13)."
+  },
+  {
     id:       "ws-taam",
     word:     "טַעַם",
     lang:     "hebrew",

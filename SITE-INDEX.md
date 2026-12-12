@@ -9,7 +9,7 @@ before writing: *does something on this already exist?* and *what did it say?*
 The theme index at the foot is the fastest way in — a new piece whose theme
 already appears there probably has a companion waiting.
 
-**203 pieces** — 113 reflections, 66 articles, 16 books, 8 word studies.
+**204 pieces** — 113 reflections, 66 articles, 16 books, 9 word studies.
 
 ---
 
@@ -1000,7 +1000,12 @@ A narrative meditation that enters the story of Simon of Cyrene — the man comp
 
 ---
 
-## Word Studies (8)
+## Word Studies (9)
+
+**2026-12-13 · Eternal Life** [zōē aiōnios]
+1 John 3:14-17; Daniel 12:2; John 5:24; John 10:11; 1 John 2:25; 1 John 2:16; 1 John 5:12-13 · `/word-studies/eternal-life.html`
+*Themes:* eternal life, zoe, aionios, psyche, bios, olam, the age to come, resurrection, has not will have, John, 1 John, Daniel
+John's gospel and letters say that life can be had now, by those who believe in the Son. It does last for ever, but that is because of whose life it is. Greek has three words for life, and John uses all three in four verses of his first letter: zoe, life itself; psyche, the life a person can lay down; bios, livelihood. Aionios is built on aion, an age, and behind it stands the Hebrew olam. The Hebrew phrase for eternal life appears once, at Daniel 12:2, of the resurrection at the end of the age, and the Greek Old Testament has zoe aionios only there. John changes the tense: whoever believes has eternal life and has passed from death to life (John 5:24). In 1 John every use of eternal is of life; it is promised (2:25) and already had (5:12-13).
 
 **2026-12-11 · Ta'am** [ta'am]
 Psalm 34:8; Psalm 119:66; 1 Samuel 21:13; 1 Samuel 25:33; Jonah 3:7; Ezra 6:14; Proverbs 31:18; 1 Peter 2:3; Hebrews 6:4-5 · `/word-studies/taam.html`
@@ -1044,13 +1049,13 @@ Before it ever means to intercede, it means to fall upon — to strike, to meet 
 
 ---
 
-## Theme index (878 themes)
+## Theme index (885 themes)
 
 Every theme in use, and what carries it. A theme with more than one piece
 against it is a companion candidate.
 
 - **1 corinthians read-through** — [Maturity?](/reflections/maturity.html) (reflection)
-- **1 john** — [Am I Really Living?](/reflections/am-i-really-living.html) (reflection) · [Signs of Life: A Diagnostic](/articles/signs-of-life.html) (article)
+- **1 john** — [Am I Really Living?](/reflections/am-i-really-living.html) (reflection) · [Signs of Life: A Diagnostic](/articles/signs-of-life.html) (article) · [Eternal Life](/word-studies/eternal-life.html) (word study)
 - **a change of course** — [The Race](/articles/the-race.html) (article)
 - **a city on a hill** — [Body](/articles/body.html) (article)
 - **a new and living way** — [Faith, Hope and Love](/articles/faith-hope-and-love.html) (article)
@@ -1074,6 +1079,7 @@ against it is a companion candidate.
 - **agreement** — [We](/articles/we.html) (article)
 - **ai** — [Through the Spirit](/articles/through-the-spirit.html) (article)
 - **aids ministry** — [An Interview with a Saint](/articles/an-interview-with-a-saint.html) (article)
+- **aionios** — [Eternal Life](/word-studies/eternal-life.html) (word study)
 - **ak** — [God Alone](/reflections/god-alone.html) (reflection)
 - **aklines** — [Faith, Hope and Love](/articles/faith-hope-and-love.html) (article)
 - **aletheia** — [Is There No Hesed in John?](/articles/is-there-no-hesed-in-john.html) (article)
@@ -1135,6 +1141,7 @@ against it is a companion candidate.
 - **betrayal** — [The Oldest Loneliness](/books/the-oldest-loneliness.html) (book)
 - **better** — [The Invitation](/articles/the-invitation.html) (article)
 - **binding and loosing** — [Singing on Their Beds](/reflections/singing-on-their-beds.html) (reflection)
+- **bios** — [Eternal Life](/word-studies/eternal-life.html) (word study)
 - **blandina** — [The Fellowship of Suffering](/articles/the-fellowship-of-suffering.html) (article)
 - **blessing** — [Church](/articles/church.html) (article) · [Blessed Is the Man](/reflections/blessed-is-the-man.html) (reflection) · [Kiss the Son](/reflections/kiss-the-son.html) (reflection) · [The Last Word of the Road](/reflections/the-last-word-of-the-road.html) (reflection) · [How Good and Pleasant](/reflections/how-good-and-pleasant.html) (reflection) · [The Ordinary Blessing](/reflections/the-ordinary-blessing.html) (reflection) · [Songs for the Road](/books/songs-for-the-road.html) (book)
 - **body** — [My Stomach Churns](/reflections/my-stomach-churns.html) (reflection)
@@ -1229,7 +1236,7 @@ against it is a companion candidate.
 - **daily psalms** — [The Thursday Psalm](/articles/the-thursday-psalm.html) (article)
 - **daily reading** — [Therefore](/books/therefore.html) (book) · [The Songs for Every Day](/books/the-songs-for-every-day.html) (book) · [The Tamid Psalms](/books/the-tamid-psalms.html) (book)
 - **damaris** — [Feeling Their Way](/articles/feeling-their-way.html) (article)
-- **daniel** — [Those Who Know Their God](/reflections/those-who-know-their-god.html) (reflection) · [Reading Daniel Without Arithmetic](/articles/reading-daniel-without-arithmetic.html) (article)
+- **daniel** — [Eternal Life](/word-studies/eternal-life.html) (word study) · [Those Who Know Their God](/reflections/those-who-know-their-god.html) (reflection) · [Reading Daniel Without Arithmetic](/articles/reading-daniel-without-arithmetic.html) (article)
 - **darash** — [God Is Searching](/books/god-is-searching.html) (book)
 - **davar** — [Telling It Wrong](/articles/telling-it-wrong.html) (article)
 - **david** — [Nobody Wants Nathan](/articles/nobody-wants-nathan.html) (article) · [Is There Not a Cause](/reflections/is-there-not-a-cause.html) (reflection) · [I Cannot Pray This](/reflections/i-cannot-pray-this.html) (reflection) · [Into Your Hand](/reflections/into-your-hand.html) (reflection) · [Let Him Kiss Me](/reflections/let-him-kiss-me.html) (reflection) · [I Shall Be Satisfied](/reflections/i-shall-be-satisfied.html) (reflection)
@@ -1285,7 +1292,7 @@ against it is a companion candidate.
 - **entrust** — [Into Your Hand](/reflections/into-your-hand.html) (reflection)
 - **equipping the saints** — [Body](/articles/body.html) (article)
 - **eschatology** — [Reading Daniel Without Arithmetic](/articles/reading-daniel-without-arithmetic.html) (article)
-- **eternal life** — [Am I Really Living?](/reflections/am-i-really-living.html) (reflection) · [Signs of Life: A Diagnostic](/articles/signs-of-life.html) (article) · [Asking for Bread](/reflections/asking-for-bread.html) (reflection)
+- **eternal life** — [Am I Really Living?](/reflections/am-i-really-living.html) (reflection) · [Signs of Life: A Diagnostic](/articles/signs-of-life.html) (article) · [Eternal Life](/word-studies/eternal-life.html) (word study) · [Asking for Bread](/reflections/asking-for-bread.html) (reflection)
 - **eugene peterson** — [I Know You're Busy, But…](/reflections/i-know-youre-busy.html) (reflection)
 - **every member ministry** — [Body](/articles/body.html) (article)
 - **everyday sacredness** — [The Piece I Keep Picking Up](/reflections/the-piece-i-keep-picking-up.html) (reflection)
@@ -1358,6 +1365,7 @@ against it is a companion candidate.
 - **handover** — [Succession Planning — Everything Set in Place](/reflections/succession-planning.html) (reflection)
 - **hard sayings** — [Asking for Bread](/reflections/asking-for-bread.html) (reflection)
 - **hardness of heart** — [Have You Not Read](/reflections/have-you-not-read.html) (reflection)
+- **has not will have** — [Eternal Life](/word-studies/eternal-life.html) (word study)
 - **hasidim** — [Singing on Their Beds](/reflections/singing-on-their-beds.html) (reflection)
 - **he cannot deny himself** — [What God Cannot Do](/articles/what-god-cannot-do.html) (article)
 - **healing** — [A Place for Salt](/reflections/a-place-for-salt.html) (reflection)
@@ -1410,7 +1418,7 @@ against it is a companion candidate.
 - **jesus** — [Not the Lesson I First Thought](/reflections/not-the-lesson-i-first-thought.html) (reflection) · [Our God-Sponsored Projects](/reflections/our-god-sponsored-projects.html) (reflection) · [I Cannot Pray This](/reflections/i-cannot-pray-this.html) (reflection) · [Into Your Hand](/reflections/into-your-hand.html) (reflection) · [Delivered to What?](/reflections/delivered-to-what.html) (reflection)
 - **jew and gentile** — [Hidden](/articles/hidden.html) (article) · [Peace](/articles/peace.html) (article)
 - **jewish tradition** — [The Thursday Psalm](/articles/the-thursday-psalm.html) (article)
-- **john** — [Nikaō](/word-studies/nikao.html) (word study) · [Asking for Bread](/reflections/asking-for-bread.html) (reflection)
+- **john** — [Eternal Life](/word-studies/eternal-life.html) (word study) · [Nikaō](/word-studies/nikao.html) (word study) · [Asking for Bread](/reflections/asking-for-bread.html) (reflection)
 - **john mark** — [A Man Who Runs](/books/a-man-who-runs.html) (book)
 - **john piper** — [I Know You're Busy, But…](/reflections/i-know-youre-busy.html) (reflection)
 - **john the baptist** — [Fitting](/articles/fitting.html) (article)
@@ -1538,6 +1546,7 @@ against it is a companion candidate.
 - **obedience** — [Signs of Life: A Diagnostic](/articles/signs-of-life.html) (article) · [The Invitation](/articles/the-invitation.html) (article) · [Men of Cyprus and Cyrene](/articles/men-of-cyprus-and-cyrene.html) (article) · [If You Are](/reflections/if-you-are.html) (reflection) · [Make Me](/reflections/make-me.html) (reflection) · [We All Need Our Rechabites](/reflections/we-all-need-our-rechabites.html) (reflection)
 - **obligation** — [The Vow That Is Not a Payment](/articles/vows.html) (article)
 - **occupation** — [Love Your Enemies — What Psalm 68 Will Not Let You Do](/reflections/love-your-enemies.html) (reflection)
+- **olam** — [Eternal Life](/word-studies/eternal-life.html) (word study)
 - **old hundredth** — [The Same Psalm](/articles/the-same-psalm.html) (article)
 - **one** — [One](/articles/one.html) (article)
 - **one thing** — [Let Him Kiss Me](/reflections/let-him-kiss-me.html) (reflection)
@@ -1611,6 +1620,7 @@ against it is a companion candidate.
 - **psalm headings** — [The Second Morning](/reflections/the-second-morning.html) (reflection)
 - **psalms** — [The Songs for Every Day](/books/the-songs-for-every-day.html) (book) · [The Tamid Psalms](/books/the-tamid-psalms.html) (book) · [Notes for the Band](/reflections/notes-for-the-band.html) (reflection)
 - **psalms of ascent** — [The Last Word of the Road](/reflections/the-last-word-of-the-road.html) (reflection) · [How Good and Pleasant](/reflections/how-good-and-pleasant.html) (reflection) · [The Place Where God Rests](/reflections/the-place-where-god-rests.html) (reflection) · [The Quiet Soul](/reflections/the-quiet-soul.html) (reflection) · [Out of the Depths](/reflections/out-of-the-depths.html) (reflection) · [They Have Not Prevailed](/reflections/they-have-not-prevailed.html) (reflection) · [The Ordinary Blessing](/reflections/the-ordinary-blessing.html) (reflection) · [Songs for the Road](/books/songs-for-the-road.html) (book) · [The House the LORD Builds](/reflections/the-house-the-lord-builds.html) (reflection) · [Like Those Who Dream](/reflections/like-those-who-dream.html) (reflection) · [The Mountain That Cannot Be Moved](/reflections/the-mountain-that-cannot-be-moved.html) (reflection) · [Let Israel Say](/reflections/let-israel-say.html) (reflection) · [Eyes Fixed Upward](/reflections/eyes-fixed-upward.html) (reflection) · [Our Feet Are Standing](/reflections/our-feet-are-standing.html) (reflection) · [The Keeper on the Road](/reflections/the-keeper-on-the-road.html) (reflection) · [The Far Country](/reflections/the-far-country.html) (reflection)
+- **psyche** — [Eternal Life](/word-studies/eternal-life.html) (word study)
 - **psēlaphaō** — [Feeling Their Way](/articles/feeling-their-way.html) (article)
 - **public praise** — [Gates](/reflections/gates.html) (reflection)
 - **public reading** — [Ezra Had the Scroll](/articles/ezra-had-the-scroll.html) (article)
@@ -1642,7 +1652,7 @@ against it is a companion candidate.
 - **rest** — [Rest](/articles/rest.html) (article) · [Singing on Their Beds](/reflections/singing-on-their-beds.html) (reflection) · [The Songs for Every Day](/books/the-songs-for-every-day.html) (book) · [Different Work](/articles/different-work.html) (article) · [Stand by the Roads](/reflections/stand-by-the-roads.html) (reflection) · [The Quiet Soul](/reflections/the-quiet-soul.html) (reflection) · [The House the LORD Builds](/reflections/the-house-the-lord-builds.html) (reflection)
 - **restoration** — [What God Cannot Do](/articles/what-god-cannot-do.html) (article) · [A Place for Salt](/reflections/a-place-for-salt.html) (reflection) · [Church Leadership — Marching Orders](/reflections/church-leadership-marching-orders.html) (reflection) · [The Man Who Opened His Hand](/books/the-open-hand.html) (book) · [Like Those Who Dream](/reflections/like-those-who-dream.html) (reflection)
 - **restraint** — [Idle Words](/reflections/idle-words.html) (reflection)
-- **resurrection** — [Feeling Their Way](/articles/feeling-their-way.html) (article) · [Into Your Hand](/reflections/into-your-hand.html) (reflection) · [Not Finished Waking](/articles/not-finished-waking.html) (article)
+- **resurrection** — [Eternal Life](/word-studies/eternal-life.html) (word study) · [Feeling Their Way](/articles/feeling-their-way.html) (article) · [Into Your Hand](/reflections/into-your-hand.html) (reflection) · [Not Finished Waking](/articles/not-finished-waking.html) (article)
 - **revelation** — [Hidden](/articles/hidden.html) (article) · [Nikaō](/word-studies/nikao.html) (word study)
 - **revenge** — [Therefore](/books/therefore.html) (book)
 - **reward** — [A Christian's Wage](/articles/a-christians-wage.html) (article) · [Still Counting](/articles/still-counting.html) (article)
@@ -1762,6 +1772,7 @@ against it is a companion candidate.
 - **teth** — [Ta'am](/word-studies/taam.html) (word study)
 - **thankfulness** — [Have You Not Read](/reflections/have-you-not-read.html) (reflection)
 - **thanksgiving** — [Gates](/reflections/gates.html) (reflection) · [The Same Psalm](/articles/the-same-psalm.html) (article) · [Psalm 75 — How Do I Pray This?](/articles/how-do-i-pray-this.html) (article) · [The Vow That Is Not a Payment](/articles/vows.html) (article) · [The Sacrifice of Thanksgiving](/reflections/the-sacrifice-of-thanksgiving.html) (reflection)
+- **the age to come** — [Eternal Life](/word-studies/eternal-life.html) (word study)
 - **the authorship of hebrews** — [The Invitation](/articles/the-invitation.html) (article)
 - **the bench** — [What Is Wicked in This Story?](/reflections/what-is-wicked-in-this-story.html) (reflection) · [What Did Jesus Call Wicked?](/articles/what-did-jesus-call-wicked.html) (article)
 - **the body** — [Therefore](/books/therefore.html) (book)
@@ -1927,4 +1938,5 @@ against it is a companion candidate.
 - **zakar** — [The Asking](/reflections/the-asking.html) (reflection) · [What God Remembers](/articles/what-god-remembers.html) (article) · [Zakar](/word-studies/zakar.html) (word study) · [Kept Anyway](/reflections/kept-anyway.html) (reflection)
 - **zechariah** — [The Piece I Keep Picking Up](/reflections/the-piece-i-keep-picking-up.html) (reflection)
 - **zion** — [Spot the Difference](/articles/spot-the-difference.html) (article) · [In the Midst of the Temple](/reflections/in-the-midst-of-the-temple.html) (reflection)
-<!-- READ-TOKEN f16e157e · 1929 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+- **zoe** — [Eternal Life](/word-studies/eternal-life.html) (word study)
+<!-- READ-TOKEN d71fba53 · 1941 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

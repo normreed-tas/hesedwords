@@ -111,9 +111,11 @@ in the Hebrew Bible, at Daniel 12:2, and `εἰς ζωὴν αἰώνιον` occ
 only there (in both Greek Daniels) and in Psalms of Solomon 3:12, which is quoting it. So
 the phrase Jesus moves into the present tense had a single address. Open: whether the
 article covers the gospel or holds to John 6, and whether ζωή and αἰώνιος take one
-glossary entry or two — both Norm's call. **The sequence is settled: the word study
-falls out of the article, written during it rather than before it**, so the article is
-the next thing drafted. John 5:26 is marked in the note as a boundary — the strongest verse
+glossary entry or two — both Norm's call. **Superseded 13 December 2026:** the word study
+was written first and is published as *Eternal Life* (`/word-studies/eternal-life.html`),
+with two glossary entries, `#zoe` and `#aionios`. It carries this note's lexical material
+(Daniel 12:2, *olam*, the present tense, βίος). When the John article is written it should
+link to that study and not repeat it. John 17:3 was deliberately left for the article. John 5:26 is marked in the note as a boundary — the strongest verse
 for the case and the one most likely to pull the piece into christology it cannot carry.
 
 ### The Father-Son relation as John's frame
@@ -381,4 +383,4 @@ piece was retired, or whether it still stands exactly as it was.
 own documents on a fragment. If a line comes back to Norm, say so — the search is cheap.
 Absent that, do not invent an angle to fill the gap. A struck entry carrying an invented
 brief is worse than an empty one, because it reads as recovered.
-<!-- READ-TOKEN 69d136d3 · 383 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 0d09647c · 385 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

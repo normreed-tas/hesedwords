@@ -107,4 +107,8 @@ All match what the notes found: μένω twenty-four times; three times in the f
 - Two pull-quotes, both Norm's sentences: "A doctor who takes your pulse does not make your heart beat. He finds out whether it is beating." and "I am not looking for my own goodness. I am looking for him, living here."
 - ESV credit line, the article disclaimer and the PDF.
 - **Return link:** *Am I Really Living?* now carries a companion line to this article, as its own handover asked once the article existed.
-<!-- READ-TOKEN a68914a9 · 109 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Later on 13 December 2026
+
+The word study *Eternal Life* was published. This article's companion line now names it as well as the reflection.
+<!-- READ-TOKEN 27136748 · 113 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

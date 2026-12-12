@@ -19,4 +19,8 @@ Responds to `am-i-really-living.verify.md` (prose locked 13 December 2026). Chec
 Norm's own (13 February, CPR): not checked, not changed. The wording matches *There It Is Again* and *Chasing Me*.
 
 No glossary words, no companion line yet, no PDF. The page came with its ESV credit line.
-<!-- READ-TOKEN 4db2f12d · 21 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Later on 13 December 2026
+
+A companion line was added at the top, to the article *Signs of Life: A Diagnostic* and the word study *Eternal Life*, once both were published.
+<!-- READ-TOKEN 309c83af · 25 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
