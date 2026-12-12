@@ -63,4 +63,8 @@ Points from this note as they stand on the page:
 - Endurance is now explained as built from "under" and "remain", after saying plainly that the word means endurance.
 
 The page arrived with the book note linking chapters 1 to 9, the pull-quote ("Sometimes the weight that has to be put down is a good thing, carried over from an earlier stretch of the course."), the reply and the ESV credit line. It quotes the KJV and the NIV once each, by description and without naming them.
-<!-- READ-TOKEN 090c1278 · 65 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Glossary, later on 12 December 2026
+
+At Norm's request, four words from this chapter now have glossary entries and are linked from the article at their first mention: *ogkos* (`#ogkos`), *euperistatos* (`#euperistatos`), *teleiōtēs* (`#teleiotes`) and *agōn* (`#agon`). The first three are used only once in the New Testament, as confirmed above; *agōn* is used six times (Phil 1:30; Col 2:1; 1 Thess 2:2; 1 Tim 6:12; 2 Tim 4:7; Heb 12:1). To carry the links, the Greek word was named in three sentences that had not named it ("The word, *ogkos*, means bulk"; "This word, *euperistatos*, also appears nowhere else"; "\"Perfecter\", *teleiōtēs*, appears nowhere else"). The entries were written by Code from the checks in this note. The PDF was re-rendered.
+<!-- READ-TOKEN 968ea93e · 69 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

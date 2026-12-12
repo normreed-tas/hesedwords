@@ -138,7 +138,7 @@ mizmor, shir, maskil, miktam, tephillah, tehillah (the six psalm-heading labels)
 yirat (slug for the phrase "yirat Adonai"), neder, gur, kavod, ruth (a proper name, not a
 transliterated word — scope exception since the whole point of its companion article is
 that "Ruth" is the standing picture of hesed).
-Added 12 Dec 2026, Greek words from Hebrews: prosphatos, aklines, sabbatismos, nothros.
+Added 12 Dec 2026, Greek words from Hebrews: prosphatos, aklines, sabbatismos, nothros, ogkos, euperistatos, teleiotes, agon.
 NOTE: this list has previously fallen out of sync with the actual glossary — if a word looks
 plausible but isn't listed here, grep glossary.html for its slug before assuming it needs
 seeding.
@@ -598,4 +598,4 @@ folio is present, and that the stripped elements are actually gone. An earlier v
 this note said the PDF could not be inspected from the shell and to screenshot the stripped
 HTML instead; that was wrong. The script also leaves the print copy beside the PDF as
 `<slug>-PRINT.html` (gitignored) if you do want to look at it rendered.
-<!-- READ-TOKEN 8de28b1b · 600 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 51e6df28 · 600 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
