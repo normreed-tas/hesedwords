@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "The Race",
+    url:      "/articles/the-race.html",
+    date:     "2026-12-12",
+    scripture: ["Hebrews 12:1-3", "Hebrews 12:1", "Hebrews 12:2", "Hebrews 12:3", "Hebrews 12:12-13", "Hebrews 11", "Hebrews 11:24-26", "Hebrews 11:39-40", "2 Timothy 4:7", "John 5:19"],
+    themes:   ["Hebrews", "the race", "let us run", "RSVP", "cloud of witnesses", "endurance", "lay aside every weight", "sin that entangles", "looking to Jesus", "founder and perfecter", "calling", "missions", "Papua New Guinea", "prison ministry", "a change of course"],
+    summary:  "Chapter 10 of RSVP, a book in progress on the invitations of Hebrews. Let us run (12:1). A great cloud of witnesses: the roll call of chapter 11, commended, a witness given about them by God; a testimony more than an audience; apart from us they should not be made perfect; one race, and now it is our turn. Lay aside: a participle, done as the runner sets off; every weight, which may be a good thing, and the sin which clings so closely; Moses put down both. The race set before us: agon, a contest that costs; endurance, remaining under; the course is set by someone else, like the joy and the hope. Norm's story: ten years a missionary in Papua New Guinea, the missions office and course, then Tasmania and doing only what he saw God doing, the mission to the prison. Looking to Jesus, founder and perfecter, who endured the cross and is seated; consider him; drooping hands and straight paths. Closes with a reply."
+  },
+  {
     title:    "Towards Maturity",
     url:      "/articles/towards-maturity.html",
     date:     "2026-12-12",

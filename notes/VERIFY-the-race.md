@@ -50,4 +50,17 @@ Responds to `the-race.verify.md` (prose locked 12 December 2026). Checked by Cla
 - The slug `the-race` is free, in articles and in reflections.
 - There is no glossary entry for *agōn*. Norm to say if he wants one.
 - When this is published, the book notes on the earlier chapters do not need changing; none of them promises chapter 10.
-<!-- READ-TOKEN 223099a3 · 52 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+---
+
+## At publication, 12 December 2026
+
+The finished page (`articles/the-race.html`) was read against this note and published. Nothing in the prose was changed. One typographical fix: after "let us *also*" the closing quotation mark had been set as an opening one.
+
+Points from this note as they stand on the page:
+
+- "Others have 'the sin that so easily entangles'" is kept as "others".
+- Endurance is now explained as built from "under" and "remain", after saying plainly that the word means endurance.
+
+The page arrived with the book note linking chapters 1 to 9, the pull-quote ("Sometimes the weight that has to be put down is a good thing, carried over from an earlier stretch of the course."), the reply and the ESV credit line. It quotes the KJV and the NIV once each, by description and without naming them.
+<!-- READ-TOKEN 090c1278 · 65 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
