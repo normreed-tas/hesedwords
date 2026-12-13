@@ -354,6 +354,34 @@ The card copy and manifest entry are added separately by the maintainer.
     — not pages; a template (still carrying `{{PLACEHOLDER}}` tokens) and a markup
     snippet kept for reference.
 
+- **Share block and link previews (added 14 Dec 2026). Do not hand-build either.**
+  Every reading page (reflection, article, word study, book) ends its closing sequence
+  with a share block: `.hw-notes` → `.hw-disclaimer` → `.pdf-download` →
+  **`.hw-share`**, with a foot-placed `.hw-companion` still after it. The block reads
+  "Know someone who'd value this?" followed by Share… (phones only), Email, WhatsApp,
+  Facebook and Copy link. There is no Instagram button, because no web link shares
+  into Instagram: on a phone Share… reaches it, on a computer Copy link does.
+  - **The block is built by `js/share.js`** when the page loads. A drafted page must
+    NOT contain `.hw-share` markup. Wording and links are changed in that one file.
+  - **The `<head>` tags are written by `tools/stamp-share.js`**, between the comments
+    `<!-- share:start … -->` and `<!-- share:end -->`: the canonical link, the Open
+    Graph tags (`og:title`, `og:description`, `og:url`, `og:image`, `og:type`),
+    `twitter:card`, and the `<script src="/js/share.js" defer>` tag. A drafted page
+    must NOT carry these either; leave them out and they are added at publication.
+    `tools/build-site-index.js` runs the stamp every time, so a new page gets its
+    block when the index is rebuilt. Running it again is safe: the block is replaced.
+  - **What the preview shows:** the page's `<title>` (without " — HesedWords") and its
+    own `<meta name="description">`. So write that description as the one sentence you
+    would want under the link in WhatsApp. The image is `images/feed-banner.png`, or
+    for a book its cover (`images/books/<slug>-cover.jpg`) when there is one.
+  - **Listing pages get neither** (home, reflections.html, articles.html and so on).
+  - **Books:** one page per book, so the block appears once, at the end of the book.
+  - **Styling** is in `css/tokens.css` (`.hw-share`): a small centred mono line like
+    the PDF link. No box, no logos, no third-party scripts.
+  - **In the PDF** the buttons are replaced by one line, added by
+    `tools/render-pdf.js`: "Read and share online: hesedwords.com/<path>". No page
+    carries that line by hand.
+
 ## Established patterns for long-form / paired pieces
 
 - **Selah block**: `<div class="hw-selah">` with `.rule` / `.word` / `.rule` children —
@@ -463,7 +491,8 @@ also inlines the working-tree `css/tokens.css` — a `file://` page cannot fetch
 `/css/tokens.css`, and the deployed copy is wrong whenever tokens.css has unpushed changes.
 
 What it handles, so you do not have to: stripping site nav, site footer, any
-`.hw-companion` line and the in-page PDF-download block from a separate print copy (not
+`.hw-companion` line, the share block (replaced by a single "Read and share online:
+hesedwords.com/<path>" line) and the in-page PDF-download block from a separate print copy (not
 via `@media print` on the live page — background suppression and the cross-link box are
 unreliable that way); a white page background rather than the site's paper tone, which
 reads muddy and costs ink; hiding footnote backlinks and the dotted rule under `a.gloss`,
@@ -599,4 +628,4 @@ folio is present, and that the stripped elements are actually gone. An earlier v
 this note said the PDF could not be inspected from the shell and to screenshot the stripped
 HTML instead; that was wrong. The script also leaves the print copy beside the PDF as
 `<slug>-PRINT.html` (gitignored) if you do want to look at it rendered.
-<!-- READ-TOKEN 2e565494 · 601 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 6d13b89a · 630 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

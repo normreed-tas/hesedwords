@@ -135,6 +135,18 @@ require('child_process').execSync(
   { cwd: repo, stdio: 'pipe' });
 console.log('Read-tokens re-stamped.');
 
+// Every reading page carries a marked block of link-preview tags and the
+// share script. Stamp it here so a newly added page cannot be published
+// without it. See tools/stamp-share.js.
+try {
+  process.stdout.write(require('child_process').execSync(
+    `node "${path.join(__dirname, 'stamp-share.js')}"`,
+    { cwd: repo, stdio: 'pipe' }).toString());
+} catch (e) {
+  process.stdout.write(String(e.stdout || ''));
+  process.exitCode = 1;
+}
+
 /* ------------------------------------------------------------------
    LEDGER ORDER CHECK
 

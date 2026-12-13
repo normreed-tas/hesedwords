@@ -281,6 +281,27 @@ footer.hw-foot a:hover { color: var(--oxblood-on-dark); }
 }
 .hw-article-body .pdf-download a:hover { color: var(--brass); border-bottom-color: var(--brass); }
 
+/* "Share this" block. Built by js/share.js at the end of the closing
+   sequence; never hand-written in a page. Same quiet treatment as the PDF
+   link: a small centred mono line, no box. */
+.hw-article-body .hw-share { text-align: center; margin-top: 32px; }
+.hw-article-body .hw-share p { margin: 0; max-width: none; }
+.hw-article-body .hw-share .hw-share-lead {
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 12px;
+}
+.hw-article-body .hw-share .hw-share-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 28px; }
+.hw-article-body .hw-share a,
+.hw-article-body .hw-share button {
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--muted); text-decoration: none; background: none; border: none; border-radius: 0;
+  border-bottom: 1px solid var(--hairline); padding: 0 0 2px; margin: 0; cursor: pointer;
+}
+.hw-article-body .hw-share a:hover,
+.hw-article-body .hw-share button:hover { color: var(--brass); border-bottom-color: var(--brass); }
+.hw-article-body .hw-share a:focus-visible,
+.hw-article-body .hw-share button:focus-visible { outline: 1px solid var(--oxblood); outline-offset: 4px; }
+
 /* ── Browse-everything filter grid + result cards ───────────────
    Class names below are dictated by js/browse.js, which injects
    markup using these exact selectors — do not rename them. */

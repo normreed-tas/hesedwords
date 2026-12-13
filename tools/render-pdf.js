@@ -77,7 +77,15 @@ const tokens = fs.readFileSync(path.join(repo, 'css', 'tokens.css'), 'utf8');
 const PRINT_CSS = `
 /* ---- injected by tools/render-pdf.js ---- */
 html, body.hw { background: #fff !important; }
-.hw-nav, .hw-foot, .hw-companion, .pdf-download { display: none !important; }
+.hw-nav, .hw-foot, .hw-companion, .pdf-download, .hw-share { display: none !important; }
+
+/* The one line that replaces the share buttons on paper. */
+.hw-article-body .print-share {
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.04em;
+  color: var(--muted); text-align: center; margin: 32px 0 0; max-width: none;
+  break-inside: avoid; break-before: avoid;
+}
+.hw-article-body .print-share a { color: inherit; text-decoration: none; }
 .hw-notes a.back { display: none !important; }
 a.gloss { border-bottom: none !important; text-decoration: none !important; color: inherit !important; }
 .hw-article { padding-top: 0 !important; }
@@ -118,6 +126,30 @@ const FOOTER = `
 html = html
   .replace(LINK, '<style>\n' + tokens + '\n</style>')
   .replace('</head>', '<style>' + PRINT_CSS + '</style>\n</head>');
+
+// The share buttons do nothing on paper. The script that builds them is
+// dropped from the print copy, and one plain line takes their place:
+// clickable in a PDF on a screen, and short enough to type from a print.
+// It goes where the block would have gone: before the (hidden) PDF link if
+// the page has one, otherwise at the end of the article body. For a book
+// that is the end of the book.
+html = html.replace(/<script[^>]*\/js\/share\.js[^>]*><\/script>\s*/i, '');
+{
+  const pagePath = rel.replace(/\\/g, '/').replace(/-(COMBINED|PREVIEW)(?=\.html$)/i, '');
+  const shown = 'hesedwords.com/' + pagePath;
+  const line = '<p class="print-share">Read and share online: ' +
+               '<a href="https://' + shown + '">' + shown + '</a></p>\n';
+  const lastPdf = html.lastIndexOf('<div class="pdf-download">');
+  if (lastPdf >= 0) {
+    const lineStart = html.lastIndexOf('\n', lastPdf) + 1;
+    html = html.slice(0, lineStart) + line + html.slice(lineStart);
+  } else {
+    // Close of .hw-article-body: the first of the three </div>s before </article>.
+    const m = html.match(/<\/div>\s*<\/div>\s*<\/div>\s*<\/article>/i);
+    if (m) html = html.slice(0, m.index) + line + html.slice(m.index);
+    else console.warn('render-pdf: could not place the "Read and share online" line');
+  }
+}
 
 const slug = path.basename(rel).replace(/\.html$/i, '');
 const dir = path.dirname(rel);
