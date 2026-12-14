@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "Grace and Awe",
+    url:      "/articles/grace-and-awe.html",
+    date:     "2026-12-14",
+    scripture: ["Hebrews 12:25-29", "Hebrews 12:28", "Hebrews 13:1-6", "Hebrews 13:3", "Haggai 2:3-7", "Exodus 19:18", "Acts 27:41", "Daniel 7:18", "Luke 12:32", "Luke 17:9", "1 Timothy 1:12", "2 Timothy 1:3", "Hebrews 12:15", "Hebrews 5:7", "Hebrews 11:5-7", "Deuteronomy 4:24", "Hebrews 10:31", "Hebrews 10:34", "Matthew 25:36", "Matthew 25:40"],
+    themes:   ["RSVP", "Hebrews", "let us", "gratitude", "thanks", "grace", "charis", "worship", "latreuo", "reverence", "awe", "consuming fire", "a kingdom that cannot be shaken", "shaking", "kavod", "Haggai", "prison", "visiting", "hospitality", "contentment"],
+    summary:  "Chapters 11 and 12 of RSVP, the book in progress on the invitations in Hebrews. Chapter 11, Let us be grateful (12:28a): the warning and the shaking (12:25-27, quoting Haggai 2:6), a kingdom that cannot be shaken (the word is used elsewhere only of the ship's bow in Acts 27:41) and is still being received, and 'let us have grace', the ordinary Greek for giving thanks (Luke 17:9; 1 Tim 1:12; 2 Tim 1:3), so that charis is both the grace given and the thanks returned. Chapter 12, Let us offer worship (12:28b): worship is offered 'through which', through grace; reverence as in Jesus (5:7) and Noah (11:7); awe, a word found only here; our God is a consuming fire (Deut 4:24). Read without the chapter break, acceptable worship is 13:1-5: brotherly love, hospitality, remembering prisoners, marriage, contentment. Norm's story of the prison beside the church, the visiting programs, and 'Thank you for visiting me' (Matthew 25:36, 40). Each chapter ends with a reply.",
+  },
+  {
     title:    "Signs of Life: A Diagnostic",
     url:      "/articles/signs-of-life.html",
     date:     "2026-12-13",
