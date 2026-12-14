@@ -52,4 +52,7 @@ marks to match the page: In Greek it is *echōmen charin*: "let us have grace".
 
 ## Not checked
 Norm's story (the driveway, the visiting programs, "Thank you for visiting me") is his own.
-<!-- READ-TOKEN c5ecdaaf · 54 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Changed after publication, 14 Dec 2026
+"A priestly word" replaced, at Norm’s instruction, with the session’s wording: The word for "worship" means service offered to God. It was used of the priests’ work at the tent and the altar, and of Israel’s worship as a whole. Exod 3:12 LXX opened (Swete): λατρεύσετε τῷ θεῷ ἐν τῷ ὄρει τούτῳ, said of the people. Holds.
+<!-- READ-TOKEN 25e06858 · 57 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
