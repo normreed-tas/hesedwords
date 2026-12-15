@@ -38,4 +38,7 @@ All fifteen links resolve, and all fourteen earlier dates match the manifests.
 
 ## Not checked
 N1 to N5 (navigation, the anchor watch, the October decision, the AI partner) are Norm's.
-<!-- READ-TOKEN 38239797 · 40 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Confirmed by Norm, 16 Dec 2026
+N1 to N5 all confirmed as written: the naval navigation, the anchor watch, the October decision for the next ten years, "against most of the counsel", and the AI partner.
+<!-- READ-TOKEN 1388fe90 · 43 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

@@ -30,4 +30,7 @@ No changes made.
 
 ## Not checked
 The facts about Norm and the family are his own and were not checked or altered.
-<!-- READ-TOKEN 5adb7dcb · 32 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Confirmed by Norm, 16 Dec 2026
+His sister passing on the comment, and the family as described. Norm: there will not be a connection made to the family.
+<!-- READ-TOKEN b80fb343 · 35 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
