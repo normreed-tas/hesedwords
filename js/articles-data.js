@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "Taking a Fix",
+    url:      "/articles/taking-a-fix.html",
+    date:     "2026-12-16",
+    scripture: ["Matthew 5:16", "Matthew 6:1", "Matthew 7:22", "Matthew 25:37", "Hebrews 6:19", "Hebrews 13:3", "Matthew 11:28-30"],
+    themes:   ["audit", "drift", "busy", "kavod", "hevel", "hesed", "glory", "weight", "navigation", "dead reckoning", "a fix", "anchor watch", "cardiac arrest", "prison", "children", "the voiceless", "lists", "sheep and goats", "writing with AI"],
+    summary:  "Companion to the reflection Voiceless. Ten months after his cardiac arrest, Norm audits whether he has held to the course set then (receive first; be satisfied by hesed alone; tell weight from breath) or drifted. The method is a navigator's: how a week feels is dead reckoning, and a fix needs marks ashore that cannot move, which are the pieces written since February, read back in order with his AI partner. Four stretches (seeing, the hinge, naming the measure, love as the test); the finding is refinement, not drift. Three tests for glory: Matthew 5:16 (glory registers in someone else), weight (what will still be there in a year), and the apology ('I know you're busy, but'). One bearing left unanswered: whether the writing has become a new count. What an audit cannot do: Matthew 7:22 has a list, Matthew 25:37 has none. What the bearings turned up: the children. Seven bearings for an anchor watch (Hebrews 6:19), and a dated list of the fifteen pieces used as fixed marks.",
+  },
+  {
     title:    "Grace and Awe",
     url:      "/articles/grace-and-awe.html",
     date:     "2026-12-14",

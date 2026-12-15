@@ -5,6 +5,14 @@
    ================================================================ */
 const ARTICLES = [
   {
+    title:    "Voiceless",
+    date:     "2026-12-16",
+    url:      "/reflections/voiceless.html",
+    summary:  "After a first full week back in the prison, the word that came was busy; Norm chose full, and asked whether the week was breath or weight (hevel or kavod). The question moved to a teenage girl: he had sat with a man in prison and with his wife, and the two people with most at stake, a young boy and a teenage girl, were in neither conversation. A courtroom has no category for her; God's court does. He executes justice (mishpat) for the fatherless and the widow (Deuteronomy 10:18; Psalm 68:5); the son shall not suffer for the iniquity of the father (Ezekiel 18:20). Proverbs 31:8-9: open your mouth for the mute. The Spirit hovering over chaos (Genesis 1:2), the same rare verb as the eagle over its young (Deuteronomy 32:11); a bruised reed he will not break (Isaiah 42:3). The bearing to keep taking: wherever she has no voice, did I open my mouth for her? Companion to the article Taking a Fix.",
+    scripture: ["Proverbs 31:8-9", "Deuteronomy 10:18", "Psalm 68:5", "Ezekiel 18:20", "Genesis 1:2", "Deuteronomy 32:11", "Isaiah 42:3", "Proverbs 31:1"],
+    themes:   ["children of prisoners", "the voiceless", "fatherless", "widow", "justice", "mishpat", "kavod", "hevel", "hesed", "busy", "weight", "prison", "advocacy", "the Spirit hovering", "a bruised reed", "cardiac arrest"]
+  },
+  {
     title:    "Am I Really Living?",
     date:     "2026-12-13",
     url:      "/reflections/am-i-really-living.html",
