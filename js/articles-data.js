@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "He Commanded Hesed",
+    url:      "/articles/he-commanded-hesed.html",
+    date:     "2026-12-19",
+    scripture: ["Psalm 42:8", "Psalm 33:9", "Psalm 148:5", "Leviticus 25:21", "Deuteronomy 28:8", "Psalm 133:3", "Psalm 44:4", "Psalm 78:22-24", "Lamentations 3:22-23", "Job 35:10", "Psalm 77:6-8", "Psalm 91:11", "John 14:31", "John 10:18", "John 15:12", "John 15:17"],
+    themes:   ["hesed", "steadfast love", "command", "tsavah", "entellomai", "commandment", "manna", "unconditional", "the tide", "songs in the night", "lament", "Septuagint", "the Father and the Son", "love one another", "the cross", "Psalm 42"],
+    summary:  "Companion to the reflection The Canvas. Psalm 42:8 is the only verse in the Hebrew Bible where God commands (tsavah) his hesed. What God orders happens (Psalm 33:9; 148:5). His other commanded gifts show the kind of command: conditional promise (Leviticus 25:21; Deuteronomy 28:8), settled (Psalm 133:3), begged for (Psalm 44:4), and given to people who did not trust him, the manna (Psalm 78:22-24); Psalm 42:8 belongs with the manna. Does he command or will he? The versions differ because the Hebrew form is open; the tide does both, and also goes out without the sea leaving (Lamentations 3:22-23). At night his song (Job 35:10; Psalm 77). The Greek psalm's verb for commanding is the one in John 14:31, 'as the Father has commanded me', and 15:17; the Father gives the order, the Son carries it out, and at the cross the angels of Psalm 91:11 were not commanded but hesed was. Then Jesus gives the same kind of order: love one another (John 15:12, 17).",
+  },
+  {
     title:    "Taking a Fix",
     url:      "/articles/taking-a-fix.html",
     date:     "2026-12-16",

@@ -1,6 +1,6 @@
 # Hesed Words — brief index
 
-**208 pieces** — 115 reflections, 68 articles, 16 books, 9 word studies.
+**209 pieces** — 115 reflections, 69 articles, 16 books, 9 word studies.
 
 One line per piece: date · title · scripture · url. Deliberately short enough
 to read in full. Use it to answer "does this already exist?" — then read
@@ -124,8 +124,9 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-05-16 · **The Far Country** · Psalm 120 · `/reflections/the-far-country.html`
 - 2026-05-01 · **Called in Righteousness** · Isaiah 42:6 · `/reflections/called-in-righteousness.html`
 
-## Articles (68)
+## Articles (69)
 
+- 2026-12-19 · **He Commanded Hesed** · Psalm 42:8; Psalm 33:9; Psalm 148:5; Leviticus 25:21; Deuteronomy 28:8; Psalm 133:3; Psalm 44:4; Psalm 78:22-24; Lamentations 3:22-23; Job 35:10; Psalm 77:6-8; Psalm 91:11; John 14:31; John 10:18; John 15:12; John 15:17 · `/articles/he-commanded-hesed.html`
 - 2026-12-16 · **Taking a Fix** · Matthew 5:16; Matthew 6:1; Matthew 7:22; Matthew 25:37; Hebrews 6:19; Hebrews 13:3; Matthew 11:28-30 · `/articles/taking-a-fix.html`
 - 2026-12-14 · **Grace and Awe** · Hebrews 12:25-29; Hebrews 12:28; Hebrews 13:1-6; Hebrews 13:3; Haggai 2:3-7; Exodus 19:18; Acts 27:41; Daniel 7:18; Luke 12:32; Luke 17:9; 1 Timothy 1:12; 2 Timothy 1:3; Hebrews 12:15; Hebrews 5:7; Hebrews 11:5-7; Deuteronomy 4:24; Hebrews 10:31; Hebrews 10:34; Matthew 25:36; Matthew 25:40 · `/articles/grace-and-awe.html`
 - 2026-12-13 · **Signs of Life: A Diagnostic** · 1 John; 1 John 2:3-6; 1 John 2:9-10; 1 John 2:19; 1 John 2:23; 1 John 3:9; 1 John 3:14-20; 1 John 4:12-13; 1 John 2:1; 1 John 1:1-2; 1 John 5:20 · `/articles/signs-of-life.html`
@@ -225,4 +226,4 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-08-03 · **Is "Wicked" a Verdict or a Character?** · Deuteronomy 25:1; 1 Kings 8:32; Exodus 23:7; Psalm 58:1 · `/word-studies/is-wicked-a-verdict-or-a-character.html`
 - 2026-07-11 · **What Is an Idle Word?** · Matthew 12:36; Matthew 20:3; 1 Timothy 5:13; 2 Peter 1:8 · `/word-studies/idle.html`
 - 2026-07-10 · **Is Jesus an Intercessor?** · Isaiah 59:16; Isaiah 53:12; 1 Samuel 22:18; Romans 8:34 · `/word-studies/jesus-intercessor.html`
-<!-- READ-TOKEN 62d45069 · 227 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 36c8529a · 228 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
