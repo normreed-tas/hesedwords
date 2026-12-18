@@ -5,6 +5,14 @@
    ================================================================ */
 const ARTICLES = [
   {
+    title:    "The Canvas",
+    date:     "2026-12-18",
+    url:      "/reflections/the-canvas.html",
+    summary:  "Psalm 42: a deer looking for water, a man far from home, and the question 'Where is your God?' One line is different: verse 8, the only place in Psalms 42-43 with the name the LORD and the only place with hesed. By day God gives an order, and the order is hesed; at night there is a song. Jesus knew this psalm: 'My soul is very sorrowful' (Mark 14:34) uses the Greek psalm's word from the refrain, and John 12:27 the word from the next line. He went out into the dark after the Hallel, with Psalm 118's song. What kept him walking: the three men in Babylon ('But if not'), the face set like a flint, and 'You loved me before the foundation of the world'. Verse 9 still asks 'Why have you forgotten me?', and so did he, of 'my God'. At the cross nothing happened; hesed is not proved by a rescue. Calvary was the canvas, with sketches before it (Moriah, the furnace, Ruth). Days like this come to us; some canvases God does not choose but uses (Genesis 50:20). Closes with a prayer. PDF available.",
+    scripture: ["Psalm 42", "Psalm 42:8", "Psalm 43", "Mark 14:26", "Mark 14:34", "John 12:27", "Psalm 118:1", "Daniel 3:17-18", "Luke 9:51", "Isaiah 50:7", "John 17:24", "Matthew 27:43", "Mark 15:34", "John 19:30", "1 Peter 4:12", "Luke 22:42", "Hebrews 5:7", "Genesis 50:20"],
+    themes:   ["hesed", "steadfast love", "where is your God", "absence", "lament", "Gethsemane", "the cross", "the Hallel", "trust without rescue", "but if not", "suffering", "the psalms Jesus prayed", "prayer", "canvas"]
+  },
+  {
     title:    "Voiceless",
     date:     "2026-12-16",
     url:      "/reflections/voiceless.html",

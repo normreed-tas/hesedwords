@@ -357,6 +357,32 @@ one that decides the contrast-or-contagion fork in `NOTE-song-chapter-1-sequence
 
 ---
 
+### God commanding hesed — Psalm 42:8 and *tsavah*
+*Added 18 Dec 2026; extended 19 Dec 2026. Held. No note file yet — the bullets below are the whole of it.*
+
+**Origin.** Raised while drafting *The Canvas* (Psalm 42). Norm's question: what does it mean that God *commands* his hesed? Possible title: *He Commanded Hesed*, as an article and/or a chapter of the standing **Hesed in the New Testament** book. Its sibling chapter is likely *His Name Is Hesed* (Exodus 34:6–7), the book's probable centre. Minor title echo with *His Name Is Oil Poured Out* (Song).
+
+**The verse.** Psalm 42:8 (Heb. 42:9): *By day the LORD commands his steadfast love.* צוה (*tsavah*), the ordinary verb for giving an order.
+
+**Shape held, not agreed as beats:**
+
+1. **Commanded — what God orders happens.** Psalm 33:9, *he commanded, and it stood firm*; Psalm 148:5. Hesed sent out like light at creation, arriving whether felt or not.
+2. **The open tense.** *yetsavveh* is imperfect (yiqtol): ongoing or future, never closed-past. The versions split — KJV/NKJV *will command*, ESV *commands*; NIV reportedly *directs his love* **[verify NIV wording]**. LXX reportedly future, ἐντελεῖται **[verify]**. The verse's own *by day… at night* leans habitual; the refrain's *I shall again praise him* leans future. Norm's picture: **the tide** — consistent in the past, certain for the future. Extension: a tide also goes out; the sea has not left. The evidence ebbs (*Where is your God?*), the ocean keeps its time — the bridge to *The Canvas*. Lamentations 3:22–23, *new every morning* (companion candidate: *New Every Morning*).
+3. **Without conditions.** How the other "commanded" texts read **[verify every form — all from memory]**:
+   - promise with a condition: Leviticus 25:21 (sabbath year); Deuteronomy 28:8 (under the "if" of 28:1);
+   - done and settled (qatal): Psalm 133:3 (blessing at a place — *How Good and Pleasant* already covers Psalm 133); Psalm 33:9; Psalm 148:5;
+   - a plea (imperative): Psalm 44:4 (Heb. 44:5), *ordain salvation for Jacob*;
+   - open, same form as 42:8: Psalm 91:11, *he will command his angels* — the verse the devil quoted (*If You Are*). At the cross the angels were not commanded; hesed was.
+   Psalm 42:8 sits with neither the conditional nor the closed: hesed commanded where no condition is met. *Reading-within-frame.*
+   Norm's question about God choosing whom to bless → Exodus 33:19 (*I will be gracious to whom I will be gracious*), quoted at Romans 9:15 with 9:13 / Malachi 1:2–3. Context: after the golden calf, everyone undeserving; it is the doorway to the hesed name at 34:6, not a limit on it; Paul lands at Romans 11:32 (*mercy on all*), already used in *Therefore*.
+4. **The John thread (Norm's preferred spine).** If the LXX verb is ἐντέλλομαι **[verify]**, it is cognate with John's ἐντολή: the Father commands hesed (Ps 42:8) → the Son receives the command (John 10:18; 14:31) → the Son commands the same love (John 13:34; 15:12). The command that went out as a word arrives as a person — the book's own thesis. *Suggestive–thin* until the Greek checks. **Open question:** does John's *love one another* carry hesed, or only *agape*? The book note's discipline applies — hesed is one true thing tracked through the NT, not the key to it.
+
+**Material allocation.** *The Canvas* keeps one plain line (beat 2: "By day God gives an order, and the order is hesed") and the Psalm 91 / cross observation is NOT in it — it belongs here. Companions: *The Canvas*; possibly *New Every Morning*, *If You Are*.
+
+**Status.** Exploring. No beats agreed, no Selah needed (article), nothing drafted.
+
+**Verified 19 Dec 2026:** see `notes/VERIFY-commanding-hesed.md`. The LXX verb is ἐντελεῖται; John 14:31 has the verb itself (ἐνετείλατο); Psalm 42:8 is the only verse where *tsavah* takes hesed.
+
 ## Struck out
 
 An entry is struck when it becomes a piece, or when a review concludes it was never a piece
@@ -383,4 +409,4 @@ piece was retired, or whether it still stands exactly as it was.
 own documents on a fragment. If a line comes back to Norm, say so — the search is cheap.
 Absent that, do not invent an angle to fill the gap. A struck entry carrying an invented
 brief is worse than an empty one, because it reads as recovered.
-<!-- READ-TOKEN 0d09647c · 385 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN b76d2f10 · 411 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
