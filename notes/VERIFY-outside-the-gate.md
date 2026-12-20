@@ -37,4 +37,7 @@ bell; I want to run a rescue shop within a yard of hell" (with a citation). The 
 
 ## At build
 Slug was free. Book note lists all sixteen chapters. ESV credit, disclaimer and PDF added.
-<!-- READ-TOKEN e66b96c9 · 39 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Update, 21 Dec 2026 (later)
+The Day of Atonement item is closed. On Norm’s approval the page now reads: "The offering of the Day of Atonement was one of these." PDF re-rendered. Nothing is left open on this chapter.
+<!-- READ-TOKEN 9e6c81c6 · 42 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

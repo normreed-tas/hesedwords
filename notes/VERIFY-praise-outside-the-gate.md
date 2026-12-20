@@ -31,4 +31,7 @@ of the olive fail… no herd in the stalls"). Fair. Heb 11:6 is a fair paraphras
 ## At build
 Slug was free. Companion line to The Sacrifice of Thanksgiving at the top. Norm's story was
 not checked or altered.
-<!-- READ-TOKEN 7131a1b0 · 33 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Update, 21 Dec 2026 (later)
+The 12:28 item is closed. On Norm’s approval the page now reads: "It comes from the same family as the word chapter 12 used for acceptable worship." PDF re-rendered. Nothing is left open on this chapter.
+<!-- READ-TOKEN b229c2c4 · 36 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
