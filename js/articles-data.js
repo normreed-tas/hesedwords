@@ -9,6 +9,30 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "RSVP",
+    url:      "/articles/rsvp.html",
+    date:     "2026-12-21",
+    scripture: ["Hebrews 13:20-25", "Hebrews 13:20-21", "Hebrews 13:22", "Hebrews 8:1", "Hebrews 13:12-13", "Mark 1:19", "Acts 13:15", "Hebrews 3:13", "Hebrews 10:25"],
+    themes:   ["RSVP", "Hebrews", "let us", "invitation", "reply", "today", "grace", "benediction", "the great shepherd", "equip", "word of exhortation", "in and out", "prayer", "a book's close"],
+    summary:  "Chapters 15 and 16, the close of RSVP. Chapter 15, Today: the invitations began behind the curtain and ended outside the gate, one Jesus in two places (8:1; 13:12-13); the blessing of 13:20-21, the only place Hebrews speaks plainly of Jesus raised, and 'equip', the word for mending nets (Mark 1:19): every 'let us' has a 'may he' behind it; 'bear with my word of exhortation' (13:22; Acts 13:15), Timothy released, and the last word, grace (13:25); the reply-by date is 'today' (3:13), with Norm's line for his naval college class's fiftieth year: Discover and value the grace of God. Chapter 16, RSVP: the chapter replies gathered into one prayer, each part linked to its chapter.",
+  },
+  {
+    title:    "Praise Outside the Gate",
+    url:      "/articles/praise-outside-the-gate.html",
+    date:     "2026-12-21",
+    scripture: ["Hebrews 13:15-16", "Hebrews 7:27", "Hebrews 9:28", "Exodus 29:38-42", "Hebrews 9:6", "Psalm 34:1", "2 Samuel 24:24", "Habakkuk 3:17-18", "Hosea 14:2", "Psalm 69:30-31", "Hebrews 4:14", "Hebrews 10:23", "Hebrews 13:2", "Hebrews 6:10", "Romans 15:26", "Hebrews 10:33"],
+    themes:   ["RSVP", "Hebrews", "let us", "praise", "sacrifice of praise", "thanksgiving", "fruit of lips", "confession", "continually", "doing good", "sharing", "koinonia", "forgiveness", "prison", "outside the camp"],
+    summary:  "Chapter 14 of RSVP: the last invitation in Hebrews, 'let us continually offer up a sacrifice of praise' (13:15-16). Offered through him, outside the gate; 'offer up' is the verb used of Jesus offering himself (7:27; 9:28). Continually, like the daily lambs (Exodus 29:38-42; Heb 9:6), and at a cost (2 Samuel 24:24; Habakkuk 3:17-18). The fruit of lips, from Hosea 14:2 in the Greek; the confession of 4:14 and 10:23 come back as praise. Do good and share: such sacrifices please God (13:16; 13:2; 6:10; koinonia, Romans 15:26; 10:33). Norm's story of a video visit in which a girl told her stepfather she forgave him. Ends with a reply. Companion: The Sacrifice of Thanksgiving.",
+  },
+  {
+    title:    "Outside the Gate",
+    url:      "/articles/outside-the-gate.html",
+    date:     "2026-12-21",
+    scripture: ["Hebrews 13:8-14", "Hebrews 13:13", "Leviticus 6:26", "Leviticus 6:30", "Leviticus 16:27", "Hebrews 11:8-16", "Hebrews 3:16", "John 19:17", "Hebrews 1:3", "Luke 23:26", "Hebrews 12:2", "Hebrews 12:27", "Genesis 12:1"],
+    themes:   ["RSVP", "Hebrews", "let us", "outside the camp", "going out", "reproach", "the altar", "grace", "Day of Atonement", "Abraham", "Simon of Cyrene", "no lasting city", "strangers and exiles", "prison", "rescue shop", "mission"],
+    summary:  "Chapter 13 of RSVP, the book on the invitations in Hebrews: 'let us go to him outside the camp' (13:13). The heart is strengthened by grace, not foods; 'we have an altar' and the Day of Atonement offering no priest ate, whose body was burned outside the camp. The Greek says 'go out', the word of Abraham's faith (11:8) and of Jesus going out with his cross (John 19:17); going out only becomes faith when it is to him. Bearing his reproach: the verb of 1:3 and 6:1, and of Simon of Cyrene (Luke 23:26). No lasting city (13:14; 12:27; 11:9-16). Norm's story: an outward-looking life, and the Hobart church as a rescue shop at the gates of the prison (words usually credited to C. T. Studd). Ends with a reply.",
+  },
+  {
     title:    "He Commanded Hesed",
     url:      "/articles/he-commanded-hesed.html",
     date:     "2026-12-19",
