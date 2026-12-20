@@ -8,6 +8,14 @@
    ================================================================ */
 const BOOKS_META = [
   {
+    title:    "RSVP",
+    url:      "/books/rsvp.html",
+    date:     "2026-12-21",
+    scripture: ["Hebrews", "Hebrews 4:1", "Hebrews 4:11", "Hebrews 4:14", "Hebrews 4:16", "Hebrews 6:1", "Hebrews 10:22-24", "Hebrews 12:1-2", "Hebrews 12:28", "Hebrews 13:13", "Hebrews 13:15-16", "Hebrews 13:20-25", "Hebrews 3:13"],
+    themes:   ["RSVP", "Hebrews", "let us", "invitation", "reply", "rest", "confidence", "draw near", "hold fast", "maturity", "faith hope and love", "the race", "grace", "worship", "outside the camp", "sacrifice of praise", "today", "prayer"],
+    summary:  "The invitations of Hebrews, in sixteen chapters. Thirteen times the writer says 'let us'; read as an invitation, each asks for a reply. Chapter 1 The Invitation; 2-3 rest (let us fear, let us strive); 4-5 confidence (hold fast, draw near to the throne of grace); 6 let us go on to maturity; 7-9 faith, hope and love (draw near, hold fast, consider one another); 10 let us run; 11-12 let us be grateful, let us offer worship; 13 let us go out to him outside the camp; 14 let us offer a sacrifice of praise; 15 Today, the reply-by date; 16 RSVP, the replies gathered into one prayer. Every chapter ends with a reply. The chapters were first published as articles."
+  },
+  {
     title:    "Say It Three Times",
     url:      "/books/say-it-three-times.html",
     date:     "2026-11-01",
