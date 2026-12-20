@@ -5,6 +5,14 @@
    ================================================================ */
 const ARTICLES = [
   {
+    title:    "The Reply-By Date",
+    date:     "2026-12-21",
+    url:      "/reflections/the-reply-by-date.html",
+    summary:  "Most invitations carry a reply-by date. Hebrews says 'let us' thirteen times, and its date is always the same: 'as long as it is called today' (3:13). Norm's one-line lesson for his naval college class's fiftieth year: Discover and value the grace of God. Every invitation in Hebrews is an invitation into grace, and every 'let us' has a 'may he' behind it (13:21); the letter's last line is grace (13:25). Drawn from chapter 15 of RSVP, and written to point readers to the book: it begins with The Invitation and ends with RSVP.",
+    scripture: ["Hebrews 3:13", "Hebrews 13:20-21", "Hebrews 13:25"],
+    themes:   ["RSVP", "Hebrews", "invitation", "reply", "today", "grace", "let us", "naval college", "fifty years"]
+  },
+  {
     title:    "The Canvas",
     date:     "2026-12-18",
     url:      "/reflections/the-canvas.html",
