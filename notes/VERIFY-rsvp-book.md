@@ -24,4 +24,7 @@ arrives Code will set the type, add it in all three places and re-render the PDF
 PDF is 88 pages, A4, numbered, each chapter on a new page. Card label on the Books page:
 "Bible Study" (Code's choice, with the card description). Not on the home ledger, which holds
 reflections and articles.
-<!-- READ-TOKEN 486d6ad3 · 26 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Update, 21 Dec 2026 (later): cover done
+rsvp.jpg arrived and was looked at full size: no watermark or lettering. It is on the Books card, the book page and the front of the PDF. Type is set in dark ink (--light), because white did not read against the pale sky; the image itself was not altered. The "Cover — NOT DONE" section above is superseded.
+<!-- READ-TOKEN ad606ef6 · 29 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
