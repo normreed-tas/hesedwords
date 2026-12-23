@@ -8,6 +8,14 @@
    ================================================================ */
 const BOOKS_META = [
   {
+    title:    "RSVP: You're invited",
+    url:      "/books/rsvp-young-readers.html",
+    date:     "2026-12-24",
+    scripture: ["Hebrews", "Hebrews 1:1-2", "Hebrews 4:7", "Hebrews 4:1", "Hebrews 4:16", "Hebrews 4:14", "Hebrews 10:23", "Hebrews 6:1", "Hebrews 10:24-25", "Hebrews 12:1-2", "Hebrews 12:28-29", "Hebrews 13:13", "Hebrews 13:15-16", "Hebrews 13:20-21", "Numbers 13-14"],
+    themes:   ["RSVP", "Hebrews", "young readers", "teenagers", "invitation", "reply", "let's", "rest", "hold on", "growing up", "together", "run", "thanks", "outside the camp", "grace", "today", "write or draw", "World English Bible"],
+    summary:  "The young readers' version of RSVP, for a young teenager, in nine chapters, using the World English Bible. 1 The invitation (God has spoken; the reply-by date is today); 2 Come in (Kadesh and the scouts, God's rest, the throne of grace); 3 Hold on (hold tightly, hold fast, he who promised is faithful); 4 Grow up (milk and solid food, training, carried on); 5 Together (consider, provoke to love, don't stop meeting); 6 Run (the cloud of witnesses, weights and sin, looking to Jesus); 7 Say thank you (a kingdom that can't be shaken, have grace); 8 Go out (outside the camp, bearing his reproach, praise); 9 RSVP (behind every let's is a may he). Each chapter ends with a reply prayer and a page to write or draw, and there is a note for the adult reading with them."
+  },
+  {
     title:    "RSVP",
     url:      "/books/rsvp.html",
     date:     "2026-12-21",

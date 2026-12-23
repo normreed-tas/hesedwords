@@ -1,6 +1,6 @@
 # Hesed Words — brief index
 
-**215 pieces** — 117 reflections, 72 articles, 17 books, 9 word studies.
+**216 pieces** — 117 reflections, 72 articles, 18 books, 9 word studies.
 
 One line per piece: date · title · scripture · url. Deliberately short enough
 to read in full. Use it to answer "does this already exist?" — then read
@@ -201,8 +201,9 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-06-01 · **Jesus as Leader** · Mark 10:42-45 · `/articles/jesus-as-leader.html`
 - 2026-06-01 · **When the Heart Was Awake** · Song of Songs 5; Romans 7 · `/articles/when-the-heart-was-awake.html`
 
-## Books (17)
+## Books (18)
 
+- 2026-12-24 · **RSVP: You're invited** · Hebrews; Hebrews 1:1-2; Hebrews 4:7; Hebrews 4:1; Hebrews 4:16; Hebrews 4:14; Hebrews 10:23; Hebrews 6:1; Hebrews 10:24-25; Hebrews 12:1-2; Hebrews 12:28-29; Hebrews 13:13; Hebrews 13:15-16; Hebrews 13:20-21; Numbers 13-14 · `/books/rsvp-young-readers.html`
 - 2026-12-21 · **RSVP** · Hebrews; Hebrews 4:1; Hebrews 4:11; Hebrews 4:14; Hebrews 4:16; Hebrews 6:1; Hebrews 10:22-24; Hebrews 12:1-2; Hebrews 12:28; Hebrews 13:13; Hebrews 13:15-16; Hebrews 13:20-25; Hebrews 3:13 · `/books/rsvp.html`
 - 2026-11-01 · **Say It Three Times** · Psalm 145; Psalm 111; Psalm 112; Psalm 34; Psalm 37; Psalm 25; Psalm 119; Psalm 9; Psalm 10; Lamentations 1-5 · `/books/say-it-three-times.html`
 - 2026-10-31 · **God Is Searching** · 2 Chronicles 16:9; 2 Chronicles 14; 2 Chronicles 15; 2 Chronicles 16 · `/books/god-is-searching.html`
@@ -232,4 +233,4 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-08-03 · **Is "Wicked" a Verdict or a Character?** · Deuteronomy 25:1; 1 Kings 8:32; Exodus 23:7; Psalm 58:1 · `/word-studies/is-wicked-a-verdict-or-a-character.html`
 - 2026-07-11 · **What Is an Idle Word?** · Matthew 12:36; Matthew 20:3; 1 Timothy 5:13; 2 Peter 1:8 · `/word-studies/idle.html`
 - 2026-07-10 · **Is Jesus an Intercessor?** · Isaiah 59:16; Isaiah 53:12; 1 Samuel 22:18; Romans 8:34 · `/word-studies/jesus-intercessor.html`
-<!-- READ-TOKEN 85afabb1 · 234 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 9ebf1870 · 235 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
