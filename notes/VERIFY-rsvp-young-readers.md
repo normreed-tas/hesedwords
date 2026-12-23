@@ -48,4 +48,25 @@ falls alone at the top of a page.
 ## Other
 Slug was free. The adult book now links to this one. Italics in Therefore's blockquotes
 (section 6 of the handover) not looked at.
-<!-- READ-TOKEN ba7f82dd · 50 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Update, 24 Dec 2026 (later): the fixes brief
+- **Chapter 6 "cloud" paragraph: accepted by Norm** as published.
+- **Page count of 52: accepted by Norm.**
+- Chapter 8: the Leviticus 13:46 quotation is gone; the paragraph now reads "People with a
+  skin disease had to live there, on their own."
+- The LORD note and its CSS rule are removed.
+- Re-rendered. **Still 52 pages with the cover, no blanks, 13 sheets.**
+- **The chapter 8 Reply box still sits alone at the top of a page.** The cut saved about two
+  lines; the page before it is full, and the box needs about seven. Moving it would take a
+  further cut of roughly five lines in chapter 8, which is Norm’s to decide.
+- Code found and fixed one thing the first report missed: the chapter 9 Reply box was split,
+  with its label at the foot of one page and the prayer on the next. Reply boxes are now kept
+  whole in print, so chapter 9’s also sits on a page of its own. Nothing else is stranded.
+
+## Therefore: italics in the Bible passages
+Confirmed: blockquotes were set italic, so the changed words in six passages (brothers and
+sisters; given; encourages, encouraging, leads; and sisters; eyes; people, people) did not
+show. Blockquotes are now upright, colour and rule unchanged, and the changes show as italic.
+therefore.pdf and therefore-print.pdf re-rendered with the same cover and cover paragraph:
+still 32 pages, 8 sheets, no blanks, every day starting on its own page. Nothing else changed.
+<!-- READ-TOKEN 341ff34c · 71 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
