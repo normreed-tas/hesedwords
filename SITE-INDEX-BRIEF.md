@@ -1,13 +1,14 @@
 # Hesed Words — brief index
 
-**214 pieces** — 116 reflections, 72 articles, 17 books, 9 word studies.
+**215 pieces** — 117 reflections, 72 articles, 17 books, 9 word studies.
 
 One line per piece: date · title · scripture · url. Deliberately short enough
 to read in full. Use it to answer "does this already exist?" — then read
 SITE-INDEX.md for summaries, themes and companion candidates.
 
-## Reflections (116)
+## Reflections (117)
 
+- 2026-12-24 · **Christmas Eve** · Revelation 21:6-7; Revelation 11:7-11; Revelation 12:11; John 3:16 · `/reflections/christmas-eve.html`
 - 2026-12-21 · **The Reply-By Date** · Hebrews 3:13; Hebrews 13:20-21; Hebrews 13:25 · `/reflections/the-reply-by-date.html`
 - 2026-12-18 · **The Canvas** · Psalm 42; Psalm 42:8; Psalm 43; Mark 14:26; Mark 14:34; John 12:27; Psalm 118:1; Daniel 3:17-18; Luke 9:51; Isaiah 50:7; John 17:24; Matthew 27:43; Mark 15:34; John 19:30; 1 Peter 4:12; Luke 22:42; Hebrews 5:7; Genesis 50:20 · `/reflections/the-canvas.html`
 - 2026-12-16 · **Voiceless** · Proverbs 31:8-9; Deuteronomy 10:18; Psalm 68:5; Ezekiel 18:20; Genesis 1:2; Deuteronomy 32:11; Isaiah 42:3; Proverbs 31:1 · `/reflections/voiceless.html`
@@ -231,4 +232,4 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-08-03 · **Is "Wicked" a Verdict or a Character?** · Deuteronomy 25:1; 1 Kings 8:32; Exodus 23:7; Psalm 58:1 · `/word-studies/is-wicked-a-verdict-or-a-character.html`
 - 2026-07-11 · **What Is an Idle Word?** · Matthew 12:36; Matthew 20:3; 1 Timothy 5:13; 2 Peter 1:8 · `/word-studies/idle.html`
 - 2026-07-10 · **Is Jesus an Intercessor?** · Isaiah 59:16; Isaiah 53:12; 1 Samuel 22:18; Romans 8:34 · `/word-studies/jesus-intercessor.html`
-<!-- READ-TOKEN cb2ad061 · 233 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 85afabb1 · 234 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

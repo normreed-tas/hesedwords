@@ -5,6 +5,14 @@
    ================================================================ */
 const ARTICLES = [
   {
+    title:    "Christmas Eve",
+    date:     "2026-12-24",
+    url:      "/reflections/christmas-eve.html",
+    summary:  "'The one who conquers will have this heritage' (Revelation 21:7). Conquer suggests a boxing ring; Revelation's two witnesses are conquered and killed, and stand up again (11:7-11). Richard Wurmbrand's account of Abbot Iscu in Room 4 of Targu Ocna prison, Romania: dying, he is helped past Wurmbrand's bed to the man who tortured him, tells him he loves him and that Christ loves him, hears his confession, and both die that night. Wurmbrand says it was Christmas Eve. It shadows Christmas itself: God crossing eternity to let us know he loved us (John 3:16). Death is not the measure of victory (12:11). God's hesed was seen in him, and the water of life without payment (21:6) was for both of them. Companion: Nikao.",
+    scripture: ["Revelation 21:6-7", "Revelation 11:7-11", "Revelation 12:11", "John 3:16"],
+    themes:   ["Christmas", "Christmas Eve", "conquer", "overcome", "nikao", "forgiveness", "enemies", "persecution", "prison", "Wurmbrand", "Iscu", "Romania", "hesed", "death", "victory", "incarnation"]
+  },
+  {
     title:    "The Reply-By Date",
     date:     "2026-12-21",
     url:      "/reflections/the-reply-by-date.html",
