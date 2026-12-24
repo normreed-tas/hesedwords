@@ -577,7 +577,7 @@ exports is fine: match each image to its book by looking at it.
    node tools/render-cover.js images/books/<slug>-cover.jpg - - \
      --title "…" --subtitle "…" --byline "Norm Reed" --thumb images/books/<slug>-thumb.jpg
    ```
-   Options: `--light` (dark ink and a cream wash, for younger readers' books), `--blurb "…"`
+   Options: `--light` (dark ink and a cream wash, for younger readers' books), `--subtitle-large` (a bigger, heavier subtitle; use it when the subtitle names the Bible book, as every book on a Bible book should, and put a line break in the argument to set it on two lines), `--blurb "…"`
    (cover paragraph over the foot), `--align top|bottom` (shift an image clear of the
    words), `--png preview.png` (look at it). **Look at every thumbnail.** Long subtitles can
    run into the picture; shorten the subtitle or use `--align` rather than shrinking the type.
@@ -628,4 +628,4 @@ folio is present, and that the stripped elements are actually gone. An earlier v
 this note said the PDF could not be inspected from the shell and to screenshot the stripped
 HTML instead; that was wrong. The script also leaves the print copy beside the PDF as
 `<slug>-PRINT.html` (gitignored) if you do want to look at it rendered.
-<!-- READ-TOKEN 6d13b89a · 630 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN f3a3bc64 · 630 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
