@@ -2,8 +2,9 @@
 
 Checked by Claude Code, 25 Dec 2026, against `inbox/grief.md` (prose approved 25 Dec 2026).
 
-**Status: HELD. Verified only. Not built, not published.** It waits on (1) Norm confirming that the
-man's brother has heard the piece and agreed, and (2) Norm's decision on item 11 below.
+**Status: RELEASED AND PUBLISHED, 25 Dec 2026**, at https://hesedwords.com/articles/grief.html. Norm gave
+clearance regarding the man's brother on 25 Dec 2026 and the hold was lifted. The record of the check
+below is left as written; what was decided is under "Outcome" at the end.
 
 Sources opened: World English Bible at ebible.org/eng-web (Ephesians 4, Genesis 6, Isaiah 63, Mark 3);
 biblehub.com parallel translations, commentaries and interlinear for Isaiah 63:7, 63:9 and 63:11.
@@ -76,4 +77,17 @@ The story of the man, his brother and the leader is Norm's memory and was not ch
 
 Article with PDF. Date, companion line and pull-quote are Norm's to set. Glossary word: hesed.
 The reference "(Isaiah 63:10–16)" in the last section covers both the enemy line and "our Father".
-<!-- READ-TOKEN 85eedd67 · 78 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Outcome, 25 Dec 2026
+
+- Item 2 (Ephesians 4:25): applied. Comma and small "for". "neighbour" kept in British spelling at
+  Norm's direction; the Scripture footnote reads "Scripture quotations are from the World English
+  Bible, with British spelling." (the last three words are Code's addition, so the respelling is declared).
+- Item 10 (Isaiah 63:9): no footnote, at Norm's direction.
+- Item 11 (Isaiah 63:11): Norm chose option (b). The page reads "But then the people remembered the
+  days of old, and before the chapter ends they are calling him "our Father" (Isaiah 63:10–16)."
+- Nothing else in the prose was changed.
+- Built as an article with PDF (articles/pdf/grief.pdf). Companion line at the top to Body. Pull-quote
+  as Norm chose, set after the Mark 3 section, away from its own occurrence. First *hesed* links to the
+  glossary. Section breaks as in the draft. Card, manifest and home ledger updated.
+<!-- READ-TOKEN c054582d · 92 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

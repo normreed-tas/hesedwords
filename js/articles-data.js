@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "Grief",
+    url:      "/articles/grief.html",
+    date:     "2026-12-25",
+    scripture: ["Ephesians 4:25-32", "Ephesians 4:30", "Ephesians 4:25", "Ephesians 4:29", "Genesis 6:6", "Isaiah 63:7-16", "Mark 3:1-5"],
+    themes:   ["grief", "grieving the Holy Spirit", "sealed", "speech", "correction", "building up", "the body of Christ", "people and persons", "love", "hesed", "the church on the hill", "Hobart", "disability", "belonging"],
+    summary:  "Norm came to Hobart seeing the unusual people of his church as a project, and asked God for a genuine love for them. A visitor with physical disabilities and deep hurt was slowly becoming one of the church when a leader corrected him after a service, in an accusing tone. Norm felt a wave he could not name: grief, and he believes not only his own. Paul sets 'Don't grieve the Holy Spirit' (4:30) among lying, anger past sunset, stealing and corrupt speech, with bitterness, shouting and slander after it: things people in a church do to each other. God grieves before the flood (Genesis 6:6); Israel grieved his Holy Spirit after he had been afflicted in all their affliction (Isaiah 63:7-10); Jesus looked round with anger, grieved at hard hearts, and healed the man (Mark 3:5). Well-meaning people manage hurt people into acceptable behaviour; Paul says words are to build up, fit the need and give grace. The Spirit who is grieved is the Spirit who seals, and he stays; in Isaiah 63 the people who grieved him end by calling God 'our Father'. Years later the man came back with his brother. He died this year."
+  },
+  {
     title:    "RSVP",
     url:      "/articles/rsvp.html",
     date:     "2026-12-21",
