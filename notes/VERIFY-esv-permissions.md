@@ -126,4 +126,39 @@ Either way, two matters stand apart from the count and are Norm's to judge:
 - the AI clause above.
 
 A written request would let Crossway answer all three at once.
-<!-- READ-TOKEN 995ac30a · 128 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Update, 24 Dec 2026 — trimmed, at Norm's decision
+
+Norm chose to play safe and trim rather than rest on the margin. Seven short quotations in
+`/books/rsvp.html` now use the World English Bible (public domain) in place of the ESV. Each is a
+verse the book quotes only once, where the argument does not turn on the ESV's wording. WEB wording
+was read from ebible.org (eng-web) on 24 Dec 2026. Each is marked "WEB" beside its reference.
+
+| Verse | Was (ESV) | Now (WEB) |
+|---|---|---|
+| 1:4 | much superior to angels | as much better than the angels |
+| 3:11 | They shall not enter my rest | They will not enter into my rest |
+| 7:22 | the guarantor of a better covenant | the guarantee of a better covenant |
+| 9:7 | not without taking blood | not without blood |
+| 9:24 | copies of the true things | representations of the true |
+| 11:32 | time would fail me to tell | the time would fail me if I told |
+| 11:33 | who through faith conquered kingdoms | who through faith subdued kingdoms |
+
+Also changed: the translation note now adds "Quotations marked WEB are from the World English Bible,
+which is in the public domain."; footnote 2 now ends "elsewhere quotations are from the ESV, except
+those marked WEB." The PDF is re-rendered (still 89 pages with the cover).
+
+**New figure 1: 146 distinct Hebrews verses quoted from the ESV, against the limit of 151** (range
+144–147 on the readings set out above). Total ESV verses about 204. The share of the text is
+unchanged in practice.
+
+Considered and left alone: 11:4 ("was commended as righteous"), because the paragraph discusses the
+word "commended"; 2:17, 5:10 and 9:23, where the WEB wording is identical to the ESV, so a swap would
+change nothing; 8:6, where the WEB reads awkwardly in the sentence.
+
+Not changed: the ten chapter articles, which still carry the ESV wording. Each article on its own is
+far inside the limits. The book and its articles now differ in these seven places.
+
+Still open, unchanged by the trim: the credit-line update (and the Text Edition question), the AI
+clause, whether *RSVP* is a commentary, and the 45 pages that mention the ESV without the notice.
+<!-- READ-TOKEN ea1ae9cd · 163 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
