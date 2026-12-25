@@ -2,8 +2,8 @@
 
 Checked by Claude Code, 26 Dec 2026, against `inbox/follow.md` (prose of 26 Dec 2026).
 
-**Status: VERIFIED, NOT YET PUBLISHED.** The file says the close is not yet approved, and item 27
-below is Norm's to settle. It will be built when Norm says go.
+**Status: PUBLISHED, 26 Dec 2026**, at https://hesedwords.com/articles/follow.html. Norm released it on
+26 Dec 2026. The record of the check below is left as written; what was decided is under "Outcome".
 
 Sources opened: World English Bible at ebible.org/eng-web (Ephesians 2, 4, 5; Matthew 4; John 21;
 1 Peter 2, 3; 1 Corinthians 11; Acts 4); King James at biblehub.com (Ephesians 5:1); MorphGNT (SBLGNT)
@@ -87,4 +87,16 @@ Fixes 3 and 4 reword a sentence. If Norm prefers other words, he should say befo
 Article with PDF, 26 Dec 2026. Proposed companion line: Grief and Called. Proposed pull-quote:
 "Following is learning from someone, and I have to look up to see where he is going." No glossary
 words. Scripture footnote as in Grief: World English Bible, with British spelling.
-<!-- READ-TOKEN 05a40203 · 89 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Outcome, 26 Dec 2026
+
+- The four fidelity fixes were approved by Norm and applied as proposed.
+- Item 27 (the airfares sentence against *The Asking*): Norm says both are true at different moments.
+  The sentence stands as written.
+- Naming the director: Norm is content with *The Asking* as it is. It was not changed.
+- Companion line and pull-quote as proposed, confirmed by Norm. The pull-quote is set after the
+  section on Barry, away from its own occurrence.
+- Built as an article with PDF. The two set-off passages (5:1–2 and John 21:18) use the verse style,
+  as in Body. Scripture footnote: "Scripture quotations are from the World English Bible, with British
+  spelling." Card, manifest and home ledger updated.
+<!-- READ-TOKEN 7902fb5d · 101 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

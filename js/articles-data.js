@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "Follow",
+    url:      "/articles/follow.html",
+    date:     "2026-12-26",
+    scripture: ["Ephesians 4:32-5:15", "Ephesians 5:1-2", "Ephesians 4:1", "Ephesians 4:20", "Ephesians 4:32", "Ephesians 5:8", "Ephesians 5:15", "John 21:15-22", "Matthew 4:19", "1 Peter 2:21", "1 Corinthians 11:1", "Acts 4:13"],
+    themes:   ["walk", "following Jesus", "imitators of God", "beloved children", "imitation", "discipleship", "mentors", "Peter", "follow me", "mercy", "self-improvement", "being with Jesus", "Papua New Guinea", "Lyle", "Barry"],
+    summary:  "Norm has often preached Paul's word 'walk' (Ephesians 4:1, 5:2, 5:8) as deportment: fix the way you walk, all the effort ours. As a new believer he took on his first pastor Lyle's mannerisms without knowing it; in Papua New Guinea the field director, Barry, saw him coming and said, 'Here comes a little Lyle.' Paul says 'Be therefore imitators of God, as beloved children' (5:1-2): the Greek word means people who copy, from the family of our word mimic, and small children copy those they live with, not to earn a place. What to copy first is how the Father forgives (4:32); the Ephesians 'learned Christ' (4:20), a person. Jesus called Peter with 'Come after me'; by the same lake, after the denials, he said Peter had always walked where he wanted (John 21:18, the same word as Paul's 'walk') and told him, 'Follow me', and again, 'You follow me'. Peter later wrote of following in Christ's steps (1 Peter 2:21). Paul does give instructions (5:15), but he first says whose children they are (5:8). Self-improvement looks at its own feet; following looks up. Norm learned mercy working beside Barry (the airfares story of The Asking); 'Be imitators of me, even as I also am of Christ' (1 Corinthians 11:1). The rulers recognised that Peter and John had been with Jesus (Acts 4:13). A congregation copies one another, which is a reason to stay close to Jesus."
+  },
+  {
     title:    "Grief",
     url:      "/articles/grief.html",
     date:     "2026-12-25",

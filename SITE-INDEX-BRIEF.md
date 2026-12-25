@@ -1,6 +1,6 @@
 # Hesed Words — brief index
 
-**217 pieces** — 117 reflections, 73 articles, 18 books, 9 word studies.
+**218 pieces** — 117 reflections, 74 articles, 18 books, 9 word studies.
 
 One line per piece: date · title · scripture · url. Deliberately short enough
 to read in full. Use it to answer "does this already exist?" — then read
@@ -126,8 +126,9 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-05-16 · **The Far Country** · Psalm 120 · `/reflections/the-far-country.html`
 - 2026-05-01 · **Called in Righteousness** · Isaiah 42:6 · `/reflections/called-in-righteousness.html`
 
-## Articles (73)
+## Articles (74)
 
+- 2026-12-26 · **Follow** · Ephesians 4:32-5:15; Ephesians 5:1-2; Ephesians 4:1; Ephesians 4:20; Ephesians 4:32; Ephesians 5:8; Ephesians 5:15; John 21:15-22; Matthew 4:19; 1 Peter 2:21; 1 Corinthians 11:1; Acts 4:13 · `/articles/follow.html`
 - 2026-12-25 · **Grief** · Ephesians 4:25-32; Ephesians 4:30; Ephesians 4:25; Ephesians 4:29; Genesis 6:6; Isaiah 63:7-16; Mark 3:1-5 · `/articles/grief.html`
 - 2026-12-21 · **RSVP** · Hebrews 13:20-25; Hebrews 13:20-21; Hebrews 13:22; Hebrews 8:1; Hebrews 13:12-13; Mark 1:19; Acts 13:15; Hebrews 3:13; Hebrews 10:25 · `/articles/rsvp.html`
 - 2026-12-21 · **Praise Outside the Gate** · Hebrews 13:15-16; Hebrews 7:27; Hebrews 9:28; Exodus 29:38-42; Hebrews 9:6; Psalm 34:1; 2 Samuel 24:24; Habakkuk 3:17-18; Hosea 14:2; Psalm 69:30-31; Hebrews 4:14; Hebrews 10:23; Hebrews 13:2; Hebrews 6:10; Romans 15:26; Hebrews 10:33 · `/articles/praise-outside-the-gate.html`
@@ -234,4 +235,4 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-08-03 · **Is "Wicked" a Verdict or a Character?** · Deuteronomy 25:1; 1 Kings 8:32; Exodus 23:7; Psalm 58:1 · `/word-studies/is-wicked-a-verdict-or-a-character.html`
 - 2026-07-11 · **What Is an Idle Word?** · Matthew 12:36; Matthew 20:3; 1 Timothy 5:13; 2 Peter 1:8 · `/word-studies/idle.html`
 - 2026-07-10 · **Is Jesus an Intercessor?** · Isaiah 59:16; Isaiah 53:12; 1 Samuel 22:18; Romans 8:34 · `/word-studies/jesus-intercessor.html`
-<!-- READ-TOKEN a9be54ab · 236 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 0f678776 · 237 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
