@@ -2,9 +2,8 @@
 
 Checked by Claude Code, 28 Dec 2026, against `inbox/company.html` (prose locked 28 Dec 2026).
 
-**Status: HELD, not published.** Two things wait on Norm: confirmation that the friend named in the
-piece is happy to have his remark reported, and whether a PDF is wanted. One fidelity fix is ready to apply
-(item 2).
+**Status: PUBLISHED, 28 Dec 2026**, at https://hesedwords.com/reflections/company.html. Norm released it on
+28 Dec 2026. The record of the check below is left as written; what was decided is under "Outcome".
 
 Sources opened: ESV at biblehub.com (Micah 6, Psalm 34); Hebrew interlinear at biblehub.com
 (Micah 6:8, Genesis 9:5, Psalm 34:4).
@@ -43,4 +42,10 @@ Everything about Norm's friend is Norm's own memory and is not for checking.
 The uploaded page matches the site shell. Both companion links resolve. *hesed* is linked to the glossary at
 first mention; *darash* has no glossary entry and stays plain italic. The ESV credit line is the site's
 current form.
-<!-- READ-TOKEN 6baab2b2 · 45 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Outcome
+
+Norm confirmed on 28 Dec 2026 that his friend is happy with the piece, and that no PDF is wanted.
+Item 2 was applied: the block now ends "for my transgression…?". Items 12 and 13 stand as written.
+Nothing else in the prose was changed.
+<!-- READ-TOKEN f7afebcb · 50 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

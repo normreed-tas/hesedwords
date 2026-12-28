@@ -5,6 +5,14 @@
    ================================================================ */
 const ARTICLES = [
   {
+    title:    "Company",
+    date:     "2026-12-28",
+    url:      "/reflections/company.html",
+    summary:  "For years Norm met with Barry, his field director in Papua New Guinea, because there was work to do. The people of Micah 6 think they have been called to that kind of meeting: God asks what he has done to weary them (6:3) and they answer by asking what to bring, from calves to a firstborn (6:6-7). 'Require' in 6:8 is darash, which can mean to call to account (Genesis 9:5) but is also an ordinary word for seeking (Psalm 34:4): what is the LORD looking for from you? Justice and hesed are owed to the people around us; then Micah says 'with'. God wants them to come for a walk. These days Norm and Barry meet to talk about the Word, and the meeting is the work. Companions: He Has Told You and Follow.",
+    scripture: ["Micah 6:6-8", "Micah 6:3", "Genesis 9:5", "Psalm 34:4"],
+    themes:   ["Micah 6:8", "require", "seek", "darash", "hesed", "justice", "walk humbly", "with", "company", "friendship", "sacrifice", "my people", "Barry", "Papua New Guinea", "devotions"]
+  },
+  {
     title:    "Christmas Eve",
     date:     "2026-12-24",
     url:      "/reflections/christmas-eve.html",
