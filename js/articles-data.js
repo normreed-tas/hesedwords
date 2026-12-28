@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "Filled",
+    url:      "/articles/filled.html",
+    date:     "2026-12-28",
+    scripture: ["Ephesians 5:18-20", "Ephesians 5:6", "Ephesians 3:19", "Acts 9:10-18", "Acts 9:17", "Proverbs 25:12", "Proverbs 25:25"],
+    themes:   ["filled with the Spirit", "Holy Spirit", "speaking to one another", "church", "correction", "encouragement", "the right word", "Ananias", "Saul", "Damascus", "brother", "singing", "thanksgiving", "Papua New Guinea", "coconuts"],
+    summary:  "More times than Norm could count, somebody has said the right thing to him at the right time. He once offered to give his house to the church, believing God was leading him; his pastor saw something he could not and said no (Proverbs 25:12). Saul too had meant it with all his heart and been mistaken. Jesus stopped him on the Damascus road but did not finish it himself: he sent Ananias, one of the people Saul had come to arrest, who laid hands on him and said 'Brother Saul' (Acts 9:17). Paul later warns the Ephesians against 'empty words' (5:6) and writes 'be filled with the Spirit, speaking to one another' (5:18-20). The command is passive and plural: we cannot fill ourselves (3:19), and it is said to the whole church. God fills us, and he often does it by sending someone, on ordinary Sundays, in a song, a thanksgiving, a few words over tea. 'Like cold water to a thirsty soul' (Proverbs 25:25): green coconuts handed to a patrol at the end of a long walk in Papua New Guinea. Eleventh in the Ephesians series; follows Follow."
+  },
+  {
     title:    "Follow",
     url:      "/articles/follow.html",
     date:     "2026-12-26",

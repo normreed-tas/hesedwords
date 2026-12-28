@@ -3,7 +3,8 @@
 Checked by Claude Code, 28 Dec 2026, against `inbox/filled.html` and the prose in `inbox/filled.verify.md`
 (prose locked 28 Dec 2026).
 
-**Status: CHECKED AND BUILT, NOT YET PUBLISHED.** Norm asked to hear the findings first.
+**Status: PUBLISHED, 28 Dec 2026**, at https://hesedwords.com/articles/filled.html. Norm heard the findings
+and released it the same day. The page went out as described below, with nothing further changed.
 
 Sources opened: World English Bible at ebible.org, both the standard and the British edition (Ephesians 3, 5;
 Acts 9, 22, 26; Proverbs 25); MorphGNT (SBLGNT) for Ephesians 5:18–21 and Acts 9:17.
@@ -52,4 +53,4 @@ Not checked and not changed. The pastor is not named or linked to anyone.
 - The uploaded page had no pull-quote. The proposed one was added, set after the Ananias section so it does not sit beside its own occurrence.
 - Companion line as proposed; both links resolve. No glossary words.
 - PDF rendered. No feed item: the feed carries reflections only.
-<!-- READ-TOKEN a8800f29 · 54 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 255015c5 · 55 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
