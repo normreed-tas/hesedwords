@@ -220,6 +220,8 @@ footer.hw-foot a:hover { color: var(--oxblood-on-dark); }
 .hw-article-meta .kind { color: var(--oxblood); }
 .hw-article-meta .byline { margin-top: 20px; color: #9096A0; }
 .hw-article h1 { font-size: 62px; line-height: 1.02; font-weight: 300; letter-spacing: -0.035em; margin: 0 0 40px; max-width: 18ch; }
+.hw-article h1:has(+ .hw-subtitle) { margin-bottom: 14px; }
+.hw-subtitle { font-style: italic; font-size: 24px; color: var(--muted); margin: 0 0 40px; }
 .hw-article-body {
   border-top: 1px solid var(--ink); padding-top: 34px; font-size: 20px; line-height: 1.72;
   color: #2B303A; max-width: 64ch;

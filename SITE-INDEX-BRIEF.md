@@ -1,6 +1,6 @@
 # Hesed Words — brief index
 
-**220 pieces** — 118 reflections, 75 articles, 18 books, 9 word studies.
+**221 pieces** — 118 reflections, 76 articles, 18 books, 9 word studies.
 
 One line per piece: date · title · scripture · url. Deliberately short enough
 to read in full. Use it to answer "does this already exist?" — then read
@@ -127,8 +127,9 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-05-16 · **The Far Country** · Psalm 120 · `/reflections/the-far-country.html`
 - 2026-05-01 · **Called in Righteousness** · Isaiah 42:6 · `/reflections/called-in-righteousness.html`
 
-## Articles (75)
+## Articles (76)
 
+- 2026-12-30 · **Three** · Ephesians 5:21-6:9; Ephesians 5:18; Ephesians 5:21; Ephesians 5:22; Ephesians 5:25; Ephesians 5:31; Ephesians 6:1; Ephesians 6:4; Ephesians 6:5; Ephesians 6:9; Ephesians 2:19; Philemon 16 · `/articles/three.html`
 - 2026-12-28 · **Filled** · Ephesians 5:18-20; Ephesians 5:6; Ephesians 3:19; Acts 9:10-18; Acts 9:17; Proverbs 25:12; Proverbs 25:25 · `/articles/filled.html`
 - 2026-12-26 · **Follow** · Ephesians 4:32-5:15; Ephesians 5:1-2; Ephesians 4:1; Ephesians 4:20; Ephesians 4:32; Ephesians 5:8; Ephesians 5:15; John 21:15-22; Matthew 4:19; 1 Peter 2:21; 1 Corinthians 11:1; Acts 4:13 · `/articles/follow.html`
 - 2026-12-25 · **Grief** · Ephesians 4:25-32; Ephesians 4:30; Ephesians 4:25; Ephesians 4:29; Genesis 6:6; Isaiah 63:7-16; Mark 3:1-5 · `/articles/grief.html`
@@ -237,4 +238,4 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-08-03 · **Is "Wicked" a Verdict or a Character?** · Deuteronomy 25:1; 1 Kings 8:32; Exodus 23:7; Psalm 58:1 · `/word-studies/is-wicked-a-verdict-or-a-character.html`
 - 2026-07-11 · **What Is an Idle Word?** · Matthew 12:36; Matthew 20:3; 1 Timothy 5:13; 2 Peter 1:8 · `/word-studies/idle.html`
 - 2026-07-10 · **Is Jesus an Intercessor?** · Isaiah 59:16; Isaiah 53:12; 1 Samuel 22:18; Romans 8:34 · `/word-studies/jesus-intercessor.html`
-<!-- READ-TOKEN c678014d · 239 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 804ce5ef · 240 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

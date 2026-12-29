@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "Three",
+    url:      "/articles/three.html",
+    date:     "2026-12-30",
+    scripture: ["Ephesians 5:21-6:9", "Ephesians 5:18", "Ephesians 5:21", "Ephesians 5:22", "Ephesians 5:25", "Ephesians 5:31", "Ephesians 6:1", "Ephesians 6:4", "Ephesians 6:5", "Ephesians 6:9", "Ephesians 2:19", "Philemon 16"],
+    themes:   ["submit", "love", "obey", "marriage", "wives and husbands", "headship", "children", "fathers", "parenting", "slavery", "masters", "Onesimus", "Slave Bible", "household", "safety", "family of God", "singleness", "Fiona", "Findon"],
+    summary:  "Teaching his youngest daughter Fiona to drive in Findon, Adelaide, Norm hears the new car scrape a brick column, and she waits to see what he will do. Paul has three words for the people we live with: submit, love, obey. They have been used to keep people where they were not safe; nothing Paul says asks anyone to stay where they are being hurt. He begins a line earlier than most read: 'subjecting yourselves to one another' (5:21), the end of the sentence that began 'be filled with the Spirit' (5:18), said to the whole church. Then three pairs, and in each a third person, Christ. Wives (5:22, which has no verb of its own in the Greek); husbands told three times to love, as Christ gave himself (5:25, 28, 33), never to make their wives submit; 'one flesh' (5:31). Children addressed directly and told to obey 'in the Lord' (6:1); fathers to nurture, the same word as nourish (6:4, 5:29). Slaves (6:5), a verse long used to keep people in chains and kept in the 1807 Slave Bible; masters told to give up threatening (6:9); Onesimus, 'a beloved brother' (Philemon 16). Those with no place in any pair belong to the household of God (2:19). Norm asked Fiona if she would like him to drive and told her she was more important than the car. Twelfth in the Ephesians series; follows Filled."
+  },
+  {
     title:    "Filled",
     url:      "/articles/filled.html",
     date:     "2026-12-28",

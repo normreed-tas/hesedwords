@@ -2,8 +2,8 @@
 
 Checked by Claude Code, 30 Dec 2026, against `inbox/three.md` (prose of 30 Dec 2026).
 
-**Status: CHECKED, NOT BUILT OR PUBLISHED.** The draft is marked as awaiting Norm's read-aloud. One fidelity
-fix is waiting to go in at the build (item 5).
+**Status: PUBLISHED, 30 Dec 2026**, at https://hesedwords.com/articles/three.html. Norm confirmed the prose
+final and released it on 30 Dec 2026. The record of the check is left as written; what was decided is under "Outcome".
 
 Sources opened: World English Bible at ebible.org, the standard and the British edition (Ephesians 2, 4, 5, 6;
 Philemon; Genesis 2; Colossians 4); MorphGNT (SBLGNT) for Ephesians 5:21–6:9; the Greek texts of Ephesians
@@ -61,4 +61,13 @@ Not checked and not changed.
 - Both proposed companion targets exist: `/articles/one.html` and `/articles/charge-it-to-my-account.html`.
 - The piece carries two notes: the WEB credit (with the "assembly" sentence) and the manuscript note at 5:22. On the page the WEB credit would be note 1, at the first quotation, and the manuscript note 2.
 - The draft has a subtitle, "Submit, love, obey". No pull-quote, PDF choice or date instruction beyond 30 December is given.
-<!-- READ-TOKEN 12b72f6e · 63 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Outcome
+
+- Item 5 applied: 5:25 now reads "…loved the assembly and gave himself up for her."
+- Date 30 Dec 2026. The subtitle "Submit, love, obey" is shown under the title.
+- Pull-quote, confirmed by Norm: "A husband who wants to know what being the head looks like has to look at the cross." It is set at the end of the section on wives and husbands.
+- Companion line as proposed (*Filled*, *One*, *Charge It to My Account*).
+- At Norm's request a third note was added at "to keep others in chains", on the 1807 Slave Bible, with a link to the Wikipedia article. Its wording is Code's, drawn from that article: "In 1807 a much-shortened Bible was printed in London for teaching enslaved people in the British West Indies. Most of the Old Testament and about half of the New were left out, the story of the Exodus among them, and this verse was kept. It is known as the Slave Bible."
+- Nothing else in the prose was changed.
+<!-- READ-TOKEN bb5d4524 · 72 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
