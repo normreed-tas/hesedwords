@@ -8,6 +8,14 @@
    ================================================================ */
 const BOOKS_META = [
   {
+    title:    "Words",
+    url:      "/books/words.html",
+    date:     "2026-12-31",
+    scripture: ["Ephesians", "Ephesians 1", "Ephesians 2:1-9", "Ephesians 2:11-22", "Ephesians 3:1-13", "Ephesians 3:20-21", "Ephesians 4:1-16", "Ephesians 4:25-32", "Ephesians 5:1-20", "Ephesians 5:21-6:9", "Ephesians 6:10-17", "Ephesians 6:18-24", "Revelation 2:1-7"],
+    themes:   ["Ephesians", "church", "rich", "grace", "peace", "hidden", "mystery", "we", "called", "one", "unity", "body", "grief", "Holy Spirit", "follow", "filled", "submit love obey", "wrestle", "armour of God", "pray", "love", "first love", "all the saints", "World English Bible"],
+    summary:  "Ephesians, one word at a time, in fifteen short chapters written for a congregation. Fourteen take a word from Paul's letter in order: Church (Ephesians 1), Rich (2:1-9), Peace (2:11-22), Hidden (3:1-13), We (3:20-21), Called (4:1-4), One (4:4-7), Body (4:7-16), Grief (4:25-32), Follow (4:32-5:15), Filled (5:18-20), Three (5:21-6:9), Wrestle (6:10-17) and Pray (1:15-19; 3:14-19; 6:18-22). Each first appeared as an article. The last chapter, Love, is new: the other letter to Ephesus (Revelation 2:1-7), a church that held on to the truth and put love down, told to remember and do what it did at first; Paul's letter ends with love (6:24). Scripture from the World English Bible with British spelling."
+  },
+  {
     title:    "RSVP: You're invited",
     url:      "/books/rsvp-young-readers.html",
     date:     "2026-12-24",

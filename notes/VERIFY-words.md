@@ -2,9 +2,9 @@
 
 Checked by Claude Code, 31 Dec 2026, against `inbox/words.html`.
 
-**Status: CHECKED, NOT BUILT OR PUBLISHED.** Waiting on Norm for two things: his yes on the new wording
-in *Body* (section 1 of the handover), and his choice of cover image. Nothing in the checks below stands in
-the way.
+**Status: PUBLISHED, 31 Dec 2026**, at https://hesedwords.com/books/words.html. Norm confirmed the *Body*
+wording and the cover image on 31 Dec 2026. The record of the check is left as written; what was done is
+under "Outcome".
 
 Sources opened: World English Bible, British edition, at ebible.org (Revelation 2; Ephesians 1, 6);
 commentaries on Ephesians 1:1 at biblehub.com (Ellicott; Expositor's Greek Testament); the fourteen
@@ -54,4 +54,16 @@ footnotes, numbered 1 to 19, each with a working return link. Five pull-quotes. 
 - *Hidden* as published has "the whole armor of God" (Ephesians 6:11). The British edition of the WEB has "armour", as the book does. The article should be brought into line.
 - *Body* as published still says "The church I pastor". It will be corrected with the house sentences once Norm confirms the wording.
 - The book says "programs" where the articles say "programmes". The site otherwise uses British spelling; this is Norm's call and is left as the book has it.
-<!-- READ-TOKEN c3fb9551 · 56 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+
+## Outcome
+
+- **Book page** `/books/words.html`, with the cover figure and print rule copied from *RSVP*; the subtitle is hidden in print.
+- **One change to the uploaded text:** "toward" in six World English Bible quotations (in *Church*, *Rich* and *Hidden*) became "towards", as the British edition has it and as the book's own prose has it. Norm asked that spelling be consistent through the book. "Program" was already consistent (five uses).
+- **Cover:** image generated in Canva from the prompt in the handover (candle, metal case, folded blank paper on a wooden table). Title "Words", subtitle "Ephesians, one word at a time", dark, `--subtitle-large`, no cover paragraph.
+- **PDF:** A4, 94 pages with the cover.
+- **Card** on the Books page (label "Devotional") and an entry in the books manifest. The card description is Code's.
+- ***Body* corrected** on the live article and its PDF, as in the book: "The church I pastored"; "The church owned seven houses on the property. Only one of them had someone living in it who came to church."; "We built an eighth house for the families of prisoners, people who had come a long way to visit someone inside."
+- ***Hidden* corrected** on the live article and its PDF: "armor" → "armour".
+- Not changed in the articles: "programmes", "this whole piece", "He died this year", the opening of *Pray*, "this whole series". Those differences belong to the book.
+- The "toward" spellings remain in the three articles.
+<!-- READ-TOKEN 1439cff6 · 68 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
