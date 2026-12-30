@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "Wrestle",
+    url:      "/articles/wrestle.html",
+    date:     "2026-12-30",
+    scripture: ["Ephesians 6:10-17", "Ephesians 6:11", "Ephesians 6:12", "Ephesians 6:13", "Ephesians 6:16", "Ephesians 6:17", "Ephesians 5:6", "Ephesians 4:24", "Ephesians 2:8", "Ephesians 2:14-16", "Genesis 3:1", "Genesis 2:16-17", "Matthew 4:7", "2 Timothy 2:15"],
+    themes:   ["wrestling", "spiritual warfare", "armour of God", "the devil", "wiles", "lies", "truth", "righteousness", "peace", "faith", "salvation", "word of God", "sword of the Spirit", "standing", "holding on", "Eden", "temptation of Jesus", "weariness"],
+    summary:  "Norm has talked and prayed about spiritual warfare, loudly at times. Paul writes about armour, but he names the struggle wrestling (Ephesians 6:12), a word he uses only once: a wrestler has hold of you and is trying to move you. The enemy is real, and is not the wives and husbands, children and fathers, slaves and masters Paul has just addressed. He fights by 'wiles' (6:11), tricks: the serpent turned God's generous word into a mean one (Genesis 3:1, 2:16-17) and Eve took the fruit herself; he quoted a psalm to Jesus, who answered 'Again, it is written' (Matthew 4:7). Nobody can take by force what God has given, so the devil tries to trick us into letting go. The armour is a list of things Paul has spoken of all through the letter, and each can be lied about: truth ('Has God really said?'), righteousness (it doesn't matter how we live, 5:6; or we must work until we are good enough, against 4:24), peace (2:14-16), faith (6:16), salvation (2:8). The sword is the word of God (6:17), handled properly (2 Timothy 2:15). We do not have to go looking for the devil. Holding on is the wrestling; the worn out who are only just hanging on have not let go. Having done all, to stand (6:13): God spoke first, and what he said still holds. Thirteenth in the Ephesians series; follows Three."
+  },
+  {
     title:    "Three",
     url:      "/articles/three.html",
     date:     "2026-12-30",
