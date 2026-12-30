@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "Pray",
+    url:      "/articles/pray.html",
+    date:     "2026-12-31",
+    scripture: ["Ephesians 1:15-19", "Ephesians 3:14-19", "Ephesians 6:18-22", "Ephesians 1:16", "Ephesians 6:18", "Ephesians 6:19-20", "Ephesians 6:21-22", "Philemon 22"],
+    themes:   ["prayer", "praying for others", "letters", "encouragement", "all the saints", "intercession", "Paul in prison", "ambassador in chains", "boldness", "Tychicus", "unanswered prayer", "Barry", "Papua New Guinea", "patrol"],
+    summary:  "Barry, the field director in Papua New Guinea, wrote letters: by candlelight on patrol, on his own printed booklets, later by dictating machine, a hundred in a week, always looking for the best in people and encouraging it. Asked how he could write so many, he said, 'Because I pray for them.' When you pray for someone you think about them, and after a while you have something to say. Ephesians is a letter from a man praying for its readers (1:16). Twice Paul writes down what he prays: that they will see the hope, the riches and the power they have been given (1:18-19), and that they will be strong on the inside and know Christ's love (3:14-19). He does not ask for easier lives. At the end he asks them to pray (6:18) for 'all the saints', words he has used at 1:15 and 3:18, and for himself, 'an ambassador in chains' (6:20): not for release (compare Philemon 22) but for words and boldness (6:19-20). Nobody has to hold on alone. Norm cannot say what prayer changed or why some prayers seem unanswered, but people rang to say they had been praying when he was tested to the limit. Paul let people know too, and sent Tychicus (6:21-22). Think of one person, pray Paul's prayers for them, and let them know. Start with one letter. Fourteenth and last chapter word of the Ephesians series; follows Wrestle."
+  },
+  {
     title:    "Wrestle",
     url:      "/articles/wrestle.html",
     date:     "2026-12-30",
