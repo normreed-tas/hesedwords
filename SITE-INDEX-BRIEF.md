@@ -221,7 +221,7 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-09-18 · **A Man Who Runs** · Mark 14:51-52; Acts 13:13; Acts 15:37-39; 2 Timothy 4:11 · `/books/a-man-who-runs.html`
 - 2026-09-06 · **What We Did Without Knowing** · Matthew 25 · `/books/what-we-did-without-knowing.html`
 - 2026-07-16 · **When Mercy and Truth Met** · Psalm 85:10-13 · `/books/when-mercy-and-truth-met.html`
-- 2026-07-10 · **The Oldest Loneliness** · Job 19:13-14 · `/books/the-oldest-loneliness.html`
+- 2026-07-10 · **The Oldest Loneliness** · Job 19:13-14; Luke 7:34; John 15:15; Luke 23:42 · `/books/the-oldest-loneliness.html`
 - 2026-06-25 · **Who Would Have Thought — Illustrated** · Psalm 19 · `/books/who-would-have-thought-illustrated.html`
 - 2026-06-23 · **Who Would Have Thought** · Psalm 19 · `/books/who-would-have-thought.html`
 - 2026-06-16 · **The Man Who Opened His Hand** · Job 42:10 · `/books/the-open-hand.html`
@@ -241,4 +241,4 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-08-03 · **Is "Wicked" a Verdict or a Character?** · Deuteronomy 25:1; 1 Kings 8:32; Exodus 23:7; Psalm 58:1 · `/word-studies/is-wicked-a-verdict-or-a-character.html`
 - 2026-07-11 · **What Is an Idle Word?** · Matthew 12:36; Matthew 20:3; 1 Timothy 5:13; 2 Peter 1:8 · `/word-studies/idle.html`
 - 2026-07-10 · **Is Jesus an Intercessor?** · Isaiah 59:16; Isaiah 53:12; 1 Samuel 22:18; Romans 8:34 · `/word-studies/jesus-intercessor.html`
-<!-- READ-TOKEN 57846269 · 243 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN ea3bbcb9 · 243 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

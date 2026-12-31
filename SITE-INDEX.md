@@ -1059,7 +1059,7 @@ Psalm 85:10-13 · `/books/when-mercy-and-truth-met.html`
 Mercy and truth meet together; righteousness and peace kiss each other. Not a negotiated tension between the attributes of God, but their simultaneous satisfaction — and the glory of it. A close reading of Psalm 85, with Langland's Piers Plowman standing nearby.
 
 **2026-07-10 · The Oldest Loneliness**
-Job 19:13-14 · `/books/the-oldest-loneliness.html`
+Job 19:13-14; Luke 7:34; John 15:15; Luke 23:42 · `/books/the-oldest-loneliness.html`
 *Themes:* prison ministry, betrayal, desertion, anger, being heard
 Written for the men and women who know what it means when the phone stops ringing and the visits stop coming. Eleven short chapters following Job through betrayal, desertion, the long night, and anger — toward a cry that is heard, and a friend who does not leave. Published through The Onesimus Foundation.
 
@@ -2194,4 +2194,4 @@ against it is a companion candidate.
 - **zechariah** — [The Piece I Keep Picking Up](/reflections/the-piece-i-keep-picking-up.html) (reflection)
 - **zion** — [Spot the Difference](/articles/spot-the-difference.html) (article) · [In the Midst of the Temple](/reflections/in-the-midst-of-the-temple.html) (reflection)
 - **zoe** — [Eternal Life](/word-studies/eternal-life.html) (word study)
-<!-- READ-TOKEN 55e2c8ea · 2196 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN 31d2b3c9 · 2196 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

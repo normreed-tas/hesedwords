@@ -131,7 +131,7 @@ const BOOKS_META = [
     title:    "The Oldest Loneliness",
     url:      "/books/the-oldest-loneliness.html",
     date:     "2026-07-10",
-    scripture: ["Job 19:13-14"],
+    scripture: ["Job 19:13-14", "Luke 7:34", "John 15:15", "Luke 23:42"],
     themes:   ["prison ministry", "betrayal", "desertion", "anger", "being heard"],
     summary:  "Written for the men and women who know what it means when the phone stops ringing and the visits stop coming. Eleven short chapters following Job through betrayal, desertion, the long night, and anger — toward a cry that is heard, and a friend who does not leave. Published through The Onesimus Foundation."
   },
