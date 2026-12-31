@@ -1,13 +1,14 @@
 # Hesed Words — brief index
 
-**224 pieces** — 118 reflections, 78 articles, 19 books, 9 word studies.
+**226 pieces** — 119 reflections, 79 articles, 19 books, 9 word studies.
 
 One line per piece: date · title · scripture · url. Deliberately short enough
 to read in full. Use it to answer "does this already exist?" — then read
 SITE-INDEX.md for summaries, themes and companion candidates.
 
-## Reflections (118)
+## Reflections (119)
 
+- 2027-01-01 · **Still Green** · Psalm 1; Psalm 1:1; Psalm 1:3; Psalm 92:14-15 · `/reflections/still-green.html`
 - 2026-12-28 · **Company** · Micah 6:6-8; Micah 6:3; Genesis 9:5; Psalm 34:4 · `/reflections/company.html`
 - 2026-12-24 · **Christmas Eve** · Revelation 21:6-7; Revelation 11:7-11; Revelation 12:11; John 3:16 · `/reflections/christmas-eve.html`
 - 2026-12-21 · **The Reply-By Date** · Hebrews 3:13; Hebrews 13:20-21; Hebrews 13:25 · `/reflections/the-reply-by-date.html`
@@ -127,8 +128,9 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-05-16 · **The Far Country** · Psalm 120 · `/reflections/the-far-country.html`
 - 2026-05-01 · **Called in Righteousness** · Isaiah 42:6 · `/reflections/called-in-righteousness.html`
 
-## Articles (78)
+## Articles (79)
 
+- 2027-01-01 · **A Good Year** · John 15:1-17; Mark 11:11-20; Isaiah 5:1-7; Isaiah 1:17; Psalm 80:8; Galatians 5:22-23; Psalm 1:3; Exodus 23:10-12; Philippians 1:22-25; Psalm 92:13-15; Exodus 3:7 · `/articles/a-good-year.html`
 - 2026-12-31 · **Pray** · Ephesians 1:15-19; Ephesians 3:14-19; Ephesians 6:18-22; Ephesians 1:16; Ephesians 6:18; Ephesians 6:19-20; Ephesians 6:21-22; Philemon 22 · `/articles/pray.html`
 - 2026-12-30 · **Wrestle** · Ephesians 6:10-17; Ephesians 6:11; Ephesians 6:12; Ephesians 6:13; Ephesians 6:16; Ephesians 6:17; Ephesians 5:6; Ephesians 4:24; Ephesians 2:8; Ephesians 2:14-16; Genesis 3:1; Genesis 2:16-17; Matthew 4:7; 2 Timothy 2:15 · `/articles/wrestle.html`
 - 2026-12-30 · **Three** · Ephesians 5:21-6:9; Ephesians 5:18; Ephesians 5:21; Ephesians 5:22; Ephesians 5:25; Ephesians 5:31; Ephesians 6:1; Ephesians 6:4; Ephesians 6:5; Ephesians 6:9; Ephesians 2:19; Philemon 16 · `/articles/three.html`
@@ -241,4 +243,4 @@ SITE-INDEX.md for summaries, themes and companion candidates.
 - 2026-08-03 · **Is "Wicked" a Verdict or a Character?** · Deuteronomy 25:1; 1 Kings 8:32; Exodus 23:7; Psalm 58:1 · `/word-studies/is-wicked-a-verdict-or-a-character.html`
 - 2026-07-11 · **What Is an Idle Word?** · Matthew 12:36; Matthew 20:3; 1 Timothy 5:13; 2 Peter 1:8 · `/word-studies/idle.html`
 - 2026-07-10 · **Is Jesus an Intercessor?** · Isaiah 59:16; Isaiah 53:12; 1 Samuel 22:18; Romans 8:34 · `/word-studies/jesus-intercessor.html`
-<!-- READ-TOKEN ea3bbcb9 · 243 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->
+<!-- READ-TOKEN ef269d72 · 245 lines · if you cannot quote this line, you have not read this file to the end: say so rather than reporting anything as absent -->

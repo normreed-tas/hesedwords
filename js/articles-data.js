@@ -9,6 +9,14 @@
    ================================================================ */
 const ARTICLES_META = [
   {
+    title:    "A Good Year",
+    url:      "/articles/a-good-year.html",
+    date:     "2027-01-01",
+    scripture: ["John 15:1-17", "Mark 11:11-20", "Isaiah 5:1-7", "Isaiah 1:17", "Psalm 80:8", "Galatians 5:22-23", "Psalm 1:3", "Exodus 23:10-12", "Philippians 1:22-25", "Psalm 92:13-15", "Exodus 3:7"],
+    themes:   ["fruitfulness", "John 15", "the true vine", "abide", "justice", "righteousness", "mishpat", "tzedakah", "fig tree", "temple", "vineyard", "pruning", "love", "fruit of the Spirit", "Sabbath", "fallow", "rest", "productivity", "old age", "new year", "children of prisoners"],
+    summary:  "Written on the first day of 2027: how would you know, at the end, whether it had been a good year? In Mark 11 Jesus finds a fig tree with nothing but leaves, and Mark sets the tree around the temple (tree, temple, tree) so that each explains the other: a temple in full leaf, busy before Passover, where he looked for a house of prayer for all the nations. Isaiah's song of the vineyard (5:1-7) says what fruit God looks for: mishpat and tzedaqah, and he found mispach and tze'aqah, the cry for help of Exodus 3:7, now coming from inside his own vineyard. Isaiah 1:17 says the same: God looks for his fruit in how the people with the least are treated. In John 15 Jesus is the true vine; the branch's part is to abide, fruitful branches are pruned too, and the fruit is love (15:9, 12-13; Galatians 5:22-23), which glorifies the Father (15:8). Fruit comes in its season (Psalm 1:3); God wrote fallow years and the Sabbath into the law (Exodus 23:10-12). Being productive and being fruitful are not the same thing. After Norm's heart stopped in February 2026 there were weeks of stillness, and this website grew out of them. Fruit is for others (Philippians 1:22-25), and the old still bear it (Psalm 92:13-15). His yardstick for 2027: the children who have a parent in prison. Companion to the reflection Still Green."
+  },
+  {
     title:    "Pray",
     url:      "/articles/pray.html",
     date:     "2026-12-31",

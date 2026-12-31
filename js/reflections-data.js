@@ -5,6 +5,14 @@
    ================================================================ */
 const ARTICLES = [
   {
+    title:    "Still Green",
+    date:     "2027-01-01",
+    url:      "/reflections/still-green.html",
+    summary:  "On the first morning of 2027 Norm prays again a prayer he wrote in the front of his small brown book of psalms on 2 June 2016, and turns to Psalm 1. 'Blessed is the man': ashrei is more than a feeling; it is what you say when you look at someone's life and see that it is good, because he is where he should be with God. The tree of 1:3 was planted; it didn't plant itself. Beside it is an old jotting, 92:14: 'They still bear fruit in old age.' Psalm 1 says 'in its season', and Psalm 92 says old age is one of the seasons, and what the fruit is for: to declare that the LORD is upright (92:15). 2027 is a year he might not have seen; on 13 February his heart stopped and three colleagues did CPR. His message to his children: 'Thankful for another year to be with you.' Companions: I Am Like an Olive Tree and the article A Good Year.",
+    scripture: ["Psalm 1", "Psalm 1:1", "Psalm 1:3", "Psalm 92:14-15"],
+    themes:   ["Psalm 1", "Psalm 92", "blessed", "ashrei", "fruitfulness", "tree", "planted", "old age", "seasons", "new year", "prayer", "thankfulness", "hesed", "book of psalms"]
+  },
+  {
     title:    "Company",
     date:     "2026-12-28",
     url:      "/reflections/company.html",
